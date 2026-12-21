@@ -1,0 +1,756 @@
+{
+ "root": "9ef8b68c-092b-58bc-bf9c-830537b34764",
+ "sheets": {
+  "power": "75da60c9-b823-5b38-82fa-aa0e75beba63",
+  "mcu": "6c2b69d0-1024-5506-9756-10f2eccebb8f",
+  "network": "dc1ccedf-f75f-5418-8d8c-f288c3deed48",
+  "phone": "79e0583b-e046-5b07-97bd-790a75a094db",
+  "storage": "cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
+ },
+ "parts": {
+  "J1": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/cc7a87a5-df56-525c-a235-74f1c9035a31",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "J2": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/f55b6189-d1f3-52d3-9e63-0b7df0440535",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "F1": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/d2ba98db-0b78-5dc3-8f0f-b6b52a489056",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "RV1": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/2c814afc-c81b-54fa-b0fe-ef5e34c1eb50",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "PS1": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/c83b859d-027b-5992-82dc-695010bbb9f4",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "C1": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/5df463e3-cc17-5e7f-98d6-2d1564804a81",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "C2": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/b0f932ef-35d4-5e25-8ea5-a21c8aa0d3eb",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "TP3": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/c491840a-2bda-5102-bc3f-d39b615c2c76",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "TP4": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/db532e26-c904-5232-8939-bbe1ade710df",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "U5": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/80ecaa37-d951-5b3b-8431-f9ee970eaa21",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "C3": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/a4924f2d-b2af-5681-a1b2-e20d5308259a",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "C4": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/ed119994-f685-5b49-8eb7-78107f9326ea",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "L2": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/d0fe0b88-7b2b-5890-a792-c075950350b8",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "C5": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/0d5d893d-6059-51cd-bf55-52307a882483",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "C6": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/d1f7a235-2190-541e-ba9e-9ba5fb41567c",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "R3": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/df63bec1-c2d4-5c2c-bd84-ece69caceee2",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "R4": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/765e4e9c-337f-5fa5-8eb6-069fca71c25d",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "U1": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/3c655bc5-fc60-52a0-9f6d-411292fede85",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C10": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/da1a609b-de18-5390-b4f2-08062e5d351e",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C11": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/ee68c5d8-5cde-5f54-80e7-566eb80a8a33",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C12": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/a6abfc2f-dd96-5c33-96ab-36aa9de5b1ef",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C13": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/184f3cda-0bd2-5a4e-8d39-c4be34c00a31",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C14": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/eb7bc891-7aac-55b0-9944-c4670869b622",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C15": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/f5faebbf-8f4e-5929-9c24-12eb79158040",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C16": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/6c5f771c-df91-50dc-bc1f-d92099cab4b7",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C17": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/b5c57000-edfa-557f-a3cb-fd76abced608",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C18": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/b363e4b5-4294-5c47-a2ba-260e58f59a78",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C19": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/8cdbf178-1ede-553a-af6a-204876a71bf2",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C20": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/fca4b044-3f1d-5612-8915-0873b967c4d5",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C21": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/ae9d499f-e832-5cfa-8097-df52eb46b80a",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C22": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/9def160b-56ce-5fd8-8834-ca020c31b1e0",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C23": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/88fdee0e-98e0-5836-b520-e4b97bbf7283",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "R10": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/9f55c519-7075-554d-a1dd-fd278fca78a4",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "L1": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/1f4a0aef-84e7-554b-9663-6501d2f4ae0f",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C24": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/aa6ef287-4500-5a68-b5ea-3f06da4e8313",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "Y1": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/b0f9ffc9-8382-55b7-9a76-623771300ced",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "R11": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/248caf3b-fc5a-5b0c-bb0a-76c0f415f741",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C25": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/6edbc9f8-1eec-50b8-9145-55159b5eb149",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C26": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/4ed06ff8-af13-55ed-8c1e-3758ed54d9a9",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "U2": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/ef063a16-3f77-596f-9b69-93ea6b42085f",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C27": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/115aba35-f22b-58c4-b301-5032684aafb7",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "R12": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/4a478a4c-237d-590c-b55e-1dd4eff82213",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "R13": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/438bd50b-4893-5115-a2c3-c10189d816e4",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "SW1": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/2e98db6a-4a86-5007-8db4-03656b3443b7",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "U3": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/fb5b9620-1472-524f-93f6-4d7314869d2f",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "C28": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/66407970-8626-5689-a4a1-99e5455593fd",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "R14": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/d534a28f-047c-59c7-99cd-8f0ad651dafa",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "SW2": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/9071bf92-016b-5b2d-9fa2-8f3ec38d741c",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "R15": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/72e64ae2-76fc-5c4d-9d24-4d760afa5bd6",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "J6": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/2b68cec0-5428-553a-9d3b-7719445e2fc3",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "TP1": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/df90d0bc-5968-5c03-b71b-899e767a9c05",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "TP2": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/5a9da921-41bc-57f6-89ec-8b5c44330f7c",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "R18": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/6d26a350-f793-5683-8d81-e5016faec1c2",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "D2": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/f70af0da-332c-5db2-9b17-9d8f2da41f8a",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "R19": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/d703a87d-c40b-5db0-a768-92c7c5f0575f",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "D3": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/fca89e55-282e-5fe1-adf3-02916d77a118",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "SW3": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/8c172e54-aa6c-5a41-915b-6ac984b38ba5",
+   "sheet": "mcu",
+   "sheetfile": "mcu.kicad_sch",
+   "sheetname": "MCU"
+  },
+  "U4": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/d5d6ecaa-f6f8-5019-a092-fd3fa2f749f0",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R20": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/7bfcdd55-5b02-5ade-a5fa-6ae0fd400986",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C30": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/2620866e-57b4-5b42-a9e1-9453096833ff",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C31": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/70954660-e9fb-5960-bc08-3c7ee7a4a563",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "Y2": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/74e19216-a6d3-5feb-8476-cced208b4cc5",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C32": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/b74730ae-96b2-5a3b-a181-e101887ed59f",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C33": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/34cdda2f-f134-5e92-a184-9bec68d9517d",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "FB1": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/d5c7fcab-901f-594c-b71f-1f7ef63cf601",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C34": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/63234bb1-4ac5-567d-8117-8e19a36f9903",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C35": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/2ebc8c3e-624c-5ecb-badc-4131b5a6ec1d",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C36": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/734570ee-3c91-5409-92bd-2638f51cefd9",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C37": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/3c48cf05-7fa0-5913-96f3-7436d40d8b47",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C38": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/45b3cffd-e199-5db0-a9fc-e6fe375e8466",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C39": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/4313f04b-41f4-5f6d-85a8-31351064179b",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R21": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/fc0cdd82-d736-59f6-be00-97a4ff1e0694",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R22": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/cee5acec-92e4-58b9-817d-10071ff356b1",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R23": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/3b740231-df82-5caa-9b7b-26dd16e11980",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C40": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/abedc3a6-37c7-59ac-9c3f-a3b63539fc40",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C41": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/19261845-3286-585f-b81e-81e80e96a19e",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C42": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/378adbdd-5d72-5e60-8ff6-2ff1ae51616e",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R24": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/19aeb52e-9a2e-5fd2-9bad-c135929c908a",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R25": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/9b107e79-5b95-5d28-b2a7-b0027ea31895",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C43": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/6468ac7f-e293-5efd-bdf4-0f10009659b3",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "J3": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/e0b2ce6d-49de-54e9-b9f3-5ea970b61dff",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R26": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/ecba91c6-ceca-521b-a5c1-9fa653db146a",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R27": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/82e49bbf-6dd3-52f7-b9e8-d9b9fd87b5d9",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "U6": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/f2c5de5d-5043-5249-a4fc-fe293a42280e",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R28": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/7ae4869e-8019-5db2-a6f6-f19b74d49795",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R29": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/3ca9ac14-8fa4-5edc-9e87-37e9a5646bf7",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C44": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/91eb2c95-2545-54d9-9fa2-267eb88f2cf1",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C45": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/a74aa7e7-2746-5383-a1a6-cb1908bc5826",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "U7": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/febf7584-0cd3-5b93-8927-171a3401ea9a",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "U8": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/a27b5b8c-6bf5-55d7-98dd-ab2c7f2e7b7e",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "U9": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/fe50350a-c10b-556c-ab59-d016919b5cb3",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C46": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/3efbd717-a99e-5361-b423-863d426e7b2c",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C47": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/9567ce11-86ae-575d-b2d9-869ea857507f",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R30": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/926b3f1a-8ce8-5bd4-8c5d-1ef48383612e",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R31": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/72746dcb-77fa-5bf6-874b-7c59d5b93b58",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "D4": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/761ac1b0-c85d-5933-a971-efd196465862",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C48": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/13373f32-c799-5a4d-813e-bfcf0b00043f",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R32": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/35dd09f4-5c87-54ac-b417-835654960529",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R33": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/2d1c45a5-0297-5b37-9932-8c6df1e4743e",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R34": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/c7c6591c-e828-5629-b6dc-4d90c1098aef",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C49": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/779b6b5a-4ff0-5ac7-a6e1-6aa600df3d69",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R35": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/67232bf5-3840-5506-94ad-4d8d7acc8815",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C50": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/03b54a1d-b700-5755-9cea-81b0e093cf50",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R36": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/a492d7da-6435-5dec-84f7-001d122c5c8d",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C51": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/33a989d5-dc13-5481-b2be-f1ef165de217",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C52": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/b68640d1-6896-5d17-b823-d17636dd9758",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C53": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/2b2d3f4c-b2b5-58b7-95dd-a58261f8f6c2",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C54": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/590d680e-e9a3-5865-acb1-445bd5336d32",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C55": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/73d0fa43-ef1a-5dfd-9156-42311c287766",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C56": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/4224a46b-83eb-5599-b64e-fce063cd2302",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "J4": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/97bf8172-bc2f-5b33-8db1-a39ab37a5dc9",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "J7": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/162166fc-6329-5fed-977c-0b9cc5f3ed20",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "R40": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/3975c90a-eb75-5907-9b65-69cc64b6cb56",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "R41": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/ac3628ce-d9bf-50f4-9827-ea2d869503ab",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "R42": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/6400abde-9aaf-5b3f-abda-8f241846a9e0",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "R43": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/3126153d-1b5d-5764-91fd-e25f6245651f",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "R44": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/9098331c-b62c-58ca-a558-e6bd5da35151",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "R45": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/f9de18c4-61c3-5a1e-a0d8-fe3cf4f8d1c8",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "C57": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/bd400e33-e90d-5bcb-92f5-1d01e658426c",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "C58": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/a78dedaf-d141-5b9d-829d-3eeb67e71040",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "H1": {
+   "path": "/17ba5613-e89f-5a26-8519-ad9edab8bc82",
+   "sheet": "root",
+   "sheetfile": "slic-wart.kicad_sch",
+   "sheetname": ""
+  },
+  "H2": {
+   "path": "/4ae3c49e-76b0-503a-a95b-748e4712748d",
+   "sheet": "root",
+   "sheetfile": "slic-wart.kicad_sch",
+   "sheetname": ""
+  },
+  "H3": {
+   "path": "/a7043b3b-1d1e-564d-8da3-6b19203c8cac",
+   "sheet": "root",
+   "sheetfile": "slic-wart.kicad_sch",
+   "sheetname": ""
+  },
+  "H4": {
+   "path": "/561933c6-87dd-5aa8-a6fb-4bab4a3dc51c",
+   "sheet": "root",
+   "sheetfile": "slic-wart.kicad_sch",
+   "sheetname": ""
+  }
+ }
+}

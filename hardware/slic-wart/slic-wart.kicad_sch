@@ -1,0 +1,625 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "9ef8b68c-092b-58bc-bf9c-830537b34764")
+	(paper "A3")
+	(title_block
+		(title "slic-wart rev A")
+		(date "2026-12-20")
+		(rev "A")
+		(company "slic-wart")
+		(comment 1 "Wall wart with a phone company inside")
+	)
+	(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(sheet
+		(at 25.4 50.8)
+		(size 60 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "75da60c9-b823-5b38-82fa-aa0e75beba63")
+		(property "Sheetname" "Power"
+			(at 25.4 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 25.4 76.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "AC input, isolated 5 V module, 3.3 V buck, bench 5 V pads"
+		(exclude_from_sim no)
+		(at 25.4 80.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0a2229f5-86c8-554e-ad34-e6e70d082847")
+	)
+	(sheet
+		(at 101.6 50.8)
+		(size 60 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6c2b69d0-1024-5506-9756-10f2eccebb8f")
+		(property "Sheetname" "MCU"
+			(at 101.6 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 101.6 76.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764"
+					(page "3")
+				)
+			)
+		)
+	)
+	(text "RP2350A, QSPI flash, optional PSRAM, clocks, debug"
+		(exclude_from_sim no)
+		(at 101.6 80.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d9c7f719-5a22-5aa9-9e85-3edfbe8fd562")
+	)
+	(sheet
+		(at 177.8 50.8)
+		(size 60 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "dc1ccedf-f75f-5418-8d8c-f288c3deed48")
+		(property "Sheetname" "Network"
+			(at 177.8 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "network.kicad_sch"
+			(at 177.8 76.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764"
+					(page "4")
+				)
+			)
+		)
+	)
+	(text "W5500 Ethernet with MagJack, RM2 WiFi"
+		(exclude_from_sim no)
+		(at 177.8 80.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fb4fc0b6-5c90-5a28-b8be-db554a74d0d7")
+	)
+	(sheet
+		(at 25.4 101.6)
+		(size 60 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "79e0583b-e046-5b07-97bd-790a75a094db")
+		(property "Sheetname" "Phone"
+			(at 25.4 100.8884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "phone.kicad_sch"
+			(at 25.4 127.1884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764"
+					(page "5")
+				)
+			)
+		)
+	)
+	(text "Ag1171 SLIC, RJ11, audio path"
+		(exclude_from_sim no)
+		(at 25.4 131.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0b8614eb-a317-5243-821b-168cc474efb4")
+	)
+	(sheet
+		(at 101.6 101.6)
+		(size 60 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cf2fe67f-2034-5356-a54e-a6dae9e1fbc2")
+		(property "Sheetname" "Storage"
+			(at 101.6 100.8884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "storage.kicad_sch"
+			(at 101.6 127.1884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764"
+					(page "6")
+				)
+			)
+		)
+	)
+	(text "microSD (SPI or 4-bit SDIO via PIO)"
+		(exclude_from_sim no)
+		(at 101.6 131.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "df3a4728-7c68-5c69-812c-e81bae0092bb")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 30 177.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "17ba5613-e89f-5a26-8519-ad9edab8bc82")
+		(property "Reference" "H1"
+			(at 30 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PM2414 boss, #4 screw"
+			(at 30 174.625 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "slic-wart:PM2414_Boss_Hole"
+			(at 30 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 30 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 30 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 45.24 177.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "4ae3c49e-76b0-503a-a95b-748e4712748d")
+		(property "Reference" "H2"
+			(at 45.24 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PM2414 boss, #4 screw"
+			(at 45.24 174.625 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "slic-wart:PM2414_Boss_Hole"
+			(at 45.24 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 45.24 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 45.24 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 60.48 177.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "a7043b3b-1d1e-564d-8da3-6b19203c8cac")
+		(property "Reference" "H3"
+			(at 60.48 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PM2414 boss, #4 screw"
+			(at 60.48 174.625 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "slic-wart:PM2414_Boss_Hole"
+			(at 60.48 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.48 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 60.48 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 75.72 177.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "561933c6-87dd-5aa8-a6fb-4bab4a3dc51c")
+		(property "Reference" "H4"
+			(at 75.72 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PM2414 boss, #4 screw"
+			(at 75.72 174.625 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "slic-wart:PM2414_Boss_Hole"
+			(at 75.72 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 75.72 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 75.72 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "Rev A notes:\n- Board outline, the four PCB-boss mounting holes and the two prong-tab slots are measured from the Polycase PM2414T02XWT STEP and locked in the layout.\n- Mains side (J1, J2, F1, RV1, PS1 input) keeps 6 mm from all low-voltage copper (custom DRC rule).\n- RP2350 GPIO map: see the MCU sheet labels. RM2 uses the Pico 2 W pins (GPIO23/24/25/29) so the SDK cyw43 driver works unchanged.\n- W5500 uses SPI0 on GPIO16-21, as on the WIZnet W5500-EVB-Pico2. microSD uses GPIO10-15 (SPI1, or 4-bit SDIO via PIO)."
+		(exclude_from_sim no)
+		(at 25.4 215.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1f7a9b7e-8da6-505e-b37e-cad2753eb541")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
