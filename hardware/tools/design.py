@@ -104,7 +104,7 @@ P('U4', 'Interface_Ethernet:W5500', 'W5500', 'Package_QFP:LQFP-48_7x7mm_P0.5mm',
    '45': None, '44': None, '43': None, '30': 'ETH_XI', '31': 'ETH_XO',
    '38': 'GND', '39': 'GND', '40': 'GND', '41': 'GND', '42': 'GND', '23': 'GND',
    '28': '+3V3', '29': 'GND', '4': '+3.3VA', '3': 'GND', '1': 'ETH_TXN', '2': 'ETH_TXP', '5': 'ETH_RXN', '6': 'ETH_RXP',
-   '24': None, '25': 'ETH_LINKLED', '26': None, '27': 'ETH_ACTLED', '10': 'ETH_EXRES', '18': None, '20': 'ETH_TOCAP', '22': 'ETH_1V2O'})
+   '24': None, '25': None, '26': None, '27': 'ETH_ACTLED', '10': 'ETH_EXRES', '18': None, '20': 'ETH_TOCAP', '22': 'ETH_1V2O'})
 R('R20', '12.4k 1%', 'ETH_EXRES', 'GND', S)
 C('C30', '4.7uF', 'ETH_TOCAP', 'GND', S)
 C('C31', '10nF', 'ETH_1V2O', 'GND', S)
@@ -129,7 +129,7 @@ P('J3', 'Connector:RJ45_Amphenol_RJMG1BD3B8K1ANR', 'RJMG1BD3B8K1ANR (MagJack)', 
   {'R1': 'ETH_TXP', 'R2': 'ETH_TXN', 'R4': '+3.3VA', 'R3': 'ETH_RDP', 'R6': 'ETH_RDN', 'R5': 'ETH_RXCT', 'R8': 'GND', 'SH': 'GND',
    'L1': '+3V3', 'L2': 'ETH_LED_Y', 'L4': '+3V3', 'L3': 'ETH_LED_G'})
 R('R26', '330R', 'ETH_LED_Y', 'ETH_ACTLED', S)
-R('R27', '330R', 'ETH_LED_G', 'ETH_LINKLED', S)
+R('R27', '330R', 'ETH_LED_G', 'GND', S)          # RJ45 LED used as the power light: on whenever 3V3 is up
 S = 'wifi'
 P('U6', 'slic-wart:RM2', 'Raspberry Pi RM2', 'slic-wart:RPi_RM2', S,
   {'1': 'GND', '2': None, '3': 'WL_CLK', '5': 'WL_DATA', '6': 'WL_DO', '8': None, '9': 'WL_CS', '10': 'WL_IRQ',
@@ -203,6 +203,10 @@ R('R46', '10k', 'BTN_USER', '+3V3', S, fp=R0402)
 P('J6', 'Connector:Conn_ARM_SWD_TagConnect_TC2030-NL', 'SWD (TC2030-NL)', 'Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical', S,
   {'1': '+3V3', '2': 'SWDIO', '3': 'RUN', '4': 'SWCLK', '5': 'GND', '6': None}, desc='SWD to the core card through J10')
 
+# Message-waiting light: a 5 mm red LED glued into the case, on wires. LED_DATA (GPIO8) high = lit.
+R('R47', '150R', 'LED_DATA', 'MWI_A', S)
+P('J8', 'Connector_Generic:Conn_01x02', 'MWI LED (JST PH, 1 = anode)', 'Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical', S, {'1': 'MWI_A', '2': 'GND'})
+
 # ---------------- Root: mechanical ----------------
 S = 'root'
 for i in range(1, 5):
@@ -213,7 +217,7 @@ ALL_SHEETS = {
              ('network', 'Network', 'W5500 Ethernet with MagJack'),
              ('phone', 'Phone', 'Ag1171 SLIC, RJ11, audio path'),
              ('storage', 'Storage', 'microSD (SPI or 4-bit SDIO via PIO)'),
-             ('ui', 'Core card and UI', 'Core card connector, SWD, user button, status LED')],
+             ('ui', 'Core card and UI', 'Core card connector, SWD, user button, message light')],
     'core': [('mcu', 'MCU', 'RP2350A, QSPI flash, optional PSRAM, clocks, debug'),
              ('wifi', 'WiFi', 'Raspberry Pi RM2'),
              ('coreio', 'Main board connector', 'Right-angle 2x16 1.27 mm header to the main board')],

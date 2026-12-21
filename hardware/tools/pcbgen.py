@@ -182,6 +182,7 @@ if MAIN:
         if found: break
     side, rot, q1 = found
     place('J10', 3.0 + CARD_DX - q1[0], (CARD_Z + 0.8 + 2.47) - q1[1], rot, side, lock=True)
+    place('J8', 30.2, -21.2, 90)                  # MWI LED connector (JST PH, through-hole), > 6 mm from the fuse clips
     place('C1', 22.5, -18.15, 270)                 # 470 uF bulk on +5V, just past the right end of the core card
 
     # ---------- back side (faces the plug face, ~5.5 mm of height; low voltage only, x < LVX) ----------
@@ -447,7 +448,7 @@ if MAIN:
         ('R35', (14, 15)), ('C50', (14, 15)), ('R36', (14, 15)), ('C51', (14, 15)), ('C52', (14, 15)),
         ('R40', near('J7', 0, 8)), ('R41', near('J7', 0, 8)), ('R42', near('J7', 0, 8)), ('R43', near('J7', 0, 8)),
         ('R44', near('J7', 0, 8)), ('R45', near('J7', 0, 8)), ('C57', near('J7', 0, 8)), ('C58', near('J7', 0, 8)),
-        ('TP3', (-12, 8)), ('TP4', (-12, 8)), ('SW3', (-6, 4)), ('R46', (-6, 4)), ('J6', (4, -6)),
+        ('TP3', (-12, 8)), ('TP4', (-12, 8)), ('SW3', (-6, 4)), ('R46', (-6, 4)), ('R47', near('J10', 13, 2)), ('J6', (4, -6)),
     ]
 else:
     autoplace('Y1', -20.5, 4.0)    # 12 MHz crystal, beside the XIN/XOUT pins (21, 22) on the chip's -x side
@@ -534,8 +535,8 @@ def text(msg, layer, at, size=1.0, mirror=False):
 if MAIN:
     # LV pour: x < LVX near the HLK's AC pins, out to 19.5 past |z| 11.5 (still > 6 mm from every mains pad)
     lv = [(-BX, -BZ), (19.5, -BZ), (19.5, -11.5), (LVX, -11.5), (LVX, 11.5), (19.5, 11.5), (19.5, BZ), (-BX, BZ)]
-    # and out to 24.5 around the bulk cap, below z = -17
-    lv[1:2] = [(24.5, -BZ), (24.5, -17.0), (19.5, -17.0)]
+    # and out to 33 around the bulk cap and the MWI connector, below z = -17
+    lv[1:2] = [(33.0, -BZ), (33.0, -17.0), (19.5, -17.0)]
     zone(pcbnew.F_Cu, lv); zone(pcbnew.B_Cu, lv)
     for lay in (pcbnew.F_SilkS, pcbnew.B_SilkS):
         for k in range(0, 24):
