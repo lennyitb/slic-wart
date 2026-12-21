@@ -386,6 +386,24 @@
    "sheetfile": "phone.kicad_sch",
    "sheetname": "Phone"
   },
+  "D1": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/b42b1f1f-6194-57fd-a14d-4ee08faaea3f",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "D2": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/38751e64-e0cf-57cb-b3c6-91e92e561744",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R37": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/834ed470-b84a-52c4-a699-2cd260bb9cf4",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
   "C55": {
    "path": "/79e0583b-e046-5b07-97bd-790a75a094db/73d0fa43-ef1a-5dfd-9156-42311c287766",
    "sheet": "phone",

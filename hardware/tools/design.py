@@ -157,12 +157,16 @@ R('R33', '100k', 'AUDIO_AC', 'GND', S)
 R('R34', '1k', 'AUDIO_AC', 'AUDIO_IN', S)
 C('C49', '10nF', 'AUDIO_IN', 'GND', S)
 R('R35', '2.2k', 'AUDIO_PWM', 'AUD_F1', S)
-C('C50', '10nF', 'AUD_F1', 'GND', S)
+C('C50', '4.7nF', 'AUD_F1', 'GND', S)
 R('R36', '2.2k', 'AUD_F1', 'AUD_F2', S)
-C('C51', '10nF', 'AUD_F2', 'GND', S)
+C('C51', '4.7nF', 'AUD_F2', 'GND', S)
 C('C52', '10nF', 'AUD_F2', 'SLIC_VIN', S)
-C('C53', '10nF 100V', 'LINE_TIP', 'GND', S, fp=C0805)
-C('C54', '10nF 100V', 'LINE_RING', 'GND', S, fp=C0805)
+C('C53', '10nF 250V', 'LINE_TIP', 'GND', S, fp=C0805)
+C('C54', '10nF 250V', 'LINE_RING', 'GND', S, fp=C0805)
+# Line protection from the Ag1171 datasheet (section 4.2, figure 4): a bridge steers either wire into one 82 V clamp.
+P('D1', 'Diode_Bridge:MB4S', 'MB4S', 'Package_TO_SOT_SMD:TO-269AA', S, {'1': 'LINE_TIP', '2': 'LINE_RING', '3': 'LINE_CLAMP', '4': 'GND'})
+P('D2', 'Device:D_Zener', 'P6SMB82A (82 V unidirectional TVS)', 'Diode_SMD:D_SMB', S, {'1': 'LINE_CLAMP', '2': 'GND'})
+R('R37', '39k 1%', 'LINE_TIP', 'LINE_RING', S, fp='Resistor_SMD:R_1206_3216Metric')   # DC bias for on-hook transmission (caller ID); 1206 for the power while ringing
 C('C55', '47uF', '+5V', 'GND', S, fp='Capacitor_SMD:C_1206_3216Metric')
 C('C56', '100nF', '+5V', 'GND', S)
 P('J4', 'Connector:RJ12', 'RJ11 (6P4C)', 'Connector_RJ:RJ12_Amphenol_54601-x06_Horizontal', S,
@@ -170,7 +174,7 @@ P('J4', 'Connector:RJ12', 'RJ11 (6P4C)', 'Connector_RJ:RJ12_Amphenol_54601-x06_H
 
 # ---------------- Storage ----------------
 S = 'storage'
-P('J7', 'Connector:Micro_SD_Card_Det_Hirose_DM3AT', 'microSD (Hirose DM3D-SF)', 'Connector_Card:microSD_HC_Hirose_DM3D-SF', S,
+P('J7', 'Connector:Micro_SD_Card_Det_Hirose_DM3AT', 'microSD push-push (Hirose DM3AT-SF-PEJM5)', 'Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5', S,
   {'1': 'SD_D2', '2': 'SD_D3', '3': 'SD_CMD', '4': '+3V3', '5': 'SD_CLK', '6': 'GND', '7': 'SD_D0', '8': 'SD_D1',
    '10': 'SD_DET', '9': 'GND', '11': 'GND'})
 for ref, n in [('R40', 'SD_CMD'), ('R41', 'SD_D0'), ('R42', 'SD_D1'), ('R43', 'SD_D2'), ('R44', 'SD_D3'), ('R45', 'SD_DET')]:
@@ -187,7 +191,7 @@ J10_PINS = {'1': '+3V3', '2': '+3V3', '3': 'GND', '4': 'GND', '5': 'ETH_SCK', '6
 S = 'coreio'
 P('J10', 'Connector_Generic:Conn_02x16_Odd_Even', 'To main board (right-angle 2x16 1.27 mm)', 'Connector_PinHeader_1.27mm:PinHeader_2x16_P1.27mm_Horizontal',
   S, J10_PINS, desc='Right-angle header; its tails solder straight into the main board')
-C('C59', '22uF 6.3V', '+3V3', 'GND', S, fp=C0402)   # card bulk (also covers the RM2); 0402 X5R (Samsung CL05A226MQ5N6NC) is all that fits
+C('C59', '22uF 6.3V', '+3V3', 'GND', S, fp=C0805)   # card bulk, next to the RM2 supply pins
 FLAG(S, '+3V3')
 FLAG(S, 'GND')
 

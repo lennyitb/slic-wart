@@ -38,27 +38,39 @@ the J10 header) go in by hand or by wave.
   MOV, bulk cap and the core card. The back (B) side faces the plug face and has about 5.6 mm (about 1 mm over the prong
   weld disc). The W5500, buck, SLIC level shifters, audio filter, microSD, user button
   (SW3) and the TC2030 SWD pads (J6) go there, along with every other SMD part.
-- microSD (J7, Hirose DM3D-SF) is on the back side at the long edge on the core-card side, about 20 mm from the jack
-  end. The card goes in through a slot you cut in the side wall.
-- Mains: the net class `Mains` (AC_*) and `slic-wart.kicad_dru` require 6 mm from mains copper to low-voltage copper
-  and 2.5 mm between the two mains nets. The GND pours stop at x = +15.5 mm from the board center
-  next to the HLK's AC pins and at +19.5 mm past |z| = 11.5 mm. The 6 mm rule, not
+- microSD (J7, Hirose DM3AT-SF-PEJM5, push-push) is on the back side at the long edge on the core-card side, centered at
+  x = -11.5 mm. The card goes in through a slot you cut in the side wall. The wall is about 3.4 mm thick there. Measured
+  against the outer face, the card's end sits about 2.9 mm inside when locked, 3.7 mm inside when pushed to release, and
+  1.1 mm outside when ejected. So the slot also needs a fingertip-sized scoop in the wall.
+- RJ11 line protection is the circuit from the Ag1171 datasheet (section 4.2, figure 4): D1 (MB4S bridge) steers either
+  wire into D2 (P6SMB82A, an 82 V clamp). R37 (39k across tip and ring) lets the SLIC send audio while on hook, which
+  caller ID needs. It adds about 18 mA of idle current.
+- Ag1171 supply caps C55 and C56 sit at pins 12 and 13, and D4 sits at pin 14 (PD), which the datasheet calls a
+  sensitive node. Keep that trace short.
+- Mains: `slic-wart.kicad_dru` requires 6 mm from mains copper to low-voltage copper and 2.5 mm between mains nets. The
+  rules match the net names (`AC_*`), not the `Mains` net class, so they still work if the net classes are lost. Keep the
+  `AC_` prefix on any new mains net. The GND pours stop at x = +15.5 mm from the board center
+  next to the HLK's AC pins and at +19.5 mm past |z| = 11.5 mm, except around C1, where they reach x = +24.5 mm below z = -17 mm. The 6 mm rule, not
   the pour edge, is the real limit.
 - Fuse: a 5x20 mm glass slow-blow (T1A 250 VAC, for example Bel 5ST 1-R) in two Bel FC-203-22 PCB clips, lying across
   the board between the HLK and the blades. The HLK sits 3.5 mm closer to the jacks than before to make room.
+  The unfused clip (AC_A) is the one next to its own blade (J1).
 - Bring-up: bench 5 V on TP3 and TP4. SWD is the TC2030 footprint J6 on the main board's back side, wired to the
   RP2350 through J10. UART0 is on test pads TP1/TP2 on the core card.
 
 ## Core card
 
-- 46.5 x 21 mm, 4 layers (F, In1 GND, In2 3V3, B), 1.6 mm. It stands at z = -20.6 mm, from x = -33 to +13.5 mm
-  (main-board coordinates, origin at the board center), with its top edge roughly 1.5 mm below the case front (depends on how far the header tails go in).
+- 46.5 x 24.5 mm, 4 layers (F, In1 GND, In2 3V3, B), 1.6 mm. It stands at z = -20.6 mm, from x = -28.75 to +17.75 mm
+  (main-board coordinates, origin at the board center). Its top edge is about 1 mm below the inside of the case front,
+  counting 0.4 mm of header body under the card. Check this on the first build before closing the case.
 - All parts are on the B side (faces the HLK): RP2350A, its regulator and decoupling, RM2, flash (W25Q128JVSIQ), PSRAM,
   12 MHz crystal and the header body. The F side is bare GND pour.
 - There are no BOOTSEL or RUN buttons. BOOTSEL is test pad TP5 (short it to GND at power-up). RUN comes out on J10 and
   the TC2030, so the debugger can reset the chip, and OTA covers the rest.
-- The RM2 antenna is at the card's top edge, pointing at the case front. The keep-out (35.5 mm wide, 13.5 mm past the
-  module end) is cut out of all four layers.
+- The RM2 antenna is at the card's top edge, pointing at the case front. The card is tall so that the antenna end (about
+  the top 5 mm) reaches about 3 mm above the HLK module instead of sitting fully beside it. The
+  keep-out (35.5 mm wide, 13.5 mm past the module end) is cut out of all four layers.
+
 ### RP2350 power (copied from the Raspberry Pi reference)
 
 - Source: `RPI-RP2350A-MINIMAL_R4-S1` from https://datasheets.raspberrypi.com/rp2350/Minimal-KiCAD.zip (MIT license,
@@ -157,12 +169,12 @@ footprint if you want to swap.
 ## Things to check before ordering
 
 - The right-angle header's tail offsets (see "Core card").
-- HLK-10M05 height against the case (about 25 mm on the top side) and its creepage to the prong tabs.
-- The Ag1171 input thresholds at 5 V. F/R and RM are level-shifted with 74AHCT1G125 buffers to be safe, and SHK comes
-  back through a 10k/20k divider.
+- HLK-10M05 height against the case (25.9 mm on the top side; resellers list the module at 21.8 mm) and its creepage to the prong tabs.
 - The RJ45 LED pins. On the RJMG1BD3B8K1ANR symbol, L1 and L4 are anodes tied to 3V3 and the LEDs sink into the
   W5500.
-- There is no surge protection on the RJ11 side beyond the 100 V tip/ring caps.
+- The RJ11 protection is for phones inside the building only, not for wiring that runs outdoors.
+- The microSD card positions above come from Hirose's catalog dimensions. Check them against the current drawing before
+  cutting the case.
 
 ## Regenerating
 

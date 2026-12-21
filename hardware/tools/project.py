@@ -30,10 +30,11 @@ d['board']['design_settings']['via_dimensions'] = [{"diameter": 0.0, "drill": 0.
 json.dump(d, open(f'{prj}/{NAME}.kicad_pro', 'w'), indent=2)
 open(f'{prj}/{NAME}.kicad_dru', 'w').write('''(version 1)
 # Mains (AC_* nets) need creepage to everything low-voltage. 6 mm is the plan-doc figure for reinforced isolation at 120/240 VAC.
+# These match net names, not the Mains net class, so they keep working if the project's net classes are ever lost.
 (rule "Mains to low voltage"
-  (condition "A.NetClass == 'Mains' && B.NetClass != 'Mains' && B.Type != 'Hole'")
+  (condition "A.NetName == 'AC_*' && B.NetName != 'AC_*' && B.Type != 'Hole'")
   (constraint clearance (min 6mm)))
 (rule "Mains to mains"
-  (condition "A.NetClass == 'Mains' && B.NetClass == 'Mains'")
+  (condition "A.NetName == 'AC_*' && B.NetName == 'AC_*'")
   (constraint clearance (min 2.5mm)))
 ''')

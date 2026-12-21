@@ -155,7 +155,8 @@ if MAIN:
     HLK_X0 = 22.0    # AC pins x (slid 3.5 mm toward the jacks to make room for the 5x20 fuse clips)
     place('PS1', HLK_X0, -3.9, 180)               # origin = pin 1; body spans x -24.3..25.8, z +-15.5
     # 5x20 glass fuse in two Bel FC-203-22 clips, lying along z between the module and the blades, centered at (30.5, 0)
-    for rot in (0, 90, 180, 270):
+    # rot 270 puts the unfused clip (AC_A) next to its own blade (J1), so live copper never passes the other blade
+    for rot in (270, 90, 180, 0):
         place('F1', 0, 0, rot)
         pads = [(pcbnew.ToMM(pd.GetPosition().x) - OX, OY - pcbnew.ToMM(pd.GetPosition().y)) for pd in fps['F1'].Pads()]
         xs, zs = [q[0] for q in pads], [q[1] for q in pads]
@@ -166,9 +167,9 @@ if MAIN:
     place('U7', -23.59, 20.75, 0)                 # Ag1171, pin 1 toward the jacks; body x -32.5..28.5
     place('J3', -30.83, -2.75, 270)               # RJ45 MagJack, mouth at the left edge, between the PCB bosses
     place('J4', -31.28, 12.89, 270)               # RJ11 (6P4C), mouth at the left edge
-    # J10: holes for the core card's right-angle header tails. The card stands at z = -20.2 (1.6 mm thick, B face at -19.4);
+    # J10: holes for the core card's right-angle header tails. The card stands at z = -20.6 (1.6 mm thick, B face at -19.8);
     # its tails come down 1.2 mm (even pins) and 2.47 mm (odd pins) off the card face. Check against the header's drawing.
-    CARD_Z, CARD_DX = -20.6, -9.75     # card center plane; device x = card x + CARD_DX
+    CARD_Z, CARD_DX = -20.6, -5.5     # card center plane; device x = card x + CARD_DX
     found = None
     for side in ('F', 'B'):
         for rot in (0, 90, 180, 270):
@@ -181,31 +182,42 @@ if MAIN:
         if found: break
     side, rot, q1 = found
     place('J10', 3.0 + CARD_DX - q1[0], (CARD_Z + 0.8 + 2.47) - q1[1], rot, side, lock=True)
-    place('C1', 16.5, -19.9, 0)                   # 470 uF bulk on +5V, just past the right end of the core card
+    place('C1', 22.5, -18.15, 270)                 # 470 uF bulk on +5V, just past the right end of the core card
 
     # ---------- back side (faces the plug face, ~5.5 mm of height; low voltage only, x < LVX) ----------
     B = 'B'
-    place('U4', -21.5, -3.0, 0, B)                # W5500
-    place('Y2', -14.5, -3.0, 90, B)               # 25 MHz
-    place('J7', -17.4, -17.55, 180, B)            # microSD, card slot through the long side wall (cut a slot in the case)
+    place('U4', -21.5, -1.5, 0, B)                # W5500
+    place('Y2', -14.5, -1.5, 90, B)               # 25 MHz
+    # push-push microSD between the HLK's GND pin and J10; pads as close to the edge as the 0.3 mm copper rule allows.
+    # Card end from the socket origin (Hirose): 9.725 locked, 8.925 fully pushed, 13.725 ejected.
+    place('J7', -11.55, -15.65, 180, B)
     place('U5', -11.5, 13.0, 0, B)                # 3.3 V buck
     place('L2', -5.5, 13.0, 0, B)
     place('U8', 2.5, 15.5, 0, B)
     place('U9', 7.5, 15.5, 0, B)
-    place('D4', 12.0, 15.5, 0, B)
+    # RJ11 line protection, between the RJ11 pins and Ag1171 pins 1/2 (RING/TIP)
+    place('D1', -29.24, 18.24, 0, B)              # bridge
+    place('D2', -25.7, 12.0, 0, B)                # 82 V clamp
+    place('R37', -22.3, 18.5, 180, B)             # tip-ring bias
+    place('C53', -22.8, 16.2, 0, B)
+    place('C54', -19.0, 16.2, 0, B)
+    place('D4', 19.2, 18.2, 180, B)               # PD clamp diode right at Ag1171 pin 14 (sensitive node)
+    place('C56', 15.8, 18.9, 180, B)               # Ag1171 supply decoupling across pins 12 (GND) and 13 (+5V)
+    place('C55', 14.9, 16.7, 180, B)
 
 else:
-    # ---------- core card: 46.5 x 21 mm, stands on edge on the main board top side ----------
-    # Card coordinates: x along the card (device x = card x - 9.75), z up the card (z = -10.5 is the edge at the main board).
+    # ---------- core card: 46.5 x 24.5 mm, stands on edge on the main board top side ----------
+    # Card coordinates: x along the card (device x = card x - 5.5), z up the card (z = -10.5 is the edge at the main board).
     # F side = face toward the case wall (RM2, memories); B side = face toward the HLK module (RP2350, header body).
-    CX, CZ = 23.25, 10.5
+    # The top edge is 3.5 mm higher than the RP2350 section needs, to lift the RM2 antenna past the top of the HLK module.
+    CX, CZ, CT = 23.25, 10.5, 14.0      # half width, bottom edge (-CZ), top edge
     BX, BZ = CX, CZ
     def edge_line(a, b):
         s = pcbnew.PCB_SHAPE(board, pcbnew.SHAPE_T_SEGMENT)
         s.SetLayer(pcbnew.Edge_Cuts); s.SetWidth(MM(0.1))
         s.SetStart(P(*a)); s.SetEnd(P(*b)); s.SetLocked(True)
         board.Add(s)
-    cpts = [(-CX, -CZ), (CX, -CZ), (CX, CZ), (-CX, CZ)]
+    cpts = [(-CX, -CZ), (CX, -CZ), (CX, CT), (-CX, CT)]
     for a, b in zip(cpts, cpts[1:] + cpts[:1]):
         edge_line(a, b)
     B = 'B'
@@ -236,7 +248,7 @@ else:
     place('U6', 0, 0, 180, B)
     x0, z0, x1, z1 = bbox_case(fps['U6'])
     mod_bot = min(pad_case(fps['U6'], str(n))[1] for n in range(1, 22)) - 0.5   # bottom pads sit on the module edge
-    place('U6', (CX - 0.4) - x1, (CZ - 16.5) - mod_bot, 180, B)                      # antenna end flush with the card top
+    place('U6', (CX - 0.4) - x1, (CT - 16.5) - mod_bot, 180, B)                      # antenna end flush with the card top
     pz = [pad_case(fps['U6'], str(n))[1] for n in range(1, 22)]
     RM2_BOT = min(pz) - 0.5
     RM2_X = pcbnew.ToMM(fps['U6'].GetPosition().x) - OX
@@ -284,10 +296,11 @@ def mark_fixed():
         mark_rect(-49, -25.5, 49, -BZ + 0.4); mark_rect(-49, BZ - 0.4, 49, 25.5)
         for (sx_, sz_) in SCREW:
             mark_rect(sx_ - 4.8, sz_ - 4.8, sx_ + 4.8, sz_ + 4.8)
-        mark_rect(LVX, -25.5, 49, 25.5)
+        mark_rect(LVX, -11.9, 49, 11.9)
+        mark_rect(19.4, -25.5, 49, 25.5)
     else:
         mark_rect(-49, -25.5, -CX + 0.4, 25.5); mark_rect(CX - 0.4, -25.5, 49, 25.5)
-        mark_rect(-49, -25.5, 49, -CZ + 0.4); mark_rect(-49, CZ - 0.4, 49, 25.5)
+        mark_rect(-49, -25.5, 49, -CZ + 0.4); mark_rect(-49, CT - 0.4, 49, 25.5)
         mark_rect(RF_X0, RF_Z, 49, 25.5)                 # RM2 RF keep-out (no copper on any layer)
     for ref, fp in fps.items():
         if fp.IsFlipped():
@@ -432,7 +445,6 @@ if MAIN:
         ('C46', near('U8')), ('C47', near('U9')), ('R30', (10, 12)), ('R31', (10, 12)),
         ('C48', (14, 15)), ('R32', (14, 15)), ('R33', (14, 15)), ('R34', (14, 15)), ('C49', (14, 15)),
         ('R35', (14, 15)), ('C50', (14, 15)), ('R36', (14, 15)), ('C51', (14, 15)), ('C52', (14, 15)),
-        ('C53', (-18, 17)), ('C54', (-18, 17)), ('C55', (0, 18)), ('C56', (0, 18)),
         ('R40', near('J7', 0, 8)), ('R41', near('J7', 0, 8)), ('R42', near('J7', 0, 8)), ('R43', near('J7', 0, 8)),
         ('R44', near('J7', 0, 8)), ('R45', near('J7', 0, 8)), ('C57', near('J7', 0, 8)), ('C58', near('J7', 0, 8)),
         ('TP3', (-12, 8)), ('TP4', (-12, 8)), ('SW3', (-6, 4)), ('R46', (-6, 4)), ('J6', (4, -6)),
@@ -440,11 +452,11 @@ if MAIN:
 else:
     autoplace('Y1', -20.5, 4.0)    # 12 MHz crystal, beside the XIN/XOUT pins (21, 22) on the chip's -x side
     targets = [
+        ('C45', (11.0, -4.6)), ('C59', (15.0, -5.1)),   # RM2 supply caps, in the strip between the RM2 and J10
         ('C24', near('U1', 9, 0)), ('R11', near('Y1', 0, 3)), ('C25', near('Y1', 0, 3)), ('C26', near('Y1', 0, 3)),
         ('C27', near('U2')), ('R12', near('U2')), ('R13', near('U2')), ('C28', near('U3')), ('R14', near('U3')),
         ('R15', near('U1', 0, -9)), ('TP1', (-4, -9)), ('TP2', (-4, -9)), ('TP5', near('U2', -2, 4)),
-        ('R28', near('U6', -6, 0)), ('R29', near('U6', -6, 0)), ('C45', near('U6', -3, 0)),
-        ('C59', (-19.0, 9.6)),   # +3V3 bulk: only free spot is along the top edge; the In2 plane carries it
+        ('R28', near('U6', -6, 0)), ('R29', near('U6', -6, 0)),
     ]
 for ref, (tx, tz) in targets:
     autoplace(ref, tx, tz, 0)
@@ -477,7 +489,7 @@ if not MAIN:
             ob = z.Outline().BBox(); obst.append(kpoly(ob, 0.0))
     obst = unary_union(obst)
     rb = RZ3.Outline().BBox()
-    region = kpoly(rb, -0.6).intersection(Polygon([K(-CX + 0.9, -CZ + 0.9), K(CX - 0.9, -CZ + 0.9), K(CX - 0.9, CZ - 0.9), K(-CX + 0.9, CZ - 0.9)]))
+    region = kpoly(rb, -0.6).intersection(Polygon([K(-CX + 0.9, -CZ + 0.9), K(CX - 0.9, -CZ + 0.9), K(CX - 0.9, CT - 0.9), K(-CX + 0.9, CT - 0.9)]))
     uc = fps['U1'].GetPosition(); uc = (pcbnew.ToMM(uc.x), pcbnew.ToMM(uc.y))
     x0_, y0_, x1_, y1_ = region.bounds
     k = 0.1
@@ -522,6 +534,8 @@ def text(msg, layer, at, size=1.0, mirror=False):
 if MAIN:
     # LV pour: x < LVX near the HLK's AC pins, out to 19.5 past |z| 11.5 (still > 6 mm from every mains pad)
     lv = [(-BX, -BZ), (19.5, -BZ), (19.5, -11.5), (LVX, -11.5), (LVX, 11.5), (19.5, 11.5), (19.5, BZ), (-BX, BZ)]
+    # and out to 24.5 around the bulk cap, below z = -17
+    lv[1:2] = [(24.5, -BZ), (24.5, -17.0), (19.5, -17.0)]
     zone(pcbnew.F_Cu, lv); zone(pcbnew.B_Cu, lv)
     for lay in (pcbnew.F_SilkS, pcbnew.B_SilkS):
         for k in range(0, 24):
@@ -531,12 +545,13 @@ if MAIN:
     text('MAINS: 6 mm creepage to LV copper', pcbnew.F_Fab, (21.0, -BZ + 2.5))
     # where the core card stands (top side)
     cz0, cz1 = CARD_Z - 0.8, CARD_Z + 0.8
-    for a_, b_ in [((-33.0, cz0), (13.5, cz0)), ((13.5, cz0), (13.5, cz1)), ((13.5, cz1), (-33.0, cz1)), ((-33.0, cz1), (-33.0, cz0))]:
+    cx0, cx1 = CARD_DX - 23.25, CARD_DX + 23.25
+    for a_, b_ in [((cx0, cz0), (cx1, cz0)), ((cx1, cz0), (cx1, cz1)), ((cx1, cz1), (cx0, cz1)), ((cx0, cz1), (cx0, cz0))]:
         silk_line(a_, b_, pcbnew.F_SilkS)
     text('CORE CARD', pcbnew.F_SilkS, (-24.0, CARD_Z - 2.0), 1.0)
     text('slic-wart rev A', pcbnew.B_SilkS, (-20, 21.5), 1.2, True)
 else:
-    card = [(-CX, -CZ), (CX, -CZ), (CX, CZ), (-CX, CZ)]
+    card = [(-CX, -CZ), (CX, -CZ), (CX, CT), (-CX, CT)]
     for lay in (pcbnew.F_Cu, pcbnew.B_Cu, pcbnew.In1_Cu):
         zone(lay, card)
     zone(PL, card, '+3V3')
