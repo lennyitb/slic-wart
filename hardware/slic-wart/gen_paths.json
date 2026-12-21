@@ -1,0 +1,528 @@
+{
+ "root": "9ef8b68c-092b-58bc-bf9c-830537b34764",
+ "sheets": {
+  "power": "75da60c9-b823-5b38-82fa-aa0e75beba63",
+  "network": "dc1ccedf-f75f-5418-8d8c-f288c3deed48",
+  "phone": "79e0583b-e046-5b07-97bd-790a75a094db",
+  "storage": "cf2fe67f-2034-5356-a54e-a6dae9e1fbc2",
+  "ui": "251a7a41-1ac1-574c-841c-a32ea9035d1f"
+ },
+ "parts": {
+  "J1": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/cc7a87a5-df56-525c-a235-74f1c9035a31",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "J2": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/f55b6189-d1f3-52d3-9e63-0b7df0440535",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "F1": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/d2ba98db-0b78-5dc3-8f0f-b6b52a489056",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "RV1": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/2c814afc-c81b-54fa-b0fe-ef5e34c1eb50",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "PS1": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/c83b859d-027b-5992-82dc-695010bbb9f4",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "C1": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/5df463e3-cc17-5e7f-98d6-2d1564804a81",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "C2": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/b0f932ef-35d4-5e25-8ea5-a21c8aa0d3eb",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "TP3": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/c491840a-2bda-5102-bc3f-d39b615c2c76",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "TP4": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/db532e26-c904-5232-8939-bbe1ade710df",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "U5": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/80ecaa37-d951-5b3b-8431-f9ee970eaa21",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "C3": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/a4924f2d-b2af-5681-a1b2-e20d5308259a",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "C4": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/ed119994-f685-5b49-8eb7-78107f9326ea",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "L2": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/d0fe0b88-7b2b-5890-a792-c075950350b8",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "C5": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/0d5d893d-6059-51cd-bf55-52307a882483",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "C6": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/d1f7a235-2190-541e-ba9e-9ba5fb41567c",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "R3": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/df63bec1-c2d4-5c2c-bd84-ece69caceee2",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "R4": {
+   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/765e4e9c-337f-5fa5-8eb6-069fca71c25d",
+   "sheet": "power",
+   "sheetfile": "power.kicad_sch",
+   "sheetname": "Power"
+  },
+  "U4": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/d5d6ecaa-f6f8-5019-a092-fd3fa2f749f0",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R20": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/7bfcdd55-5b02-5ade-a5fa-6ae0fd400986",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C30": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/2620866e-57b4-5b42-a9e1-9453096833ff",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C31": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/70954660-e9fb-5960-bc08-3c7ee7a4a563",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "Y2": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/74e19216-a6d3-5feb-8476-cced208b4cc5",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C32": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/b74730ae-96b2-5a3b-a181-e101887ed59f",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C33": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/34cdda2f-f134-5e92-a184-9bec68d9517d",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "FB1": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/d5c7fcab-901f-594c-b71f-1f7ef63cf601",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C34": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/63234bb1-4ac5-567d-8117-8e19a36f9903",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C35": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/2ebc8c3e-624c-5ecb-badc-4131b5a6ec1d",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C36": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/734570ee-3c91-5409-92bd-2638f51cefd9",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C37": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/3c48cf05-7fa0-5913-96f3-7436d40d8b47",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C38": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/45b3cffd-e199-5db0-a9fc-e6fe375e8466",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C39": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/4313f04b-41f4-5f6d-85a8-31351064179b",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R21": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/fc0cdd82-d736-59f6-be00-97a4ff1e0694",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R22": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/cee5acec-92e4-58b9-817d-10071ff356b1",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R23": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/3b740231-df82-5caa-9b7b-26dd16e11980",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C40": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/abedc3a6-37c7-59ac-9c3f-a3b63539fc40",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C41": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/19261845-3286-585f-b81e-81e80e96a19e",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C42": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/378adbdd-5d72-5e60-8ff6-2ff1ae51616e",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R24": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/19aeb52e-9a2e-5fd2-9bad-c135929c908a",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R25": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/9b107e79-5b95-5d28-b2a7-b0027ea31895",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "C43": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/6468ac7f-e293-5efd-bdf4-0f10009659b3",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "J3": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/e0b2ce6d-49de-54e9-b9f3-5ea970b61dff",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R26": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/ecba91c6-ceca-521b-a5c1-9fa653db146a",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "R27": {
+   "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/82e49bbf-6dd3-52f7-b9e8-d9b9fd87b5d9",
+   "sheet": "network",
+   "sheetfile": "network.kicad_sch",
+   "sheetname": "Network"
+  },
+  "U7": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/febf7584-0cd3-5b93-8927-171a3401ea9a",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "U8": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/a27b5b8c-6bf5-55d7-98dd-ab2c7f2e7b7e",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "U9": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/fe50350a-c10b-556c-ab59-d016919b5cb3",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C46": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/3efbd717-a99e-5361-b423-863d426e7b2c",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C47": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/9567ce11-86ae-575d-b2d9-869ea857507f",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R30": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/926b3f1a-8ce8-5bd4-8c5d-1ef48383612e",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R31": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/72746dcb-77fa-5bf6-874b-7c59d5b93b58",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "D4": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/761ac1b0-c85d-5933-a971-efd196465862",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C48": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/13373f32-c799-5a4d-813e-bfcf0b00043f",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R32": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/35dd09f4-5c87-54ac-b417-835654960529",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R33": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/2d1c45a5-0297-5b37-9932-8c6df1e4743e",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R34": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/c7c6591c-e828-5629-b6dc-4d90c1098aef",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C49": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/779b6b5a-4ff0-5ac7-a6e1-6aa600df3d69",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R35": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/67232bf5-3840-5506-94ad-4d8d7acc8815",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C50": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/03b54a1d-b700-5755-9cea-81b0e093cf50",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R36": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/a492d7da-6435-5dec-84f7-001d122c5c8d",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C51": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/33a989d5-dc13-5481-b2be-f1ef165de217",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C52": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/b68640d1-6896-5d17-b823-d17636dd9758",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C53": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/2b2d3f4c-b2b5-58b7-95dd-a58261f8f6c2",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C54": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/590d680e-e9a3-5865-acb1-445bd5336d32",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "D1": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/b42b1f1f-6194-57fd-a14d-4ee08faaea3f",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "D2": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/38751e64-e0cf-57cb-b3c6-91e92e561744",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R37": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/834ed470-b84a-52c4-a699-2cd260bb9cf4",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C55": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/73d0fa43-ef1a-5dfd-9156-42311c287766",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C56": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/4224a46b-83eb-5599-b64e-fce063cd2302",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "J4": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/97bf8172-bc2f-5b33-8db1-a39ab37a5dc9",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "J7": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/162166fc-6329-5fed-977c-0b9cc5f3ed20",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "R40": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/3975c90a-eb75-5907-9b65-69cc64b6cb56",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "R41": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/ac3628ce-d9bf-50f4-9827-ea2d869503ab",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "R42": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/6400abde-9aaf-5b3f-abda-8f241846a9e0",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "R43": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/3126153d-1b5d-5764-91fd-e25f6245651f",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "R44": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/9098331c-b62c-58ca-a558-e6bd5da35151",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "R45": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/f9de18c4-61c3-5a1e-a0d8-fe3cf4f8d1c8",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "C57": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/bd400e33-e90d-5bcb-92f5-1d01e658426c",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "C58": {
+   "path": "/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2/a78dedaf-d141-5b9d-829d-3eeb67e71040",
+   "sheet": "storage",
+   "sheetfile": "storage.kicad_sch",
+   "sheetname": "Storage"
+  },
+  "J10": {
+   "path": "/251a7a41-1ac1-574c-841c-a32ea9035d1f/fe5e1028-4042-5c66-9fd7-d642e34a810a",
+   "sheet": "ui",
+   "sheetfile": "ui.kicad_sch",
+   "sheetname": "Core card and UI"
+  },
+  "SW3": {
+   "path": "/251a7a41-1ac1-574c-841c-a32ea9035d1f/74a8d7e9-074c-51af-afdc-70963f3fc994",
+   "sheet": "ui",
+   "sheetfile": "ui.kicad_sch",
+   "sheetname": "Core card and UI"
+  },
+  "R46": {
+   "path": "/251a7a41-1ac1-574c-841c-a32ea9035d1f/a2e34a6f-9d32-5cfb-89e9-0bc8bb437825",
+   "sheet": "ui",
+   "sheetfile": "ui.kicad_sch",
+   "sheetname": "Core card and UI"
+  },
+  "J6": {
+   "path": "/251a7a41-1ac1-574c-841c-a32ea9035d1f/c8e5daf6-7709-532f-b533-9f9a928bd086",
+   "sheet": "ui",
+   "sheetfile": "ui.kicad_sch",
+   "sheetname": "Core card and UI"
+  },
+  "H1": {
+   "path": "/17ba5613-e89f-5a26-8519-ad9edab8bc82",
+   "sheet": "root",
+   "sheetfile": "slic-wart.kicad_sch",
+   "sheetname": ""
+  },
+  "H2": {
+   "path": "/4ae3c49e-76b0-503a-a95b-748e4712748d",
+   "sheet": "root",
+   "sheetfile": "slic-wart.kicad_sch",
+   "sheetname": ""
+  },
+  "H3": {
+   "path": "/a7043b3b-1d1e-564d-8da3-6b19203c8cac",
+   "sheet": "root",
+   "sheetfile": "slic-wart.kicad_sch",
+   "sheetname": ""
+  },
+  "H4": {
+   "path": "/561933c6-87dd-5aa8-a6fb-4bab4a3dc51c",
+   "sheet": "root",
+   "sheetfile": "slic-wart.kicad_sch",
+   "sheetname": ""
+  }
+ }
+}

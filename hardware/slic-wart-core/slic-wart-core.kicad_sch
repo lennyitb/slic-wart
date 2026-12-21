@@ -1,0 +1,191 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "e7c7c72d-3e9a-5cac-beb0-97851d0cedb6")
+	(paper "A3")
+	(title_block
+		(title "slic-wart core card rev A")
+		(date "2026-12-20")
+		(rev "A")
+		(company "slic-wart")
+		(comment 1 "Wall wart with a phone company inside")
+	)
+	(lib_symbols)
+	(sheet
+		(at 25.4 50.8)
+		(size 60 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6c2b69d0-1024-5506-9756-10f2eccebb8f")
+		(property "Sheetname" "MCU"
+			(at 25.4 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 25.4 76.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "slic-wart-core"
+				(path "/e7c7c72d-3e9a-5cac-beb0-97851d0cedb6"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "RP2350A, QSPI flash, optional PSRAM, clocks, debug"
+		(exclude_from_sim no)
+		(at 25.4 80.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d9c7f719-5a22-5aa9-9e85-3edfbe8fd562")
+	)
+	(sheet
+		(at 101.6 50.8)
+		(size 60 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c373917f-2bd3-5716-aca5-bb846b01e32f")
+		(property "Sheetname" "WiFi"
+			(at 101.6 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "wifi.kicad_sch"
+			(at 101.6 76.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "slic-wart-core"
+				(path "/e7c7c72d-3e9a-5cac-beb0-97851d0cedb6"
+					(page "3")
+				)
+			)
+		)
+	)
+	(text "Raspberry Pi RM2"
+		(exclude_from_sim no)
+		(at 101.6 80.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3e51bdcb-4580-5cc9-b450-4359443c8883")
+	)
+	(sheet
+		(at 177.8 50.8)
+		(size 60 25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7263d0ae-9585-50c4-98a8-f6da3b845941")
+		(property "Sheetname" "Main board connector"
+			(at 177.8 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "coreio.kicad_sch"
+			(at 177.8 76.3884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "slic-wart-core"
+				(path "/e7c7c72d-3e9a-5cac-beb0-97851d0cedb6"
+					(page "4")
+				)
+			)
+		)
+	)
+	(text "Right-angle 2x16 1.27 mm header to the main board"
+		(exclude_from_sim no)
+		(at 177.8 80.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d4a74a1c-de2b-5ef0-84d3-0fe3946a46f1")
+	)
+	(text "Core card notes:\n- 4-layer card that stands on edge on the main board top side; J10 is a right-angle 2x16 1.27 mm header whose tails solder into the main board.\n- RM2 uses the Pico 2 W pins (GPIO23/24/25/29) so the SDK cyw43 driver works unchanged. Its antenna is at the card top edge.\n- J10 pinout matches the main board J10 exactly (design.py J10_PINS)."
+		(exclude_from_sim no)
+		(at 25.4 215.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1f7a9b7e-8da6-505e-b37e-cad2753eb541")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

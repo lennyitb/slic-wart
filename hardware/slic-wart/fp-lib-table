@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "slic-wart")(type "KiCad")(uri "${KIPRJMOD}/slic-wart.pretty")(options "")(descr "slic-wart project footprints"))
+)

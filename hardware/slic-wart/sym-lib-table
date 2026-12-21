@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "slic-wart")(type "KiCad")(uri "${KIPRJMOD}/slic-wart.kicad_sym")(options "")(descr "slic-wart project symbols"))
+)

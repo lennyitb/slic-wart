@@ -1,0 +1,197 @@
+# slic-wart hardware, rev A
+
+Two KiCad 9 projects:
+
+- `slic-wart/`: the main board. It holds the mains input, HLK-10M05, 3.3 V buck, W5500 + RJ45, Ag1171 + RJ11 and microSD.
+- `slic-wart-core/`: the core card, a 4-layer board with the RP2350A, flash, PSRAM and RM2. It stands on edge on the main
+  board's top side, along the long wall, and plugs into the main board at J10.
+
+Also here:
+
+- `docs/`: schematic PDFs for both boards and pictures of both sides of each board.
+- `tools/`: the Python that generated both projects (see "Regenerating" below).
+
+## What is done and what is left
+
+Main board, locked: the board outline and its four corner notches, the four PM2414 PCB-boss holes (H1 to H4), the two
+prong-tab slots (J1, J2), and the J10 holes for the core card.
+
+Core card: the outline, J10 and the RM2 are locked. The RP2350 power section is copied exactly from Raspberry Pi's
+RP2350A minimal design (R4, MIT license) and locked. See "RP2350 power" below. In1 is solid GND and In2 is a solid 3V3
+plane.
+
+Placed but not routed: everything else, on both boards. DRC shows only unrouted connections, silkscreen overlaps, and a
+few pads that get one thermal spoke instead of two.
+
+Still open: the status LED near the top end of the case (see "Status LED" below).
+
+Assembly: every SMD part on both boards is on one side (the main board's back, the core card's B side), so each board
+needs only single-sided SMD assembly. The through-hole parts (HLK-10M05, Ag1171, jacks, fuse clips, MOV, bulk cap and
+the J10 header) go in by hand or by wave.
+
+## Main board
+
+- 96.0 x 48.6 mm, 1.6 mm, 2 layers, for the Polycase PM2414T02XWT (2-prong) wall-plug case. All dimensions come from
+  Polycase's STEP model.
+- "Bottom" is the short edge away from the blades. The RJ45 and RJ11 face out of that edge.
+- The top (F) side faces the case front and has about 25 mm of headroom: HLK-10M05, Ag1171, both jacks, fuse clips,
+  MOV, bulk cap and the core card. The back (B) side faces the plug face and has about 5.6 mm (about 1 mm over the prong
+  weld disc). The W5500, buck, SLIC level shifters, audio filter, microSD, user button
+  (SW3) and the TC2030 SWD pads (J6) go there, along with every other SMD part.
+- microSD (J7, Hirose DM3AT-SF-PEJM5, push-push) is on the back side at the long edge on the core-card side, centered at
+  x = -11.5 mm. The card goes in through a slot you cut in the side wall. The wall is about 3.4 mm thick there. Measured
+  against the outer face, the card's end sits about 2.9 mm inside when locked, 3.7 mm inside when pushed to release, and
+  1.1 mm outside when ejected. So the slot also needs a fingertip-sized scoop in the wall.
+- RJ11 line protection is the circuit from the Ag1171 datasheet (section 4.2, figure 4): D1 (MB4S bridge) steers either
+  wire into D2 (P6SMB82A, an 82 V clamp). R37 (39k across tip and ring) lets the SLIC send audio while on hook, which
+  caller ID needs. It adds about 18 mA of idle current.
+- Ag1171 supply caps C55 and C56 sit at pins 12 and 13, and D4 sits at pin 14 (PD), which the datasheet calls a
+  sensitive node. Keep that trace short.
+- Mains: `slic-wart.kicad_dru` requires 6 mm from mains copper to low-voltage copper and 2.5 mm between mains nets. The
+  rules match the net names (`AC_*`), not the `Mains` net class, so they still work if the net classes are lost. Keep the
+  `AC_` prefix on any new mains net. The GND pours stop at x = +15.5 mm from the board center
+  next to the HLK's AC pins and at +19.5 mm past |z| = 11.5 mm, except around C1, where they reach x = +24.5 mm below z = -17 mm. The 6 mm rule, not
+  the pour edge, is the real limit.
+- Fuse: a 5x20 mm glass slow-blow (T1A 250 VAC, for example Bel 5ST 1-R) in two Bel FC-203-22 PCB clips, lying across
+  the board between the HLK and the blades. The HLK sits 3.5 mm closer to the jacks than before to make room.
+  The unfused clip (AC_A) is the one next to its own blade (J1).
+- Bring-up: bench 5 V on TP3 and TP4. SWD is the TC2030 footprint J6 on the main board's back side, wired to the
+  RP2350 through J10. UART0 is on test pads TP1/TP2 on the core card.
+
+## Core card
+
+- 46.5 x 24.5 mm, 4 layers (F, In1 GND, In2 3V3, B), 1.6 mm. It stands at z = -20.6 mm, from x = -28.75 to +17.75 mm
+  (main-board coordinates, origin at the board center). Its top edge is about 1 mm below the inside of the case front,
+  counting 0.4 mm of header body under the card. Check this on the first build before closing the case.
+- All parts are on the B side (faces the HLK): RP2350A, its regulator and decoupling, RM2, flash (W25Q128JVSIQ), PSRAM,
+  12 MHz crystal and the header body. The F side is bare GND pour.
+- There are no BOOTSEL or RUN buttons. BOOTSEL is test pad TP5 (short it to GND at power-up). RUN comes out on J10 and
+  the TC2030, so the debugger can reset the chip, and OTA covers the rest.
+- The RM2 antenna is at the card's top edge, pointing at the case front. The card is tall so that the antenna end (about
+  the top 5 mm) reaches about 3 mm above the HLK module instead of sitting fully beside it. The
+  keep-out (35.5 mm wide, 13.5 mm past the module end) is cut out of all four layers.
+
+### RP2350 power (copied from the Raspberry Pi reference)
+
+- Source: `RPI-RP2350A-MINIMAL_R4-S1` from https://datasheets.raspberrypi.com/rp2350/Minimal-KiCAD.zip (MIT license,
+  see `tools/rpi_minimal/LICENSE.txt`). It is KiCad 10 format, so `tools/rpi_minimal/convert.py` rebuilds it in KiCad 9
+  (`rp2350a_minimal_r4.kicad_pcb`) and extracts its footprints into `RPi_Minimal.pretty`.
+- What is copied: U1 (Raspberry Pi's `rpi_rp2350a_vias` footprint with its 9 EP vias), L1, the regulator caps and
+  resistor, all ten 100 nF decaps, every track, via and local pour on +1V1, VREG_LX, VREG_AVDD, +3V3 and GND inside
+  that section (the 1V1 and 3V3 rings under the chip, the LX and 1V1 regulator pours, the regulator GND pour), with
+  the reference's widths, via sizes (0.6/0.25 mm), pad clearances and thermal settings.
+- The reference has every part on its top side. Here every part is on B, so the whole section is mirrored onto B (its
+  top copper is our B, its bottom copper is our F) and rotated 270 degrees. Nothing moves relative to anything else.
+- Part mapping: RPi C6/C7/C9 -> C21/C22/C23 (4.7 uF), R3 -> R10 (33R), L1 -> L1, C8/C10/C11 -> C18/C19/C20 (1V1),
+  C12 to C18 -> C10 to C16 (3V3). The parts follow the reference BOM (Murata GRM155R71E104KE14D,
+  GRM155R60J475ME47D, Yageo RC0402FR-0733RL, Abracon AOTA-B201610S3R3-101-T).
+- The only additions: the reference floods its whole top side with 3V3, so the card has a 3V3 pour on B over the same
+  section, and four 3V3 vias off the chip's corners tie it to the In2 plane, because our 3V3 arrives on J10 instead of
+  from an LDO on the same layer.
+- The core card's rules allow 0.12 mm clearance and 0.25 mm drills, because the reference's 4.7 uF footprint sets
+  0.125 mm on its own pads and its vias are 0.25 mm drills.
+- The crystal (Y1, R11, C25, C26) is not copied. It sits beside XIN/XOUT on the chip's left side.
+
+### Header
+
+- J10 is a right-angle 2x16 1.27 mm header on the B side. Its tails come down past the card edge and solder straight
+  into the main board's J10 holes. The main-board holes assume tail offsets of 1.2 mm (even pins) and 2.47 mm (odd
+  pins) from the card face. **Check these against the drawing of the header you buy**, or move the main-board J10
+  rows to match.
+
+### J10 pinout (same on both boards)
+
+| Pin | Signal | Pin | Signal |
+|---|---|---|---|
+| 1 | +3V3 | 2 | +3V3 |
+| 3 | GND | 4 | GND |
+| 5 | ETH_SCK (GPIO18) | 6 | ETH_MOSI (GPIO19) |
+| 7 | ETH_MISO (GPIO16) | 8 | ETH_CS (GPIO17) |
+| 9 | GND | 10 | ETH_INT (GPIO21) |
+| 11 | ETH_RST (GPIO20) | 12 | SD_CLK (GPIO10) |
+| 13 | SD_CMD (GPIO11) | 14 | SD_D0 (GPIO12) |
+| 15 | SD_D1 (GPIO13) | 16 | GND |
+| 17 | SD_D2 (GPIO14) | 18 | SD_D3 (GPIO15) |
+| 19 | SD_DET (GPIO22) | 20 | SLIC_FR (GPIO1) |
+| 21 | SLIC_RM (GPIO2) | 22 | SLIC_SHK (GPIO3) |
+| 23 | SLIC_PD_N (GPIO6) | 24 | GND |
+| 25 | AUDIO_PWM (GPIO7) | 26 | AUDIO_IN (GPIO26, ADC0) |
+| 27 | VSENSE_5V (GPIO27, ADC1) | 28 | LED_DATA (GPIO8) |
+| 29 | BTN_USER (GPIO9) | 30 | SWCLK |
+| 31 | SWDIO | 32 | RUN |
+
+## Status LED
+
+The plan is one addressable RGB LED (LED_DATA, GPIO8) near the top end of the case, not the bottom. There's a
+low-voltage lane along the long edge at about z = -16.5 mm (between the fuse clips and the case screw boss) that stays
+6 mm from all mains copper, and it ends at an LED spot near x = +46 mm. Still to decide: a light pipe up to the front face, or a side-emitting LED shining out the end
+wall. The RJ45's own LEDs still show the Ethernet link and activity.
+
+## Flash size
+
+These numbers come from building the pico-sdk 2.2.0 examples for `pico2_w` with MinSizeRel:
+
+| Build | Size |
+|---|---|
+| `picow_ntp_client_background` (WiFi + lwIP) | 297 KB |
+| `picow_tls_client_background` (WiFi + lwIP + mbedTLS) | 438 KB |
+| CYW43439 firmware blob inside those images | 225 KB |
+| `picow_ota_update` app, with the WiFi firmware in its own partition | 73 KB app + 233 KB firmware |
+
+The estimate for slic-wart is about 217 KB of SDK/lwIP/mbedTLS, about 30 KB for the W5500 driver, 60 to 150 KB for
+SIP/RTP/G.711/DTMF, about 25 KB for FatFS, and 30 to 60 KB for OTA/HTTP. That comes to about 480 KB of app plus
+225 KB of WiFi firmware, or roughly 700 KB per image.
+
+For A/B with headroom: two 1 MB app slots + two 256 KB WiFi-firmware slots + config/logs is about 2.8 MB. So 4 MB
+works but is tight, 8 MB is comfortable, and 16 MB costs only about 50 cents more. The card uses the W25Q128JVSIQ
+(16 MB, LCSC C97521). The 8 MB W25Q64JVSSIQ (C179171) and the 4 MB W25Q32JVSSIQ (C82344) use the same 208-mil SOIC-8
+footprint if you want to swap.
+
+## GPIO map
+
+| GPIO | Use | GPIO | Use |
+|---|---|---|---|
+| 0 | PSRAM CS (XIP_CS1) | 16 | ETH MISO (SPI0) |
+| 1 | SLIC F/R | 17 | ETH CS |
+| 2 | SLIC RM | 18 | ETH SCK |
+| 3 | SLIC SHK | 19 | ETH MOSI |
+| 4 | UART0 TX (TP2) | 20 | ETH RST |
+| 5 | UART0 RX (TP1) | 21 | ETH INT |
+| 6 | SLIC PD (through a diode, never drives it high) | 22 | SD card detect |
+| 7 | Audio out (PWM, two-pole RC filter) | 23 | RM2 WL_ON |
+| 8 | Status LED data | 24 | RM2 data/IRQ |
+| 9 | User button | 25 | RM2 CS |
+| 10 | SD CLK (SPI1 / PIO SDIO) | 26 | Audio in (ADC0) |
+| 11 | SD CMD | 27 | 5 V sense (ADC1, 10k/10k) |
+| 12-15 | SD D0-D3 | 28 | Spare (not connected) |
+| | | 29 | RM2 CLK |
+
+## Things to check before ordering
+
+- The right-angle header's tail offsets (see "Core card").
+- HLK-10M05 height against the case (25.9 mm on the top side; resellers list the module at 21.8 mm) and its creepage to the prong tabs.
+- The RJ45 LED pins. On the RJMG1BD3B8K1ANR symbol, L1 and L4 are anodes tied to 3V3 and the LEDs sink into the
+  W5500.
+- The RJ11 protection is for phones inside the building only, not for wiring that runs outdoors.
+- The microSD card positions above come from Hirose's catalog dimensions. Check them against the current drawing before
+  cutting the case.
+
+## Regenerating
+
+`tools/` rebuilds both projects from `tools/design.py`. It needs KiCad 9 (`kicad-cli` and the `pcbnew` Python module)
+and `shapely`. Choose the board with `BOARD=main` (the default) or `BOARD=core`:
+
+```
+cd hardware/tools
+for b in main core; do
+  d=../slic-wart; [ $b = core ] && d=../slic-wart-core
+  BOARD=$b python3 customlib.py $d     # project symbol/footprint library
+  BOARD=$b python3 schgen.py $d        # schematic sheets
+  BOARD=$b /usr/bin/python3 pcbgen.py $d
+  BOARD=$b python3 project.py $d       # .kicad_pro with net classes, .kicad_dru (after pcbgen, which overwrites it)
+  /usr/bin/python3 fill.py $d/*.kicad_pcb
+done
+```
+
+**`pcbgen.py` overwrites the whole board.** Once you start routing by hand, edit the boards in KiCad and stop using
+the generator.
