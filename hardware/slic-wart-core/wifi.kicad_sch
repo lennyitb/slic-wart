@@ -1357,8 +1357,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7cc05667-2e8f-5e51-9563-97f3c3cb01fc")
-		(property "Reference" "#PWR060"
+		(uuid "951dc79b-75cf-5a09-80bd-3750d3fcad84")
+		(property "Reference" "#PWR056"
 			(at 45.72 35.56 0)
 			(effects
 				(font
@@ -1412,12 +1412,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "47d75896-29f2-50ab-aaac-4a457cc4fcd3")
+			(uuid "10cf16c7-49ba-5ee2-b0c2-dbad47e8b32c")
 		)
 		(instances
 			(project "slic-wart-core"
 				(path "/e7c7c72d-3e9a-5cac-beb0-97851d0cedb6/c373917f-2bd3-5716-aca5-bb846b01e32f"
-					(reference "#PWR060")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -1442,8 +1442,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "fca3b2c2-dcad-56b7-b175-230e20d16622")
-		(property "Reference" "#PWR061"
+		(uuid "39b2e28d-6bf5-5731-b2dd-a5e337b9081e")
+		(property "Reference" "#PWR057"
 			(at 50.8 35.56 0)
 			(effects
 				(font
@@ -1497,12 +1497,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "4cea94fc-877a-55d7-a420-29054ac403e4")
+			(uuid "1e8df890-5093-5bf1-adcb-1ef9b2d3241b")
 		)
 		(instances
 			(project "slic-wart-core"
 				(path "/e7c7c72d-3e9a-5cac-beb0-97851d0cedb6/c373917f-2bd3-5716-aca5-bb846b01e32f"
-					(reference "#PWR061")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -1527,8 +1527,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c8e8e546-0c07-5efe-a79c-c11dea4d4ea3")
-		(property "Reference" "#PWR062"
+		(uuid "e5edb00e-9dc7-54ba-b6dd-9760cb1a8fe8")
+		(property "Reference" "#PWR058"
 			(at 48.26 66.04 0)
 			(effects
 				(font
@@ -1582,12 +1582,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7b9e335c-0de5-5138-bdb9-1aa0df568956")
+			(uuid "fc5a8ef9-7dad-5572-b279-67ca5871debe")
 		)
 		(instances
 			(project "slic-wart-core"
 				(path "/e7c7c72d-3e9a-5cac-beb0-97851d0cedb6/c373917f-2bd3-5716-aca5-bb846b01e32f"
-					(reference "#PWR062")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -1863,8 +1863,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "aa6011d3-336d-52bc-abb0-06d0f616ed9c")
-		(property "Reference" "C44"
+		(uuid "7938e8d7-64b1-5793-9c97-c18edb543314")
+		(property "Reference" "C45"
 			(at 92.075 39.37 0)
 			(effects
 				(font
@@ -1873,7 +1873,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "100nF"
 			(at 92.075 44.45 0)
 			(effects
 				(font
@@ -1882,7 +1882,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 92.4052 45.72 0)
 			(effects
 				(font
@@ -1910,15 +1910,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "85980180-6f69-5d79-ad1b-cd55620847e8")
+			(uuid "cf251b86-9603-54d0-b90e-118b16ddf0bb")
 		)
 		(pin "2"
-			(uuid "6f67530e-01df-51d9-8754-8d3ee0c6cd2c")
+			(uuid "b1ae7996-5527-5226-9b41-e9713885de29")
 		)
 		(instances
 			(project "slic-wart-core"
 				(path "/e7c7c72d-3e9a-5cac-beb0-97851d0cedb6/c373917f-2bd3-5716-aca5-bb846b01e32f"
-					(reference "C44")
+					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -1943,8 +1943,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c4f2b0a1-364a-5488-ba87-12dd2050a5eb")
-		(property "Reference" "#PWR063"
+		(uuid "07d50a59-194f-5660-adfd-d2e616d53ba8")
+		(property "Reference" "#PWR059"
 			(at 91.44 35.56 0)
 			(effects
 				(font
@@ -1998,12 +1998,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "ea7b7e75-6ebc-5a0a-85dd-d9406d6a2ff9")
+			(uuid "9f88bebc-d96e-5a3d-a9d9-e4ee29a33432")
 		)
 		(instances
 			(project "slic-wart-core"
 				(path "/e7c7c72d-3e9a-5cac-beb0-97851d0cedb6/c373917f-2bd3-5716-aca5-bb846b01e32f"
-					(reference "#PWR063")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -2028,8 +2028,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1e5032e5-989b-525d-9694-37efb151107e")
-		(property "Reference" "#PWR064"
+		(uuid "7cc05667-2e8f-5e51-9563-97f3c3cb01fc")
+		(property "Reference" "#PWR060"
 			(at 91.44 48.26 0)
 			(effects
 				(font
@@ -2083,251 +2083,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "f67b5199-4441-53a6-b31e-e00959a977ee")
+			(uuid "47d75896-29f2-50ab-aaac-4a457cc4fcd3")
 		)
 		(instances
 			(project "slic-wart-core"
 				(path "/e7c7c72d-3e9a-5cac-beb0-97851d0cedb6/c373917f-2bd3-5716-aca5-bb846b01e32f"
-					(reference "#PWR064")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 102.87 41.91 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7938e8d7-64b1-5793-9c97-c18edb543314")
-		(property "Reference" "C45"
-			(at 103.505 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 103.505 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 103.8352 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 102.87 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 102.87 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "cf251b86-9603-54d0-b90e-118b16ddf0bb")
-		)
-		(pin "2"
-			(uuid "b1ae7996-5527-5226-9b41-e9713885de29")
-		)
-		(instances
-			(project "slic-wart-core"
-				(path "/e7c7c72d-3e9a-5cac-beb0-97851d0cedb6/c373917f-2bd3-5716-aca5-bb846b01e32f"
-					(reference "C45")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 102.87 38.1)
-			(xy 102.87 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d624ec3-eb3f-540f-af8c-fed6fe38e6c4")
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 102.87 35.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "cc712d70-6480-5553-b0aa-2ec4b406c1d7")
-		(property "Reference" "#PWR065"
-			(at 102.87 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 102.87 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 102.87 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 102.87 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 102.87 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 102.87 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2802abfa-f3be-5a20-ab1e-2d6da73df1cd")
-		)
-		(instances
-			(project "slic-wart-core"
-				(path "/e7c7c72d-3e9a-5cac-beb0-97851d0cedb6/c373917f-2bd3-5716-aca5-bb846b01e32f"
-					(reference "#PWR065")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 102.87 45.72)
-			(xy 102.87 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be7ff326-8867-5a8c-a53c-be07ac5538d9")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 102.87 48.26 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "72701d35-a197-5250-b334-6e7b2698e004")
-		(property "Reference" "#PWR066"
-			(at 102.87 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 102.87 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 102.87 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 102.87 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 102.87 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 102.87 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e2c68aec-7c2b-5651-b828-b774de976d4e")
-		)
-		(instances
-			(project "slic-wart-core"
-				(path "/e7c7c72d-3e9a-5cac-beb0-97851d0cedb6/c373917f-2bd3-5716-aca5-bb846b01e32f"
-					(reference "#PWR066")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)

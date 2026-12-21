@@ -25,27 +25,38 @@ few pads that get one thermal spoke instead of two.
 
 Still open: the status LED near the top end of the case (see "Status LED" below).
 
+Assembly: every SMD part on both boards is on one side (the main board's back, the core card's B side), so each board
+needs only single-sided SMD assembly. The through-hole parts (HLK-10M05, Ag1171, jacks, fuse clips, MOV, bulk cap and
+the J10 header) go in by hand or by wave.
+
 ## Main board
 
 - 96.0 x 48.6 mm, 1.6 mm, 2 layers, for the Polycase PM2414T02XWT (2-prong) wall-plug case. All dimensions come from
   Polycase's STEP model.
 - "Bottom" is the short edge away from the blades. The RJ45 and RJ11 face out of that edge.
-- The top (F) side faces the case front and has about 25 mm of headroom: HLK-10M05, Ag1171, both jacks, fuse, MOV,
-  bulk cap and the core card. The back (B) side faces the plug face and has about 5.6 mm (about 1 mm over the prong
-  weld disc). The W5500, buck, SLIC level shifters, audio filter and microSD go there.
+- The top (F) side faces the case front and has about 25 mm of headroom: HLK-10M05, Ag1171, both jacks, fuse clips,
+  MOV, bulk cap and the core card. The back (B) side faces the plug face and has about 5.6 mm (about 1 mm over the prong
+  weld disc). The W5500, buck, SLIC level shifters, audio filter, microSD, user button
+  (SW3) and the TC2030 SWD pads (J6) go there, along with every other SMD part.
 - microSD (J7, Hirose DM3D-SF) is on the back side at the long edge on the core-card side, about 20 mm from the jack
   end. The card goes in through a slot you cut in the side wall.
 - Mains: the net class `Mains` (AC_*) and `slic-wart.kicad_dru` require 6 mm from mains copper to low-voltage copper
-  and 2.5 mm between the two mains nets. The GND pours stop at x = +19.5 mm from the board center. The 6 mm rule, not
+  and 2.5 mm between the two mains nets. The GND pours stop at x = +15.5 mm from the board center
+  next to the HLK's AC pins and at +19.5 mm past |z| = 11.5 mm. The 6 mm rule, not
   the pour edge, is the real limit.
-- Bring-up: bench 5 V on TP3 and TP4. SWD and UART are on the core card.
+- Fuse: a 5x20 mm glass slow-blow (T1A 250 VAC, for example Bel 5ST 1-R) in two Bel FC-203-22 PCB clips, lying across
+  the board between the HLK and the blades. The HLK sits 3.5 mm closer to the jacks than before to make room.
+- Bring-up: bench 5 V on TP3 and TP4. SWD is the TC2030 footprint J6 on the main board's back side, wired to the
+  RP2350 through J10. UART0 is on test pads TP1/TP2 on the core card.
 
 ## Core card
 
 - 46.5 x 21 mm, 4 layers (F, In1 GND, In2 3V3, B), 1.6 mm. It stands at z = -20.6 mm, from x = -33 to +13.5 mm
   (main-board coordinates, origin at the board center), with its top edge roughly 1.5 mm below the case front (depends on how far the header tails go in).
-- F side (faces the side wall): RM2, flash (W25Q128JVSIQ), PSRAM, 12 MHz crystal, BOOTSEL and RUN buttons, TC2030 SWD.
-  B side (faces the HLK): RP2350A, its regulator and decoupling, and the header body.
+- All parts are on the B side (faces the HLK): RP2350A, its regulator and decoupling, RM2, flash (W25Q128JVSIQ), PSRAM,
+  12 MHz crystal and the header body. The F side is bare GND pour.
+- There are no BOOTSEL or RUN buttons. BOOTSEL is test pad TP5 (short it to GND at power-up). RUN comes out on J10 and
+  the TC2030, so the debugger can reset the chip, and OTA covers the rest.
 - The RM2 antenna is at the card's top edge, pointing at the case front. The keep-out (35.5 mm wide, 13.5 mm past the
   module end) is cut out of all four layers.
 - J10 is a right-angle 2x16 1.27 mm header on the B side. Its tails come down past the card edge and solder straight
@@ -71,14 +82,14 @@ Still open: the status LED near the top end of the case (see "Status LED" below)
 | 23 | SLIC_PD_N (GPIO6) | 24 | GND |
 | 25 | AUDIO_PWM (GPIO7) | 26 | AUDIO_IN (GPIO26, ADC0) |
 | 27 | VSENSE_5V (GPIO27, ADC1) | 28 | LED_DATA (GPIO8) |
-| 29 | BTN_USER (GPIO9) | 30 | GP28 (spare) |
-| 31 | GND | 32 | GND |
+| 29 | BTN_USER (GPIO9) | 30 | SWCLK |
+| 31 | SWDIO | 32 | RUN |
 
 ## Status LED
 
 The plan is one addressable RGB LED (LED_DATA, GPIO8) near the top end of the case, not the bottom. There's a
-low-voltage lane along the long edge at about z = -14 mm that stays 6 mm from all mains copper, and it ends at an LED
-spot near x = +46 mm. Still to decide: a light pipe up to the front face, or a side-emitting LED shining out the end
+low-voltage lane along the long edge at about z = -16.5 mm (between the fuse clips and the case screw boss) that stays
+6 mm from all mains copper, and it ends at an LED spot near x = +46 mm. Still to decide: a light pipe up to the front face, or a side-emitting LED shining out the end
 wall. The RJ45's own LEDs still show the Ethernet link and activity.
 
 ## Flash size
@@ -109,7 +120,7 @@ footprint if you want to swap.
 | 1 | SLIC F/R | 17 | ETH CS |
 | 2 | SLIC RM | 18 | ETH SCK |
 | 3 | SLIC SHK | 19 | ETH MOSI |
-| 4 | UART0 TX (TP2, TC2030 pin 6) | 20 | ETH RST |
+| 4 | UART0 TX (TP2) | 20 | ETH RST |
 | 5 | UART0 RX (TP1) | 21 | ETH INT |
 | 6 | SLIC PD (through a diode, never drives it high) | 22 | SD card detect |
 | 7 | Audio out (PWM, two-pole RC filter) | 23 | RM2 WL_ON |
@@ -117,7 +128,7 @@ footprint if you want to swap.
 | 9 | User button | 25 | RM2 CS |
 | 10 | SD CLK (SPI1 / PIO SDIO) | 26 | Audio in (ADC0) |
 | 11 | SD CMD | 27 | 5 V sense (ADC1, 10k/10k) |
-| 12-15 | SD D0-D3 | 28 | Spare (J10 pin 30) |
+| 12-15 | SD D0-D3 | 28 | Spare (not connected) |
 | | | 29 | RM2 CLK |
 
 ## Things to check before ordering

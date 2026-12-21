@@ -11,6 +11,7 @@ PRJ = sys.argv[1]
 PCB = f'{PRJ}/{design.PROJECT}.kicad_pcb'
 paths = json.load(open(f'{PRJ}/gen_paths.json'))
 MAIN = design.BOARD == 'main'
+LVX = 15.5    # low-voltage copper ends here; the HLK AC pins (x 22) are 6 mm + pad radius away
 
 MM = pcbnew.FromMM
 OX, OY = 150.0, 100.0           # board center in KiCad coordinates
@@ -93,7 +94,7 @@ for part in design.parts:
             pad.SetNet(nets[n])
         elif num in pinname:
             nm = pinname[num]
-            un = f'unconnected-({ref}-{nm}-Pad{num})' if nm and nm != '~' else f'unconnected-({ref}-Pad{num})'
+            un = f'unconnected-({ref}-{nm.replace("/", "{slash}")}-Pad{num})' if nm and nm != '~' else f'unconnected-({ref}-Pad{num})'
             if un not in nets:
                 ni = pcbnew.NETINFO_ITEM(board, un); board.Add(ni); nets[un] = ni
             pad.SetNet(nets[un])
@@ -150,9 +151,16 @@ if MAIN:
     place('J2', 40.64, -5.895, lock=True)
 
     # ---------- top side (component side, faces the case floor, ~25 mm of height) ----------
-    HLK_X0 = 25.5    # AC pins x
-    place('PS1', HLK_X0, -3.9, 180)               # origin = pin 1; body spans x -20.8..29.3, z +-15.5
-    place('F1', 32.6, 0.0, 90)                    # Schurter UMT250 SMD fuse between the module and the blades
+    HLK_X0 = 22.0    # AC pins x (slid 3.5 mm toward the jacks to make room for the 5x20 fuse clips)
+    place('PS1', HLK_X0, -3.9, 180)               # origin = pin 1; body spans x -24.3..25.8, z +-15.5
+    # 5x20 glass fuse in two Bel FC-203-22 clips, lying along z between the module and the blades, centered at (30.5, 0)
+    for rot in (0, 90, 180, 270):
+        place('F1', 0, 0, rot)
+        pads = [(pcbnew.ToMM(pd.GetPosition().x) - OX, OY - pcbnew.ToMM(pd.GetPosition().y)) for pd in fps['F1'].Pads()]
+        xs, zs = [q[0] for q in pads], [q[1] for q in pads]
+        if max(zs) - min(zs) > 10:
+            place('F1', 30.5 - (max(xs) + min(xs)) / 2, -(max(zs) + min(zs)) / 2, rot)
+            break
     place('RV1', 39.1, -0.65, 0)                  # MOV between the blades, leads along x
     place('U7', -23.59, 20.75, 0)                 # Ag1171, pin 1 toward the jacks; body x -32.5..28.5
     place('J3', -30.83, -2.75, 270)               # RJ45 MagJack, mouth at the left edge, between the PCB bosses
@@ -172,14 +180,13 @@ if MAIN:
         if found: break
     side, rot, q1 = found
     place('J10', 3.0 + CARD_DX - q1[0], (CARD_Z + 0.8 + 2.47) - q1[1], rot, side, lock=True)
-    place('SW3', -23.3, 9.0, 90)                  # USER button, top side in the gap between the jacks and the HLK
     place('C1', 16.5, -19.9, 0)                   # 470 uF bulk on +5V, just past the right end of the core card
 
-    # ---------- back side (faces the plug face, ~5.5 mm of height; low voltage only, x < 19.5) ----------
+    # ---------- back side (faces the plug face, ~5.5 mm of height; low voltage only, x < LVX) ----------
     B = 'B'
     place('U4', -21.5, -3.0, 0, B)                # W5500
     place('Y2', -14.5, -3.0, 90, B)               # 25 MHz
-    place('J7', -20.1, -17.55, 180, B)            # microSD, card slot through the long side wall (cut a slot in the case)
+    place('J7', -17.4, -17.55, 180, B)            # microSD, card slot through the long side wall (cut a slot in the case)
     place('U5', -11.5, 13.0, 0, B)                # 3.3 V buck
     place('L2', -5.5, 13.0, 0, B)
     place('U8', 2.5, 15.5, 0, B)
@@ -221,26 +228,24 @@ else:
         raise SystemExit('J10 orientation not found')
     x0, z0, x1, z1 = bbox_case(fps['J10'])
     p1 = pad_case(fps['J10'], '1')
-    body_edge = p1[1] - 2.77          # header body ends 2.77 mm from the pin-1 row; that line sits on the card edge
+    body_edge = p1[1] - 2.77 + 0.35   # header body ends 2.77 mm from the pin-1 row; it overhangs the card edge by 0.35 mm
     place('J10', J10X0 - p1[0], -CZ - body_edge, rot, B)
 
     place('U1', -13.0, 0.0, 90, B)    # RP2350A; regulator edge faces +x
-    # RM2 on F at the right end, antenna at the top edge
-    place('U6', 0, 0, 0)
+    # RM2 at the right end, antenna at the top edge
+    place('U6', 0, 0, 180, B)
     x0, z0, x1, z1 = bbox_case(fps['U6'])
     mod_bot = min(pad_case(fps['U6'], str(n))[1] for n in range(1, 22)) - 0.5   # bottom pads sit on the module edge
-    place('U6', (CX - 0.4) - x1, (CZ - 16.5) - mod_bot, 0)                        # antenna end flush with the card top
+    place('U6', (CX - 0.4) - x1, (CZ - 16.5) - mod_bot, 180, B)                      # antenna end flush with the card top
     pz = [pad_case(fps['U6'], str(n))[1] for n in range(1, 22)]
     RM2_BOT = min(pz) - 0.5
     RM2_X = pcbnew.ToMM(fps['U6'].GetPosition().x) - OX
     RF_Z = RM2_BOT + 11.5             # from here up, no copper across the 35.5 mm keep-out width
     RF_X0 = RM2_X - 17.75
-    place('U2', 1.3, 2.6, 0)          # QSPI flash, F side between the RP2350 and the RM2
-    place('U3', 1.3, -3.4, 0)         # PSRAM (optional)
-    place('Y1', -20.6, -4.4, 90)      # 12 MHz
-    place('J6', -6.2, -6.0, 0)        # Tag-Connect SWD (reach it with the lid off)
-    place('SW1', -20.6, -8.6, 0)      # BOOTSEL
-    place('SW2', -15.4, -8.6, 0)      # RUN
+    # everything on the B side (single-sided SMD assembly); the wall-side face is bare
+    place('U2', 1.5, 2.4, 0, B)       # QSPI flash, between the RP2350 and the RM2
+    place('U3', 0.6, -3.8, 0, B)      # PSRAM (optional)
+    place('Y1', -19.5, -8.55, 0, B)   # 12 MHz, under the RP2350's XIN side
     for ref in ('J10', 'U6'):
         fps[ref].SetLocked(True)
 
@@ -280,7 +285,7 @@ def mark_fixed():
         mark_rect(-49, -25.5, 49, -BZ + 0.4); mark_rect(-49, BZ - 0.4, 49, 25.5)
         for (sx_, sz_) in SCREW:
             mark_rect(sx_ - 4.8, sz_ - 4.8, sx_ + 4.8, sz_ + 4.8)
-        mark_rect(19.5, -25.5, 49, 25.5)
+        mark_rect(LVX, -25.5, 49, 25.5)
     else:
         mark_rect(-49, -25.5, -CX + 0.4, 25.5); mark_rect(CX - 0.4, -25.5, 49, 25.5)
         mark_rect(-49, -25.5, 49, -CZ + 0.4); mark_rect(-49, CZ - 0.4, 49, 25.5)
@@ -554,15 +559,15 @@ if MAIN:
         ('C53', (-18, 17)), ('C54', (-18, 17)), ('C55', (0, 18)), ('C56', (0, 18)),
         ('R40', near('J7', 0, 8)), ('R41', near('J7', 0, 8)), ('R42', near('J7', 0, 8)), ('R43', near('J7', 0, 8)),
         ('R44', near('J7', 0, 8)), ('R45', near('J7', 0, 8)), ('C57', near('J7', 0, 8)), ('C58', near('J7', 0, 8)),
-        ('TP3', (-12, 8)), ('TP4', (-12, 8)), ('R46', (-20, 9)),
+        ('TP3', (-12, 8)), ('TP4', (-12, 8)), ('SW3', (-6, 4)), ('R46', (-6, 4)), ('J6', (4, -6)),
     ]
 else:
     targets = [
         ('C24', near('U1', 9, 0)), ('R11', near('Y1', 0, 3)), ('C25', near('Y1', 0, 3)), ('C26', near('Y1', 0, 3)),
         ('C27', near('U2')), ('R12', near('U2')), ('R13', near('U2')), ('C28', near('U3')), ('R14', near('U3')),
-        ('R15', near('SW2')), ('TP1', (-2, -8)), ('TP2', (-2, -8)),
-        ('R28', near('U6', -6, 0)), ('R29', near('U6', -6, 0)), ('C44', near('U6', -3, 0)), ('C45', near('U6', -3, 0)),
-        ('C59', near('J10', 0, 3)),
+        ('R15', near('U1', 0, -9)), ('TP1', (-4, -9)), ('TP2', (-4, -9)), ('TP5', near('U2', -2, 4)),
+        ('R28', near('U6', -6, 0)), ('R29', near('U6', -6, 0)), ('C45', near('U6', -3, 0)),
+        ('C59', (-19.0, 9.6)),   # +3V3 bulk: only free spot is along the top edge; the In2 plane carries it
     ]
 for ref, (tx, tz) in targets:
     autoplace(ref, tx, tz, 0)
@@ -590,15 +595,15 @@ def text(msg, layer, at, size=1.0, mirror=False):
     t.SetText(msg); t.SetLayer(layer); t.SetMirrored(mirror)
     t.SetPosition(P(*at)); t.SetTextSize(pcbnew.VECTOR2I(MM(size), MM(size))); board.Add(t)
 if MAIN:
-    LVX = 19.5
-    lv = [(-BX, -BZ), (LVX, -BZ), (LVX, BZ), (-BX, BZ)]
+    # LV pour: x < LVX near the HLK's AC pins, out to 19.5 past |z| 11.5 (still > 6 mm from every mains pad)
+    lv = [(-BX, -BZ), (19.5, -BZ), (19.5, -11.5), (LVX, -11.5), (LVX, 11.5), (19.5, 11.5), (19.5, BZ), (-BX, BZ)]
     zone(pcbnew.F_Cu, lv); zone(pcbnew.B_Cu, lv)
     for lay in (pcbnew.F_SilkS, pcbnew.B_SilkS):
         for k in range(0, 24):
             z0 = -BZ + 1 + k * 2.0
             if z0 + 1.0 > BZ - 1: break
-            silk_line((LVX + 6.0, z0), (LVX + 6.0, z0 + 1.0), lay)
-    text('MAINS: 6 mm creepage to LV copper', pcbnew.F_Fab, (LVX + 3, -BZ + 2.5))
+            silk_line((20.3, z0), (20.3, z0 + 1.0), lay)
+    text('MAINS: 6 mm creepage to LV copper', pcbnew.F_Fab, (21.0, -BZ + 2.5))
     # where the core card stands (top side)
     cz0, cz1 = CARD_Z - 0.8, CARD_Z + 0.8
     for a_, b_ in [((-33.0, cz0), (13.5, cz0)), ((13.5, cz0), (13.5, cz1)), ((13.5, cz1), (-33.0, cz1)), ((-33.0, cz1), (-33.0, cz0))]:

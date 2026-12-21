@@ -3855,7 +3855,7 @@
 				)
 			)
 		)
-		(property "Value" "T1A 250VAC (Schurter UMT 250)"
+		(property "Value" "T1A 250VAC 5x20 slow-blow glass (Bel 5ST 1-R), Bel FC-203-22 clips"
 			(at 173.355 44.45 90)
 			(effects
 				(font
@@ -3863,7 +3863,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_Schurter_UMT250"
+		(property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Bel_FC-203-22_Lateral_P17.80x5.00mm_D1.17mm_Horizontal"
 			(at 173.482 44.45 90)
 			(effects
 				(font

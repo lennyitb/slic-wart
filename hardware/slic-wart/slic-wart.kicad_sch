@@ -350,7 +350,7 @@
 			)
 		)
 	)
-	(text "Core card connector, user button, status LED"
+	(text "Core card connector, SWD, user button, status LED"
 		(exclude_from_sim no)
 		(at 101.6 131.68 0)
 		(effects

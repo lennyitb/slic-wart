@@ -476,6 +476,12 @@
    "sheetfile": "ui.kicad_sch",
    "sheetname": "Core card and UI"
   },
+  "J6": {
+   "path": "/251a7a41-1ac1-574c-841c-a32ea9035d1f/c8e5daf6-7709-532f-b533-9f9a928bd086",
+   "sheet": "ui",
+   "sheetfile": "ui.kicad_sch",
+   "sheetname": "Core card and UI"
+  },
   "H1": {
    "path": "/17ba5613-e89f-5a26-8519-ad9edab8bc82",
    "sheet": "root",

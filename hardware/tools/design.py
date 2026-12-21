@@ -29,7 +29,7 @@ def FLAG(sheet, net):
 S = 'power'
 P('J1', 'Connector_Generic:Conn_01x01', 'Prong A', 'slic-wart:PM2414_Blade_Tab', S, {'1': 'AC_A'}, desc='PM2414 blade solder tab (plated slot)')
 P('J2', 'Connector_Generic:Conn_01x01', 'Prong B', 'slic-wart:PM2414_Blade_Tab', S, {'1': 'AC_B'}, desc='PM2414 blade solder tab (plated slot)')
-P('F1', 'Device:Fuse', 'T1A 250VAC (Schurter UMT 250)', 'Fuse:Fuse_Schurter_UMT250', S, {'1': 'AC_A', '2': 'AC_A_F'})
+P('F1', 'Device:Fuse', 'T1A 250VAC 5x20 slow-blow glass (Bel 5ST 1-R), Bel FC-203-22 clips', 'Fuse:Fuseholder_Clip-5x20mm_Bel_FC-203-22_Lateral_P17.80x5.00mm_D1.17mm_Horizontal', S, {'1': 'AC_A', '2': 'AC_A_F'})
 P('RV1', 'Device:Varistor', '07D431K (275VAC)', 'Varistor:RV_Disc_D7mm_W3.4mm_P5mm', S, {'1': 'AC_A_F', '2': 'AC_B'})
 P('PS1', 'Converter_ACDC:HLK-10M05', 'HLK-10M05', 'Converter_ACDC:Converter_ACDC_Hi-Link_HLK-10Mxx', S, {'1': 'AC_A_F', '2': 'AC_B', '4': '+5V', '3': 'GND'})
 P('C1', 'Device:C_Polarized', '470uF 10V', 'Capacitor_THT:CP_Radial_D8.0mm_P3.50mm', S, {'1': '+5V', '2': 'GND'})
@@ -53,7 +53,7 @@ S = 'mcu'
 gp = {0: 'PSRAM_CS', 1: 'SLIC_FR', 2: 'SLIC_RM', 3: 'SLIC_SHK', 4: 'UART_TX', 5: 'UART_RX', 6: 'SLIC_PD_N', 7: 'AUDIO_PWM',
       8: 'LED_DATA', 9: 'BTN_USER', 10: 'SD_CLK', 11: 'SD_CMD', 12: 'SD_D0', 13: 'SD_D1', 14: 'SD_D2', 15: 'SD_D3',
       16: 'ETH_MISO', 17: 'ETH_CS', 18: 'ETH_SCK', 19: 'ETH_MOSI', 20: 'ETH_RST', 21: 'ETH_INT', 22: 'SD_DET',
-      23: 'WL_ON', 24: 'WL_DATA', 25: 'WL_CS', 26: 'AUDIO_IN', 27: 'VSENSE_5V', 28: 'GP28', 29: 'WL_CLK'}
+      23: 'WL_ON', 24: 'WL_DATA', 25: 'WL_CS', 26: 'AUDIO_IN', 27: 'VSENSE_5V', 28: None, 29: 'WL_CLK'}
 gpio_pin = {0: '2', 1: '3', 2: '4', 3: '5', 4: '7', 5: '8', 6: '9', 7: '10', 8: '12', 9: '13', 10: '14', 11: '15', 12: '16', 13: '17',
             14: '18', 15: '19', 16: '27', 17: '28', 18: '29', 19: '31', 20: '32', 21: '33', 22: '34', 23: '35', 24: '36', 25: '37',
             26: '40', 27: '41', 28: '42', 29: '43'}
@@ -85,15 +85,12 @@ P('U2', 'Memory_Flash:W25Q128JVS', 'W25Q128JVSIQ', 'Package_SO:SOIC-8_5.3x5.3mm_
 C('C27', '100nF', '+3V3', 'GND', S, fp=C0402)
 R('R12', '10k DNP', 'QSPI_SS', '+3V3', S, fp=R0402, dnp=True)
 R('R13', '1k', 'QSPI_SS', 'BOOTSEL', S, fp=R0402)
-P('SW1', 'Switch:SW_Push', 'BOOTSEL', 'Button_Switch_SMD:SW_SPST_B3U-1000P', S, {'1': 'BOOTSEL', '2': 'GND'})
+P('TP5', 'Connector:TestPoint', 'BOOTSEL', 'TestPoint:TestPoint_Pad_D1.0mm', S, {'1': 'BOOTSEL'}, desc='Short to GND at reset to enter BOOTSEL (not needed with SWD)')
 P('U3', 'Memory_RAM:APS6404L-3SQRx-SN', 'APS6404L-3SQR-SN (optional PSRAM)', 'Package_SO:SOIC-8_3.9x4.9mm_P1.27mm', S,
   {'1': 'PSRAM_CS', '6': 'QSPI_SCLK', '5': 'QSPI_SD0', '2': 'QSPI_SD1', '3': 'QSPI_SD2', '7': 'QSPI_SD3', '8': '+3V3', '4': 'GND'})
 C('C28', '100nF', '+3V3', 'GND', S, fp=C0402)
 R('R14', '10k', 'PSRAM_CS', '+3V3', S, fp=R0402)
-P('SW2', 'Switch:SW_Push', 'RUN', 'Button_Switch_SMD:SW_SPST_B3U-1000P', S, {'1': 'RUN', '2': 'GND'})
 R('R15', '10k', 'RUN', '+3V3', S, fp=R0402)
-P('J6', 'Connector:Conn_ARM_SWD_TagConnect_TC2030-NL', 'SWD (TC2030-NL)', 'Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical', S,
-  {'1': '+3V3', '2': 'SWDIO', '3': 'RUN', '4': 'SWCLK', '5': 'GND', '6': 'UART_TX'})
 P('TP1', 'Connector:TestPoint', 'UART_RX', 'TestPoint:TestPoint_Pad_D1.0mm', S, {'1': 'UART_RX'})
 P('TP2', 'Connector:TestPoint', 'UART_TX', 'TestPoint:TestPoint_Pad_D1.0mm', S, {'1': 'UART_TX'})
 FLAG(S, '+1V1')
@@ -138,7 +135,6 @@ P('U6', 'slic-wart:RM2', 'Raspberry Pi RM2', 'slic-wart:RPi_RM2', S,
    '12': 'WL_ON', '13': 'WL_ON', '14': '+3V3', '16': '+3V3', '17': None, '18': None, '19': None, '20': None})
 R('R28', '470R', 'WL_DO', 'WL_DATA', S, fp=R0402)
 R('R29', '10k', 'WL_IRQ', 'WL_DATA', S, fp=R0402)
-C('C44', '10uF', '+3V3', 'GND', S, fp=C0805)
 C('C45', '100nF', '+3V3', 'GND', S)
 FLAG('network', '+3.3VA')
 
@@ -185,12 +181,12 @@ C('C58', '100nF', '+3V3', 'GND', S)
 J10_PINS = {'1': '+3V3', '2': '+3V3', '3': 'GND', '4': 'GND', '5': 'ETH_SCK', '6': 'ETH_MOSI', '7': 'ETH_MISO', '8': 'ETH_CS',
             '9': 'GND', '10': 'ETH_INT', '11': 'ETH_RST', '12': 'SD_CLK', '13': 'SD_CMD', '14': 'SD_D0', '15': 'SD_D1', '16': 'GND',
             '17': 'SD_D2', '18': 'SD_D3', '19': 'SD_DET', '20': 'SLIC_FR', '21': 'SLIC_RM', '22': 'SLIC_SHK', '23': 'SLIC_PD_N',
-            '24': 'GND', '25': 'AUDIO_PWM', '26': 'AUDIO_IN', '27': 'VSENSE_5V', '28': 'LED_DATA', '29': 'BTN_USER', '30': 'GP28',
-            '31': 'GND', '32': 'GND'}
+            '24': 'GND', '25': 'AUDIO_PWM', '26': 'AUDIO_IN', '27': 'VSENSE_5V', '28': 'LED_DATA', '29': 'BTN_USER', '30': 'SWCLK',
+            '31': 'SWDIO', '32': 'RUN'}
 S = 'coreio'
 P('J10', 'Connector_Generic:Conn_02x16_Odd_Even', 'To main board (right-angle 2x16 1.27 mm)', 'Connector_PinHeader_1.27mm:PinHeader_2x16_P1.27mm_Horizontal',
   S, J10_PINS, desc='Right-angle header; its tails solder straight into the main board')
-C('C59', '22uF', '+3V3', 'GND', S, fp=C0805)
+C('C59', '22uF 6.3V', '+3V3', 'GND', S, fp=C0402)   # card bulk (also covers the RM2); 0402 X5R (Samsung CL05A226MQ5N6NC) is all that fits
 FLAG(S, '+3V3')
 FLAG(S, 'GND')
 
@@ -199,6 +195,8 @@ P('J10', 'Connector_Generic:Conn_02x16_Odd_Even', 'Core card', 'Connector_PinHea
   S, J10_PINS, desc='Hole pattern for the core card header tails')
 P('SW3', 'Switch:SW_Push', 'USER', 'Button_Switch_SMD:SW_SPST_B3U-1000P', S, {'1': 'BTN_USER', '2': 'GND'})
 R('R46', '10k', 'BTN_USER', '+3V3', S, fp=R0402)
+P('J6', 'Connector:Conn_ARM_SWD_TagConnect_TC2030-NL', 'SWD (TC2030-NL)', 'Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical', S,
+  {'1': '+3V3', '2': 'SWDIO', '3': 'RUN', '4': 'SWCLK', '5': 'GND', '6': None}, desc='SWD to the core card through J10')
 
 # ---------------- Root: mechanical ----------------
 S = 'root'
@@ -210,7 +208,7 @@ ALL_SHEETS = {
              ('network', 'Network', 'W5500 Ethernet with MagJack'),
              ('phone', 'Phone', 'Ag1171 SLIC, RJ11, audio path'),
              ('storage', 'Storage', 'microSD (SPI or 4-bit SDIO via PIO)'),
-             ('ui', 'Core card and UI', 'Core card connector, user button, status LED')],
+             ('ui', 'Core card and UI', 'Core card connector, SWD, user button, status LED')],
     'core': [('mcu', 'MCU', 'RP2350A, QSPI flash, optional PSRAM, clocks, debug'),
              ('wifi', 'WiFi', 'Raspberry Pi RM2'),
              ('coreio', 'Main board connector', 'Right-angle 2x16 1.27 mm header to the main board')],

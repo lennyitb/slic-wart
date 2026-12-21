@@ -162,8 +162,8 @@
    "sheetfile": "mcu.kicad_sch",
    "sheetname": "MCU"
   },
-  "SW1": {
-   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/2e98db6a-4a86-5007-8db4-03656b3443b7",
+  "TP5": {
+   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/15b4f7a9-8ca0-5a3a-ad07-ade14c905be5",
    "sheet": "mcu",
    "sheetfile": "mcu.kicad_sch",
    "sheetname": "MCU"
@@ -186,20 +186,8 @@
    "sheetfile": "mcu.kicad_sch",
    "sheetname": "MCU"
   },
-  "SW2": {
-   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/9071bf92-016b-5b2d-9fa2-8f3ec38d741c",
-   "sheet": "mcu",
-   "sheetfile": "mcu.kicad_sch",
-   "sheetname": "MCU"
-  },
   "R15": {
    "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/72e64ae2-76fc-5c4d-9d24-4d760afa5bd6",
-   "sheet": "mcu",
-   "sheetfile": "mcu.kicad_sch",
-   "sheetname": "MCU"
-  },
-  "J6": {
-   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/2b68cec0-5428-553a-9d3b-7719445e2fc3",
    "sheet": "mcu",
    "sheetfile": "mcu.kicad_sch",
    "sheetname": "MCU"
@@ -230,12 +218,6 @@
   },
   "R29": {
    "path": "/c373917f-2bd3-5716-aca5-bb846b01e32f/f76eafc5-f3f5-554e-96fd-c66826410624",
-   "sheet": "wifi",
-   "sheetfile": "wifi.kicad_sch",
-   "sheetname": "WiFi"
-  },
-  "C44": {
-   "path": "/c373917f-2bd3-5716-aca5-bb846b01e32f/aa6011d3-336d-52bc-abb0-06d0f616ed9c",
    "sheet": "wifi",
    "sheetfile": "wifi.kicad_sch",
    "sheetname": "WiFi"
