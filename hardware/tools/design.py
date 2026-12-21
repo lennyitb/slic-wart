@@ -62,19 +62,20 @@ u1.update({'1': '+3V3', '6': '+1V1', '44': '+3V3', '46': 'VREG_AVDD', '47': 'GND
            '53': '+3V3', '54': '+3V3', '61': 'GND', '26': 'RUN', '51': None, '52': None, '60': 'QSPI_SS',
            '56': 'QSPI_SCLK', '57': 'QSPI_SD0', '59': 'QSPI_SD1', '58': 'QSPI_SD2', '55': 'QSPI_SD3', '21': 'XIN', '22': 'XOUT_R',
            '24': 'SWCLK', '25': 'SWDIO'})
-P('U1', 'MCU_RaspberryPi:RP2350A', 'RP2350A', 'Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm', S, u1)
-# decoupling: one per supply pin (placement in pcbgen follows these refs)
-for i, ref in enumerate(['C10', 'C11', 'C12', 'C13', 'C14', 'C15']):   # IOVDD pins 1,11,20,30,38,45
-    C(ref, '100nF', '+3V3', 'GND', S, fp=C0402)
-C('C16', '100nF', '+3V3', 'GND', S, fp=C0402)   # QSPI_IOVDD + USB_OTP_VDD (shared, as in Raspberry Pi minimal design)
-C('C17', '100nF', '+3V3', 'GND', S, fp=C0402)   # ADC_AVDD
+# The U1 footprint, its regulator and its decoupling are copied part for part, track for track, from Raspberry Pi's
+# RP2350A minimal design (R4, MIT license, see tools/rpi_minimal). Refs map: RPi C6->C21, C7->C22, C9->C23, R3->R10,
+# L1->L1, C8/C10/C11->C18/C19/C20, C12..C18->C10..C16. Values and parts follow that design's BOM.
+RPI = 'RPi_Minimal:'
+P('U1', 'MCU_RaspberryPi:RP2350A', 'RP2350A', RPI + 'rpi_rp2350a_vias', S, u1)
+for ref in ['C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16']:   # IOVDD, QSPI_IOVDD, USB_OTP_VDD, ADC_AVDD (7, as in the reference)
+    C(ref, '100nF', '+3V3', 'GND', S, fp=RPI + 'generic_capc1005x50')   # Murata GRM155R71E104KE14D
 for ref in ['C18', 'C19', 'C20']:                 # DVDD pins 6,23,39
-    C(ref, '100nF', '+1V1', 'GND', S, fp=C0402)
-C('C21', '4.7uF', '+3V3', 'GND', S, fp=C0402)   # VREG_VIN
-C('C22', '4.7uF', '+1V1', 'GND', S, fp=C0402)   # VREG output
-C('C23', '4.7uF', 'VREG_AVDD', 'GND', S, fp=C0402)
-R('R10', '33R', '+3V3', 'VREG_AVDD', S, fp=R0402)
-P('L1', 'Device:L', '3.3uH AOTA-B201610S3R3-101-T', 'Inductor_SMD:L_Cenker_CKCS201610', S, {'1': 'VREG_LX', '2': '+1V1'})
+    C(ref, '100nF', '+1V1', 'GND', S, fp=RPI + 'generic_capc1005x50')
+C('C21', '4.7uF', '+3V3', 'GND', S, fp=RPI + 'generic_capc1005x50_wide')   # VREG_VIN; Murata GRM155R60J475ME47D
+C('C22', '4.7uF', '+1V1', 'GND', S, fp=RPI + 'generic_capc1005x50_wide')   # VREG output
+C('C23', '4.7uF', 'VREG_AVDD', 'GND', S, fp=RPI + 'generic_capc1005x50')
+R('R10', '33R', '+3V3', 'VREG_AVDD', S, fp=RPI + 'generic_resc1005x35')    # Yageo RC0402FR-0733RL
+P('L1', 'Device:L', '3.3uH AOTA-B201610S3R3-101-T', RPI + 'abracon_aota-b201610s3r3-101-t', S, {'1': '+1V1', '2': 'VREG_LX'})
 C('C24', '10uF', '+3V3', 'GND', S, fp=C0603)
 P('Y1', 'Device:Crystal_GND24', '12MHz ABM8-272-T3', 'Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm', S, {'1': 'XIN', '3': 'XOUT', '2': 'GND'})
 R('R11', '1k', 'XOUT_R', 'XOUT', S, fp=R0402)

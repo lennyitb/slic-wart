@@ -21,8 +21,10 @@ d['net_settings'] = {
                           {"netclass": "Power", "pattern": "BUCK_SW"},
                           {"netclass": "MDI", "pattern": "ETH_T*"}, {"netclass": "MDI", "pattern": "ETH_R*"}]}
 r = d['board']['design_settings']['rules']
-r.update({"min_clearance": 0.15, "min_track_width": 0.15, "min_via_diameter": 0.5, "min_through_hole_diameter": 0.3,
+r.update({"min_clearance": 0.15, "min_track_width": 0.15, "min_via_diameter": 0.5, "min_through_hole_diameter": 0.25,
           "min_copper_edge_clearance": 0.3, "min_hole_clearance": 0.25, "min_hole_to_hole": 0.25})
+if design.BOARD == 'core':
+    r['min_clearance'] = 0.12   # Raspberry Pi's 4.7 uF footprint (copied power section) sets 0.125 mm on its own pads
 d['board']['design_settings']['track_widths'] = [0.0, 0.2, 0.25, 0.4, 0.6, 1.0]
 d['board']['design_settings']['via_dimensions'] = [{"diameter": 0.0, "drill": 0.0}, {"diameter": 0.6, "drill": 0.3}]
 json.dump(d, open(f'{prj}/{NAME}.kicad_pro', 'w'), indent=2)

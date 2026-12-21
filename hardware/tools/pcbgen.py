@@ -5,6 +5,7 @@ import sys, os, json, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pcbnew
 import design
+TOOLS = os.path.dirname(os.path.abspath(__file__))
 from libload import get_symbol, pins as sym_pins, LIBDIR
 
 PRJ = sys.argv[1]
@@ -64,7 +65,7 @@ for n in sorted(netnames):
 # ---------- footprints ----------
 def load_fp(fpid):
     lib, name = fpid.split(':')
-    path = f'{PRJ}/slic-wart.pretty' if lib == 'slic-wart' else f'/usr/share/kicad/footprints/{lib}.pretty'
+    path = f'{PRJ}/{lib}.pretty' if lib in ('slic-wart', 'RPi_Minimal') else f'/usr/share/kicad/footprints/{lib}.pretty'
     fp = pcbnew.FootprintLoad(path, name)
     if fp is None:
         raise SystemExit(f'footprint {fpid} not found')
@@ -231,7 +232,6 @@ else:
     body_edge = p1[1] - 2.77 + 0.35   # header body ends 2.77 mm from the pin-1 row; it overhangs the card edge by 0.35 mm
     place('J10', J10X0 - p1[0], -CZ - body_edge, rot, B)
 
-    place('U1', -13.0, 0.0, 90, B)    # RP2350A; regulator edge faces +x
     # RM2 at the right end, antenna at the top edge
     place('U6', 0, 0, 180, B)
     x0, z0, x1, z1 = bbox_case(fps['U6'])
@@ -245,7 +245,6 @@ else:
     # everything on the B side (single-sided SMD assembly); the wall-side face is bare
     place('U2', 1.5, 2.4, 0, B)       # QSPI flash, between the RP2350 and the RM2
     place('U3', 0.6, -3.8, 0, B)      # PSRAM (optional)
-    place('Y1', -19.5, -8.55, 0, B)   # 12 MHz, under the RP2350's XIN side
     for ref in ('J10', 'U6'):
         fps[ref].SetLocked(True)
 
@@ -325,213 +324,90 @@ def autoplace(ref, tx, tz, rot=0):
     mark_rect(*fp_box(fp))
 
 tracks = []
-PL = pcbnew.In2_Cu      # core card: 3V3 plane layer, also carries the 1V1 ring
+PL = pcbnew.In2_Cu      # core card: solid 3V3 plane
 if not MAIN:
-    # ---------- RP2350 power: decoupling, regulator, and their routing ----------
-    U1 = fps['U1']
-    def padpos(fp, num):
-        for p in fp.Pads():
-            if p.GetNumber() == num:
-                v = p.GetPosition(); return (pcbnew.ToMM(v.x), pcbnew.ToMM(v.y))
-        raise KeyError(num)
-    cx, cy = (pcbnew.ToMM(U1.GetPosition().x), pcbnew.ToMM(U1.GetPosition().y))
-    def outward(num):
-        x, y = padpos(U1, num)
-        dx, dy = x - cx, y - cy
-        if abs(dx) > abs(dy):
-            return (1 if dx > 0 else -1, 0)
-        return (0, 1 if dy > 0 else -1)
-    def kpos(fp, x, y, rot):
-        fp.SetPosition(pcbnew.VECTOR2I(MM(x), MM(y)))
-        if not fp.IsFlipped():
-            fp.Flip(fp.GetPosition(), pcbnew.FLIP_DIRECTION_LEFT_RIGHT)
-        fp.SetOrientationDegrees(rot)
-
-    tracks = []
-    def track(a, b, net, w=0.25, layer=pcbnew.B_Cu):
-        t = pcbnew.PCB_TRACK(board)
-        t.SetStart(pcbnew.VECTOR2I(MM(a[0]), MM(a[1]))); t.SetEnd(pcbnew.VECTOR2I(MM(b[0]), MM(b[1])))
-        t.SetWidth(MM(w)); t.SetLayer(layer); t.SetNet(nets[net])
-        board.Add(t); tracks.append(t)
-    def via(p, net, d=0.6, drill=0.3):
-        v = pcbnew.PCB_VIA(board)
-        v.SetPosition(pcbnew.VECTOR2I(MM(p[0]), MM(p[1]))); v.SetWidth(MM(d)); v.SetDrill(MM(drill))
-        v.SetNet(nets[net]); board.Add(v)
-
-    def orient_pad1_toward(fp, base_rot, target):
-        """Rotate a 2-pad part by base_rot or base_rot+180 so pad 1 is the one nearer `target`."""
-        fp.SetOrientationDegrees(base_rot)
-        p1, p2 = padpos(fp, '1'), padpos(fp, '2')
-        if (p1[0] - target[0]) ** 2 + (p1[1] - target[1]) ** 2 > (p2[0] - target[0]) ** 2 + (p2[1] - target[1]) ** 2:
-            fp.SetOrientationDegrees(base_rot + 180)
-        return padpos(fp, '1'), padpos(fp, '2')
-
-    def gnd_via_from(pad, o, dist=0.8):
-        g = (pad[0] + o[0] * dist, pad[1] + o[1] * dist)
-        track(pad, g, 'GND', 0.3); via(g, 'GND')
-
-    def decap(cref, pin_num, along=0.0, dist=1.7):
-        o = outward(pin_num)
-        px, py = padpos(U1, pin_num)
-        tx, ty = -o[1], o[0]                       # tangent
-        ccx, ccy = px + o[0] * dist + tx * along, py + o[1] * dist + ty * along
-        kpos(fps[cref], ccx, ccy, 0)
-        p1, p2 = orient_pad1_toward(fps[cref], 0 if o[0] else 90, (px, py))
-        gnd_via_from(p2, o)
-        return p1, p2
-
-    DECAPS = [('C10', '1', 0), ('C11', '11', 0), ('C12', '20', 0), ('C13', '30', 0), ('C14', '38', -0.6), ('C15', '45', 0.5),
-              ('C18', '6', 0), ('C19', '23', 0), ('C20', '39', 0.5), ('C17', '44', -0.45), ('C16', '54', 0)]
-    cap_pad1 = {}
-    for cref, pn, al in DECAPS:
-        p1, p2 = decap(cref, pn, al)
-        cap_pad1[cref] = (pn, p1)
-        o = outward(pn); pp = padpos(U1, pn)
-        if al:      # straight out of the pin first, then over to the cap, so the track clears the neighbouring pads
-            path_pts = [pp, (pp[0] + o[0] * 0.5, pp[1] + o[1] * 0.5), p1]
+    # ---------- RP2350 power: copied exactly from Raspberry Pi's RP2350A minimal design (R4) ----------
+    # The reference is a 2-layer board with every part on F. Here every part is on B, so the whole power section is
+    # mirrored onto B (its F copper -> our B, its B copper -> our F) and rotated in 90-degree steps; nothing inside it
+    # moves relative to anything else. Footprints, track widths, vias and the local pours are the reference's own.
+    REF = pcbnew.LoadBoard(os.path.join(TOOLS, 'rpi_minimal', 'rp2350a_minimal_r4.kicad_pcb'))
+    rfp = {f.GetReference(): f for f in REF.GetFootprints()}
+    RMAP = {'U1': 'U1', 'L1': 'L1', 'C6': 'C21', 'C7': 'C22', 'C9': 'C23', 'R3': 'R10',
+            'C8': 'C18', 'C10': 'C19', 'C11': 'C20',
+            'C12': 'C10', 'C13': 'C11', 'C14': 'C12', 'C15': 'C13', 'C16': 'C14', 'C17': 'C15', 'C18': 'C16'}
+    RNETS = {'+1V1': '+1V1', '/VREG_LX': 'VREG_LX', '/VREG_AVDD': 'VREG_AVDD', '+3V3': '+3V3', 'GND': 'GND'}
+    RBOX = (91.5, 90.5, 109.0, 108.0)          # reference coordinates (mm): the power section, crystal and USB excluded
+    rc = rfp['U1'].GetPosition()
+    U1_AT = P(-13.0, 0.0)
+    def inbox(v):
+        x, y = pcbnew.ToMM(v.x), pcbnew.ToMM(v.y)
+        return RBOX[0] <= x <= RBOX[2] and RBOX[1] <= y <= RBOX[3]
+    def xform(item, theta):
+        item.Flip(rc, pcbnew.FLIP_DIRECTION_LEFT_RIGHT)
+        item.Rotate(rc, pcbnew.EDA_ANGLE(theta, pcbnew.DEGREES_T))
+        item.Move(U1_AT - rc)
+    def place_like(ref_ref, theta):
+        f, r = fps[RMAP[ref_ref]], rfp[ref_ref]
+        if f.IsFlipped():
+            f.Flip(f.GetPosition(), pcbnew.FLIP_DIRECTION_LEFT_RIGHT)
+        f.SetPosition(r.GetPosition()); f.SetOrientation(r.GetOrientation())
+        xform(f, theta)
+        for pr, po in zip(r.Pads(), f.Pads()):       # same footprint, same pad order: check the nets agree
+            if pr.GetNetname() in RNETS and RNETS[pr.GetNetname()] != po.GetNetname():
+                raise SystemExit(f'net mismatch {ref_ref}->{f.GetReference()} pad {pr.GetNumber()}: {pr.GetNetname()} vs {po.GetNetname()}')
+    # rotation: QSPI pins (55-60) face +x, toward the flash
+    for theta in (0, 90, 180, 270):
+        place_like('U1', theta)
+        u = fps['U1']; c = u.GetPosition()
+        q = [u.FindPadByNumber(str(n)).GetPosition() for n in range(55, 61)]
+        if sum(p.x for p in q) / 6 - c.x > MM(2.5):
+            break
+    else:
+        raise SystemExit('no U1 rotation found')
+    RTHETA = theta
+    for rr in RMAP:
+        place_like(rr, RTHETA)
+        fps[RMAP[rr]].SetLocked(True)
+    copied = []
+    for t in REF.GetTracks():
+        n = t.GetNetname()
+        if n not in RNETS: continue
+        if t.Type() == pcbnew.PCB_VIA_T:
+            if not inbox(t.GetPosition()): continue
+            v = pcbnew.PCB_VIA(board); v.SetPosition(t.GetPosition()); v.SetWidth(t.GetWidth(pcbnew.F_Cu)); v.SetDrill(t.GetDrillValue())
+            v.SetLayerPair(pcbnew.F_Cu, pcbnew.B_Cu); nt = v
         else:
-            path_pts = [pp, p1]
-        for a_, b_ in zip(path_pts, path_pts[1:]):
-            track(a_, b_, fps[cref].FindPadByNumber('1').GetNetname(), 0.2)
-    # pin 53 (USB_OTP_VDD) shares C16 with pin 54 (QSPI_IOVDD)
-    p53 = padpos(U1, '53'); o53 = outward('53')
-    k53 = (p53[0] + o53[0] * 0.65, p53[1] + o53[1] * 0.65)
-    track(p53, k53, '+3V3', 0.2); track(k53, cap_pad1['C16'][1], '+3V3', 0.2)
-
-    # exposed pad: 3x3 GND vias
-    ep = padpos(U1, '61')
-    for i in (-1, 0, 1):
-        for j in (-1, 0, 1):
-            via((ep[0] + i * 1.1, ep[1] + j * 1.1), 'GND')
-
-    # internal switching regulator, pins 46 (VREG_AVDD) 47 (PGND) 48 (LX) 49 (VIN) 50 (FB) along one edge.
-    # at(t, r): t along the edge from pin 46 toward pin 50, r out from the pin centers.
-    o = outward('48')
-    p46, p50 = padpos(U1, '46'), padpos(U1, '50')
-    L = math.hypot(p50[0] - p46[0], p50[1] - p46[1])
-    t = ((p50[0] - p46[0]) / L, (p50[1] - p46[1]) / L)
-    def at(tt, rr):
-        return (p46[0] + t[0] * tt + o[0] * rr, p46[1] + t[1] * tt + o[1] * rr)
-    axis_o = 90 if o[0] == 0 else 0
-    axis_t = 0 if o[0] == 0 else 90
-    kpos(fps['L1'], *at(-0.15, 2.3), axis_o)
-    l1a, l1b = orient_pad1_toward(fps['L1'], axis_o, at(-0.15, 0))      # pad 1 = LX side
-    kpos(fps['C21'], *at(1.75, 2.53), axis_o)
-    c21a, c21b = orient_pad1_toward(fps['C21'], axis_o, at(1.75, 0))
-    kpos(fps['C22'], *at(0.33, 4.65), axis_t)
-    c22a, c22b = orient_pad1_toward(fps['C22'], axis_t, at(-2, 4.65))
-    kpos(fps['C23'], *at(-2.05, 1.78), axis_o)
-    c23a, c23b = orient_pad1_toward(fps['C23'], axis_o, at(-2.05, 0))
-    kpos(fps['R10'], *at(-3.1, 1.81), axis_o)
-    r10a, r10b = orient_pad1_toward(fps['R10'], axis_o, at(-3.1, 5))     # pad 1 (+3V3) away from the chip
-    P46, P47, P48, P49, P50 = (padpos(U1, n) for n in ('46', '47', '48', '49', '50'))
-    def path(pts, net, w=0.25, layer=pcbnew.B_Cu):
-        for a_, b_ in zip(pts, pts[1:]):
-            track(a_, b_, net, w, layer)
-    path([P48, at(0.8, 1.55)], 'VREG_LX', 0.2)                      # LX straight into the inductor
-    path([P49, at(1.2, 2.05), c21a], '+3V3', 0.2)                    # VIN under the inductor to its cap
-    fbv = at(2.05, 1.0)
-    path([P50, at(1.6, 0.55), fbv], '+1V1', 0.2); via(fbv, '+1V1')  # FB drops to F.Cu, sensed at the output cap
-    track(l1b, c22a, '+1V1', 0.4)                                    # inductor -> output cap
-    v22 = (c22a[0] + o[0] * 0.85, c22a[1] + o[1] * 0.85)
-    track(c22a, v22, '+1V1', 0.3); via(v22, '+1V1')
-    g1 = at(1.65, 4.65)
-    track(c22b, g1, 'GND', 0.3); track(c21b, g1, 'GND', 0.3); via(g1, 'GND')
-    path([P46, at(0, 0.7), at(-2.05, 0.7), c23a], 'VREG_AVDD', 0.2)  # VREG_AVDD: pin 46 -> C23 -> R10 -> +3V3
-    track(c23a, r10b, 'VREG_AVDD', 0.2)
-    vr = (r10a[0] + o[0] * 0.83, r10a[1] + o[1] * 0.83); track(r10a, vr, '+3V3', 0.25); via(vr, '+3V3')
-    gc_ = (c23b[0] + o[0] * 0.84, c23b[1] + o[1] * 0.84); track(c23b, gc_, 'GND', 0.25); via(gc_, 'GND')
-    path([P47, at(0.4, -0.75), at(1.4, -2.05)], 'GND', 0.2)         # PGND straight into the exposed pad
-
-    # ---- drop each 3V3 / 1V1 cap to the inner plane layer with the nearest via spot that clears everything ----
-    from shapely.geometry import Point, LineString, box as sbox
-    from shapely.ops import unary_union
-    CLR = 0.2
-    def copper_items():
-        items = []        # (net, geometry, on_back, on_front)
-        for fp in board.GetFootprints():
-            for p in fp.Pads():
-                v = p.GetPosition(); x, y = pcbnew.ToMM(v.x), pcbnew.ToMM(v.y)
-                if abs(x - cx) > 14 or abs(y - cy) > 14: continue
-                bb = p.GetBoundingBox()
-                g = sbox(pcbnew.ToMM(bb.GetX()), pcbnew.ToMM(bb.GetY()), pcbnew.ToMM(bb.GetRight()), pcbnew.ToMM(bb.GetBottom()))
-                items.append((p.GetNetname(), g, p.IsOnLayer(pcbnew.B_Cu), p.IsOnLayer(PL), p.IsOnLayer(pcbnew.F_Cu)))
-        for tr in board.GetTracks():
-            if tr.GetClass() == 'PCB_VIA':
-                v = tr.GetPosition()
-                items.append((tr.GetNetname(), Point(pcbnew.ToMM(v.x), pcbnew.ToMM(v.y)).buffer(pcbnew.ToMM(tr.GetWidth(PL)) / 2), True, True, True))
+            if not (inbox(t.GetStart()) and inbox(t.GetEnd())): continue
+            if t.Type() == pcbnew.PCB_ARC_T:
+                nt = pcbnew.PCB_ARC(board); nt.SetMid(t.GetMid())
             else:
-                s, e = tr.GetStart(), tr.GetEnd()
-                g = LineString([(pcbnew.ToMM(s.x), pcbnew.ToMM(s.y)), (pcbnew.ToMM(e.x), pcbnew.ToMM(e.y))]).buffer(pcbnew.ToMM(tr.GetWidth()) / 2)
-                items.append((tr.GetNetname(), g, tr.GetLayer() == pcbnew.B_Cu, tr.GetLayer() == PL, tr.GetLayer() == pcbnew.F_Cu))
-        return items
-    u1_keep = sbox(cx - 4.3, cy - 4.3, cx + 4.3, cy + 4.3)
-    def clear(geom, net, back, front, items, fcu=False):
-        for n, g, b_, f_, t_ in items:
-            if n == net: continue
-            if (back and b_) or (front and f_) or (fcu and t_):
-                if geom.distance(g) < CLR + 0.01: return False
-        return True
-    def drop_via(pad, net, items):
-        for tr in board.GetTracks():      # a same-net via close by already? just join it
-            if tr.GetClass() == 'PCB_VIA' and tr.GetNetname() == net:
-                q = (pcbnew.ToMM(tr.GetPosition().x), pcbnew.ToMM(tr.GetPosition().y))
-                if math.hypot(q[0] - pad[0], q[1] - pad[1]) < 1.8 and clear(LineString([pad, q]).buffer(0.125), net, True, False, items):
-                    track(pad, q, net, 0.25); return q
-        best = None
-        for i in range(-16, 17):
-            for j in range(-16, 17):
-                p = (pad[0] + i * 0.1, pad[1] + j * 0.1)
-                d = math.hypot(p[0] - pad[0], p[1] - pad[1])
-                if d < 0.6 or d > 1.6 or (best and d >= best[0]): continue
-                vg = Point(p).buffer(0.3)
-                if vg.intersects(u1_keep): continue
-                if any(tr.GetClass() == 'PCB_VIA' and math.hypot(pcbnew.ToMM(tr.GetPosition().x) - p[0], pcbnew.ToMM(tr.GetPosition().y) - p[1]) < 0.85
-                       for tr in board.GetTracks()): continue
-                tg = LineString([pad, p]).buffer(0.125)
-                if clear(vg, net, True, True, items, True) and clear(tg, net, True, False, items):
-                    best = (d, p)
-        if not best:
-            print('NO VIA SPOT', net, pad); return None
-        track(pad, best[1], net, 0.25); via(best[1], net)
-        return best[1]
-    pvias = {}
-    for cref, (pn, p1) in cap_pad1.items():
-        net = fps[cref].FindPadByNumber('1').GetNetname()
-        pvias[cref] = drop_via(p1, net, copper_items())
-    pvias['C21'] = drop_via(c21a, '+3V3', copper_items())
-
-    # ---- In2.Cu: 1V1 runs around the chip as a C-shaped trace inside the 3V3 plane ----
-    RR = 7.4
-    top, bot, lef = cy - RR, cy + RR, cx - RR
-    v18, v19, v20 = pvias['C18'], pvias['C19'], pvias['C20']
-    ring = [v22, (v22[0], top), (lef, top), (lef, bot)]
-    path(ring, '+1V1', 0.4, PL)
-    def stub(v, cref, end_fn):
-        # from a 1V1 via out to the ring; jog sideways (away from the cap) if the cap's own GND via is in the way
-        p1 = cap_pad1[cref][1]
-        items = copper_items()
-        for jog in (0, 0.1, 0.15, 0.2, 0.3, 0.4, 0.6, 0.8, 1.0):
-            dx, dy = v[0] - p1[0], v[1] - p1[1]
-            n = math.hypot(dx, dy) or 1
-            w = (v[0] + dx / n * jog, v[1] + dy / n * jog)
-            pts = [v, w, end_fn(w)] if jog else [v, end_fn(v)]
-            ok = all(clear(LineString([a_, b_]).buffer(0.2), '+1V1', False, True, items) for a_, b_ in zip(pts, pts[1:]) if a_ != b_)
-            if ok:
-                path([q for k, q in enumerate(pts) if k == 0 or q != pts[k - 1]], '+1V1', 0.4, PL); return pts[-1]
-        print('NO STUB for', cref)
-    e18 = stub(v18, 'C18', lambda w: (w[0], bot))
-    track((lef, bot), e18, '+1V1', 0.4, PL)
-    stub(v19, 'C19', lambda w: (lef, w[1]))
-    stub(v20, 'C20', lambda w: (w[0], top))
-    path([fbv, v22], '+1V1', 0.25, PL)
-    items = copper_items()
-    for tr in tracks:
-        if tr.GetLayer() == PL:
-            s, e = tr.GetStart(), tr.GetEnd()
-            g = LineString([(pcbnew.ToMM(s.x), pcbnew.ToMM(s.y)), (pcbnew.ToMM(e.x), pcbnew.ToMM(e.y))]).buffer(pcbnew.ToMM(tr.GetWidth()) / 2)
-            if not clear(g, tr.GetNetname(), False, True, items):
-                print('PLANE-LAYER CONFLICT', tr.GetNetname(), pcbnew.ToMM(s.x), pcbnew.ToMM(s.y), pcbnew.ToMM(e.x), pcbnew.ToMM(e.y))
+                nt = pcbnew.PCB_TRACK(board)
+            nt.SetStart(t.GetStart()); nt.SetEnd(t.GetEnd()); nt.SetWidth(t.GetWidth()); nt.SetLayer(t.GetLayer())
+        nt.SetNet(nets[RNETS[n]]); board.Add(nt); xform(nt, RTHETA); nt.SetLocked(True); copied.append(nt)
+    rzones = []
+    for z in REF.Zones():
+        if z.GetNetname() not in RNETS: continue
+        bb = z.GetBoundingBox()
+        if not (inbox(bb.GetOrigin()) and inbox(bb.GetEnd())): continue      # only the local pours, not the board-wide ones
+        nz = pcbnew.ZONE(board); nz.SetLayer(z.GetLayer()); nz.SetNet(nets[RNETS[z.GetNetname()]])
+        nz.Outline().Append(z.Outline())
+        nz.SetAssignedPriority(z.GetAssignedPriority() + 2)
+        nz.SetLocalClearance(z.GetLocalClearance()); nz.SetMinThickness(z.GetMinThickness())
+        nz.SetPadConnection(z.GetPadConnection()); nz.SetThermalReliefGap(z.GetThermalReliefGap())
+        nz.SetThermalReliefSpokeWidth(z.GetThermalReliefSpokeWidth()); nz.SetIslandRemovalMode(z.GetIslandRemovalMode())
+        board.Add(nz); xform(nz, RTHETA); nz.SetLocked(True); rzones.append(nz)
+    # The reference floods its whole top side with 3V3 (its +3V3 pour, clearance 0.15, 0.3 mm thermals); our copy of it is
+    # a 3V3 pour on B over the same section (priority 1, above the card's GND pour), tied to the In2 plane by stitching vias.
+    rz3 = pcbnew.ZONE(board); rz3.SetLayer(pcbnew.F_Cu); rz3.SetNet(nets['+3V3'])
+    ol = rz3.Outline(); ol.NewOutline()
+    for (x, y) in [(RBOX[0], RBOX[1]), (RBOX[2], RBOX[1]), (RBOX[2], RBOX[3]), (RBOX[0], RBOX[3])]:
+        ol.Append(MM(x), MM(y))
+    rz3.SetAssignedPriority(1); rz3.SetLocalClearance(MM(0.15)); rz3.SetMinThickness(MM(0.15))
+    rz3.SetPadConnection(pcbnew.ZONE_CONNECTION_THERMAL); rz3.SetThermalReliefGap(MM(0.508)); rz3.SetThermalReliefSpokeWidth(MM(0.508))
+    rz3.SetIslandRemovalMode(0)
+    board.Add(rz3); xform(rz3, RTHETA); rz3.SetLocked(True)
+    RZ3 = rz3
+    print('RP2350 power copied: rotation', RTHETA, 'tracks/vias', len(copied), 'zones', len(rzones))
 
 # ---------- auto-place the remaining small parts near what they serve ----------
 for t in tracks:
@@ -539,7 +415,7 @@ for t in tracks:
 for v in board.Tracks():
     mark_rect(*kbox_to_case(v.GetBoundingBox(), 0.15))
 if not MAIN:
-    for ref in ['C10','C11','C12','C13','C14','C15','C16','C17','C18','C19','C20','C21','C22','C23','R10','L1','U1']:
+    for ref in RMAP.values():
         mark_rect(*fp_box(fps[ref]))
 def near(other, dx=0, dz=0):
     p = fps[other].GetPosition()
@@ -562,6 +438,7 @@ if MAIN:
         ('TP3', (-12, 8)), ('TP4', (-12, 8)), ('SW3', (-6, 4)), ('R46', (-6, 4)), ('J6', (4, -6)),
     ]
 else:
+    autoplace('Y1', -20.5, 4.0)    # 12 MHz crystal, beside the XIN/XOUT pins (21, 22) on the chip's -x side
     targets = [
         ('C24', near('U1', 9, 0)), ('R11', near('Y1', 0, 3)), ('C25', near('Y1', 0, 3)), ('C26', near('Y1', 0, 3)),
         ('C27', near('U2')), ('R12', near('U2')), ('R13', near('U2')), ('C28', near('U3')), ('R14', near('U3')),
@@ -574,6 +451,54 @@ for ref, (tx, tz) in targets:
 left = [r for r in fps if fps[r].GetPosition().x == 0 and fps[r].GetPosition().y == 0]
 if left:
     print('UNPLACED', left)
+
+# ---------- core card: tie the copied 3V3 pour (B side) to the In2 plane ----------
+if not MAIN:
+    # The reference feeds its 3V3 pour from its LDO on the same layer; here the supply comes in on J10 and the In2 plane,
+    # so a few 3V3 vias (the reference's own 0.6/0.25 size) drop from the pour to In2. These are the only additions.
+    from shapely.geometry import Point, Polygon, LineString
+    from shapely.ops import unary_union
+    def kpoly(bb, infl):
+        return Polygon([(pcbnew.ToMM(bb.GetLeft()) - infl, pcbnew.ToMM(bb.GetTop()) - infl), (pcbnew.ToMM(bb.GetRight()) + infl, pcbnew.ToMM(bb.GetTop()) - infl),
+                        (pcbnew.ToMM(bb.GetRight()) + infl, pcbnew.ToMM(bb.GetBottom()) + infl), (pcbnew.ToMM(bb.GetLeft()) - infl, pcbnew.ToMM(bb.GetBottom()) + infl)])
+    obst = []
+    for f in board.GetFootprints():
+        for pd in f.Pads():
+            obst.append(kpoly(pd.GetBoundingBox(), 0.0))
+        cy = f.GetCourtyard(pcbnew.B_CrtYd if f.IsFlipped() else pcbnew.F_CrtYd)
+    for t in board.GetTracks():
+        if t.Type() == pcbnew.PCB_VIA_T:
+            q = t.GetPosition(); obst.append(Point(pcbnew.ToMM(q.x), pcbnew.ToMM(q.y)).buffer(pcbnew.ToMM(t.GetWidth(pcbnew.F_Cu)) / 2))
+        else:
+            s_, e_ = t.GetStart(), t.GetEnd()
+            obst.append(LineString([(pcbnew.ToMM(s_.x), pcbnew.ToMM(s_.y)), (pcbnew.ToMM(e_.x), pcbnew.ToMM(e_.y))]).buffer(pcbnew.ToMM(t.GetWidth()) / 2))
+    for z in board.Zones():
+        if z.GetNetname() != '+3V3' and z.GetLayer() == pcbnew.B_Cu and z.GetAssignedPriority() >= 2:
+            ob = z.Outline().BBox(); obst.append(kpoly(ob, 0.0))
+    obst = unary_union(obst)
+    rb = RZ3.Outline().BBox()
+    region = kpoly(rb, -0.6).intersection(Polygon([K(-CX + 0.9, -CZ + 0.9), K(CX - 0.9, -CZ + 0.9), K(CX - 0.9, CZ - 0.9), K(-CX + 0.9, CZ - 0.9)]))
+    uc = fps['U1'].GetPosition(); uc = (pcbnew.ToMM(uc.x), pcbnew.ToMM(uc.y))
+    x0_, y0_, x1_, y1_ = region.bounds
+    k = 0.1
+    ok_pts = []
+    for i in range(int((x1_ - x0_) / k) + 1):
+        for j in range(int((y1_ - y0_) / k) + 1):
+            x, y = x0_ + i * k, y0_ + j * k
+            r = math.hypot(x - uc[0], y - uc[1])
+            if r >= 5.5 and region.contains(Point(x, y)) and Point(x, y).distance(obst) >= 0.3 + 0.35:
+                ok_pts.append((x, y, r))
+    # one via off each corner of the chip, where no pins fan out: nearest point to the chip on each diagonal
+    stitch = []
+    for ang in (45, 135, 225, 315):
+        dx, dy = math.cos(math.radians(ang)), math.sin(math.radians(ang))
+        side = [q for q in ok_pts if (q[0] - uc[0]) * dx + (q[1] - uc[1]) * dy > 0]
+        best = min(side, key=lambda q: abs((q[0] - uc[0]) * dy - (q[1] - uc[1]) * dx) * 3 + q[2], default=None)
+        if best: stitch.append(best[:2])
+    for x, y in stitch:
+        v = pcbnew.PCB_VIA(board); v.SetPosition(pcbnew.VECTOR2I(MM(x), MM(y))); v.SetWidth(MM(0.6)); v.SetDrill(MM(0.25))
+        v.SetLayerPair(pcbnew.F_Cu, pcbnew.B_Cu); v.SetNet(nets['+3V3']); v.SetLocked(True); board.Add(v)
+    print('3V3 stitching vias', [(round(x - OX, 2), round(OY - y, 2)) for x, y in stitch])
 
 # ---------- pours ----------
 def zone(layer, pts_case, net='GND', prio=0):

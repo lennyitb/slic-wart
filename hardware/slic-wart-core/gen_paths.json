@@ -54,12 +54,6 @@
    "sheetfile": "mcu.kicad_sch",
    "sheetname": "MCU"
   },
-  "C17": {
-   "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/b5c57000-edfa-557f-a3cb-fd76abced608",
-   "sheet": "mcu",
-   "sheetfile": "mcu.kicad_sch",
-   "sheetname": "MCU"
-  },
   "C18": {
    "path": "/6c2b69d0-1024-5506-9756-10f2eccebb8f/b363e4b5-4294-5c47-a2ba-260e58f59a78",
    "sheet": "mcu",

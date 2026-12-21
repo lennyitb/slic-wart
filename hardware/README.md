@@ -16,9 +16,9 @@ Also here:
 Main board, locked: the board outline and its four corner notches, the four PM2414 PCB-boss holes (H1 to H4), the two
 prong-tab slots (J1, J2), and the J10 holes for the core card.
 
-Core card: the outline, J10 and the RM2 are locked. The RP2350 power is pre-routed. That covers the core regulator
-(L1, C21 to C23, R10) and every IOVDD and DVDD decoupling cap with its pin trace and vias. The 3V3 plane is on In2,
-with the 1V1 trace running around the chip inside it, and In1 is solid GND.
+Core card: the outline, J10 and the RM2 are locked. The RP2350 power section is copied exactly from Raspberry Pi's
+RP2350A minimal design (R4, MIT license) and locked. See "RP2350 power" below. In1 is solid GND and In2 is a solid 3V3
+plane.
 
 Placed but not routed: everything else, on both boards. DRC shows only unrouted connections, silkscreen overlaps, and a
 few pads that get one thermal spoke instead of two.
@@ -59,6 +59,29 @@ the J10 header) go in by hand or by wave.
   the TC2030, so the debugger can reset the chip, and OTA covers the rest.
 - The RM2 antenna is at the card's top edge, pointing at the case front. The keep-out (35.5 mm wide, 13.5 mm past the
   module end) is cut out of all four layers.
+### RP2350 power (copied from the Raspberry Pi reference)
+
+- Source: `RPI-RP2350A-MINIMAL_R4-S1` from https://datasheets.raspberrypi.com/rp2350/Minimal-KiCAD.zip (MIT license,
+  see `tools/rpi_minimal/LICENSE.txt`). It is KiCad 10 format, so `tools/rpi_minimal/convert.py` rebuilds it in KiCad 9
+  (`rp2350a_minimal_r4.kicad_pcb`) and extracts its footprints into `RPi_Minimal.pretty`.
+- What is copied: U1 (Raspberry Pi's `rpi_rp2350a_vias` footprint with its 9 EP vias), L1, the regulator caps and
+  resistor, all ten 100 nF decaps, every track, via and local pour on +1V1, VREG_LX, VREG_AVDD, +3V3 and GND inside
+  that section (the 1V1 and 3V3 rings under the chip, the LX and 1V1 regulator pours, the regulator GND pour), with
+  the reference's widths, via sizes (0.6/0.25 mm), pad clearances and thermal settings.
+- The reference has every part on its top side. Here every part is on B, so the whole section is mirrored onto B (its
+  top copper is our B, its bottom copper is our F) and rotated 270 degrees. Nothing moves relative to anything else.
+- Part mapping: RPi C6/C7/C9 -> C21/C22/C23 (4.7 uF), R3 -> R10 (33R), L1 -> L1, C8/C10/C11 -> C18/C19/C20 (1V1),
+  C12 to C18 -> C10 to C16 (3V3). The parts follow the reference BOM (Murata GRM155R71E104KE14D,
+  GRM155R60J475ME47D, Yageo RC0402FR-0733RL, Abracon AOTA-B201610S3R3-101-T).
+- The only additions: the reference floods its whole top side with 3V3, so the card has a 3V3 pour on B over the same
+  section, and four 3V3 vias off the chip's corners tie it to the In2 plane, because our 3V3 arrives on J10 instead of
+  from an LDO on the same layer.
+- The core card's rules allow 0.12 mm clearance and 0.25 mm drills, because the reference's 4.7 uF footprint sets
+  0.125 mm on its own pads and its vias are 0.25 mm drills.
+- The crystal (Y1, R11, C25, C26) is not copied. It sits beside XIN/XOUT on the chip's left side.
+
+### Header
+
 - J10 is a right-angle 2x16 1.27 mm header on the B side. Its tails come down past the card edge and solder straight
   into the main board's J10 holes. The main-board holes assume tail offsets of 1.2 mm (even pins) and 2.47 mm (odd
   pins) from the card face. **Check these against the drawing of the header you buy**, or move the main-board J10
@@ -151,9 +174,9 @@ cd hardware/tools
 for b in main core; do
   d=../slic-wart; [ $b = core ] && d=../slic-wart-core
   BOARD=$b python3 customlib.py $d     # project symbol/footprint library
-  BOARD=$b python3 project.py $d       # .kicad_pro with net classes, .kicad_dru
   BOARD=$b python3 schgen.py $d        # schematic sheets
   BOARD=$b /usr/bin/python3 pcbgen.py $d
+  BOARD=$b python3 project.py $d       # .kicad_pro with net classes, .kicad_dru (after pcbgen, which overwrites it)
   /usr/bin/python3 fill.py $d/*.kicad_pcb
 done
 ```
