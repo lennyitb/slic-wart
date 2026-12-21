@@ -23,8 +23,6 @@ plane.
 Placed but not routed: everything else, on both boards. DRC shows only unrouted connections, silkscreen overlaps, and a
 few pads that get one thermal spoke instead of two.
 
-Still open: the status LED near the top end of the case (see "Status LED" below).
-
 Assembly: every SMD part on both boards is on one side (the main board's back, the core card's B side), so each board
 needs only single-sided SMD assembly. The through-hole parts (HLK-10M05, Ag1171, jacks, fuse clips, MOV, bulk cap and
 the J10 header) go in by hand or by wave.
@@ -120,12 +118,13 @@ the J10 header) go in by hand or by wave.
 | 29 | BTN_USER (GPIO9) | 30 | SWCLK |
 | 31 | SWDIO | 32 | RUN |
 
-## Status LED
+## Lights
 
-The plan is one addressable RGB LED (LED_DATA, GPIO8) near the top end of the case, not the bottom. There's a
-low-voltage lane along the long edge at about z = -16.5 mm (between the fuse clips and the case screw boss) that stays
-6 mm from all mains copper, and it ends at an LED spot near x = +46 mm. Still to decide: a light pipe up to the front face, or a side-emitting LED shining out the end
-wall. The RJ45's own LEDs still show the Ethernet link and activity.
+- Message waiting: a plain red through-hole dome LED glued into the case, wired to J8 (JST PH, 2-pin, through-hole, top
+  side, pin 1 = anode). R47 (150R) sets about 9 mA. LED_DATA (GPIO8) high turns it on. J8 is more than 6 mm from the
+  mains copper; route the wires away from the fuse, MOV and blades.
+- Power: the RJ45 LED on J3 pin L3 is on whenever 3V3 is up (R27 goes to GND). The other RJ45 LED still shows Ethernet
+  activity from the W5500. There is no separate link light, and the W5500 LINKLED pin is not connected.
 
 ## Flash size
 
@@ -159,7 +158,7 @@ footprint if you want to swap.
 | 5 | UART0 RX (TP1) | 21 | ETH INT |
 | 6 | SLIC PD (through a diode, never drives it high) | 22 | SD card detect |
 | 7 | Audio out (PWM, two-pole RC filter) | 23 | RM2 WL_ON |
-| 8 | Status LED data | 24 | RM2 data/IRQ |
+| 8 | Message-waiting LED (high = on) | 24 | RM2 data/IRQ |
 | 9 | User button | 25 | RM2 CS |
 | 10 | SD CLK (SPI1 / PIO SDIO) | 26 | Audio in (ADC0) |
 | 11 | SD CMD | 27 | 5 V sense (ADC1, 10k/10k) |
@@ -170,8 +169,8 @@ footprint if you want to swap.
 
 - The right-angle header's tail offsets (see "Core card").
 - HLK-10M05 height against the case (25.9 mm on the top side; resellers list the module at 21.8 mm) and its creepage to the prong tabs.
-- The RJ45 LED pins. On the RJMG1BD3B8K1ANR symbol, L1 and L4 are anodes tied to 3V3 and the LEDs sink into the
-  W5500.
+- The RJ45 LED pins. On the RJMG1BD3B8K1ANR symbol, L1 and L4 are anodes tied to 3V3. L2 sinks into the W5500 and
+  L3 sinks to GND. Check which color is which.
 - The RJ11 protection is for phones inside the building only, not for wiring that runs outdoors.
 - The microSD card positions above come from Hirose's catalog dimensions. Check them against the current drawing before
   cutting the case.

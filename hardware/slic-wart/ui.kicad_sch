@@ -9,7 +9,7 @@
 		(date "2026-12-20")
 		(rev "A")
 		(company "slic-wart")
-		(comment 1 "Core card connector, SWD, user button, status LED")
+		(comment 1 "Core card connector, SWD, user button, message light")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_ARM_SWD_TagConnect_TC2030-NL"
@@ -200,6 +200,148 @@
 					)
 					(fill
 						(type background)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -1913,8 +2055,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9368574b-e495-50c1-b283-f04ad459190b")
-		(property "Reference" "#PWR105"
+		(uuid "7d50d1d5-cafd-5ec7-aacd-ac91be3efcf9")
+		(property "Reference" "#PWR106"
 			(at 35.56 31.75 0)
 			(effects
 				(font
@@ -1968,12 +2110,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "2894ca71-7077-5c7f-b8db-76edc35d61db")
+			(uuid "2e79b97a-aac5-566f-a00a-fdf14b464f5a")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
-					(reference "#PWR105")
+					(reference "#PWR106")
 					(unit 1)
 				)
 			)
@@ -1998,8 +2140,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7d50d1d5-cafd-5ec7-aacd-ac91be3efcf9")
-		(property "Reference" "#PWR106"
+		(uuid "b6840d8e-ae72-5e1e-91ea-f52f9854706b")
+		(property "Reference" "#PWR107"
 			(at 35.56 34.29 0)
 			(effects
 				(font
@@ -2053,12 +2195,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "2e79b97a-aac5-566f-a00a-fdf14b464f5a")
+			(uuid "06c76093-8ba7-51ab-8719-5bc4974457bf")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
-					(reference "#PWR106")
+					(reference "#PWR107")
 					(unit 1)
 				)
 			)
@@ -2147,8 +2289,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b6840d8e-ae72-5e1e-91ea-f52f9854706b")
-		(property "Reference" "#PWR107"
+		(uuid "fc60f99e-66d6-581f-812a-cfb6da97771a")
+		(property "Reference" "#PWR108"
 			(at 35.56 41.91 0)
 			(effects
 				(font
@@ -2202,12 +2344,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "06c76093-8ba7-51ab-8719-5bc4974457bf")
+			(uuid "6bdcd518-ad3e-533d-8206-e8f40574d9d5")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
-					(reference "#PWR107")
+					(reference "#PWR108")
 					(unit 1)
 				)
 			)
@@ -2584,8 +2726,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "fc60f99e-66d6-581f-812a-cfb6da97771a")
-		(property "Reference" "#PWR108"
+		(uuid "311ff508-4bab-59c1-8ae0-ca4a26ed476f")
+		(property "Reference" "#PWR109"
 			(at 53.34 31.75 0)
 			(effects
 				(font
@@ -2639,12 +2781,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "6bdcd518-ad3e-533d-8206-e8f40574d9d5")
+			(uuid "dd27f791-dcc7-59a2-8e09-f1ffc3963849")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
-					(reference "#PWR108")
+					(reference "#PWR109")
 					(unit 1)
 				)
 			)
@@ -2669,8 +2811,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "311ff508-4bab-59c1-8ae0-ca4a26ed476f")
-		(property "Reference" "#PWR109"
+		(uuid "c94a6560-dc6f-5b6f-aba6-46efbf6281dc")
+		(property "Reference" "#PWR110"
 			(at 53.34 34.29 0)
 			(effects
 				(font
@@ -2724,12 +2866,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "dd27f791-dcc7-59a2-8e09-f1ffc3963849")
+			(uuid "51931f34-26c2-5efa-9d74-0fdcc3761592")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
-					(reference "#PWR109")
+					(reference "#PWR110")
 					(unit 1)
 				)
 			)
@@ -2914,8 +3056,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c94a6560-dc6f-5b6f-aba6-46efbf6281dc")
-		(property "Reference" "#PWR110"
+		(uuid "4d192907-1234-5c8c-8743-6ae5e9fc8aa2")
+		(property "Reference" "#PWR111"
 			(at 53.34 49.53 0)
 			(effects
 				(font
@@ -2969,12 +3111,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "51931f34-26c2-5efa-9d74-0fdcc3761592")
+			(uuid "a324a27d-9a7f-52fd-861b-72d97c8a4e20")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
-					(reference "#PWR110")
+					(reference "#PWR111")
 					(unit 1)
 				)
 			)
@@ -3095,8 +3237,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "4d192907-1234-5c8c-8743-6ae5e9fc8aa2")
-		(property "Reference" "#PWR111"
+		(uuid "375f9636-b225-5b86-9e6f-83d50917246e")
+		(property "Reference" "#PWR112"
 			(at 53.34 59.69 0)
 			(effects
 				(font
@@ -3150,12 +3292,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a324a27d-9a7f-52fd-861b-72d97c8a4e20")
+			(uuid "d8847cb0-4782-5d3c-8d23-264c0c2257f7")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
-					(reference "#PWR111")
+					(reference "#PWR112")
 					(unit 1)
 				)
 			)
@@ -3396,8 +3538,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "375f9636-b225-5b86-9e6f-83d50917246e")
-		(property "Reference" "#PWR112"
+		(uuid "c097cb8c-e896-56d2-8b6a-de56dde65f7e")
+		(property "Reference" "#PWR113"
 			(at 73.66 35.56 0)
 			(effects
 				(font
@@ -3451,12 +3593,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d8847cb0-4782-5d3c-8d23-264c0c2257f7")
+			(uuid "35491cd0-dde6-561f-a965-a41b2309cfd6")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
-					(reference "#PWR112")
+					(reference "#PWR113")
 					(unit 1)
 				)
 			)
@@ -3481,8 +3623,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c097cb8c-e896-56d2-8b6a-de56dde65f7e")
-		(property "Reference" "#PWR113"
+		(uuid "39d84217-c04d-52b7-b7d6-3a3ec41961e6")
+		(property "Reference" "#PWR114"
 			(at 73.66 60.96 0)
 			(effects
 				(font
@@ -3536,12 +3678,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "35491cd0-dde6-561f-a965-a41b2309cfd6")
+			(uuid "6244dc2e-2a85-50d9-a12f-1fa077fb82f8")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
-					(reference "#PWR113")
+					(reference "#PWR114")
 					(unit 1)
 				)
 			)
@@ -3766,8 +3908,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "39d84217-c04d-52b7-b7d6-3a3ec41961e6")
-		(property "Reference" "#PWR114"
+		(uuid "4ef36903-3b35-5e7a-b40d-59af3529b6f2")
+		(property "Reference" "#PWR115"
 			(at 129.54 33.02 0)
 			(effects
 				(font
@@ -3821,12 +3963,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "6244dc2e-2a85-50d9-a12f-1fa077fb82f8")
+			(uuid "2dfe93e8-2405-5147-9cca-9f0d38d6fcce")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
-					(reference "#PWR114")
+					(reference "#PWR115")
 					(unit 1)
 				)
 			)
@@ -3840,8 +3982,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a2e34a6f-9d32-5cfb-89e9-0bc8bb437825")
-		(property "Reference" "R46"
+		(uuid "6cefe922-4967-5423-97b9-195c0baccebb")
+		(property "Reference" "R47"
 			(at 145.542 48.26 90)
 			(effects
 				(font
@@ -3849,7 +3991,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "150R"
 			(at 143.51 48.26 90)
 			(effects
 				(font
@@ -3857,7 +3999,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 141.732 48.26 90)
 			(effects
 				(font
@@ -3885,15 +4027,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "d66e0d0a-e072-5ad5-b5e1-e89d26b5b78e")
+			(uuid "70133947-90bb-5924-b73d-75b4c96f6e8e")
 		)
 		(pin "2"
-			(uuid "5369c8b9-bba9-524b-bf3c-d52a25c3c3d8")
+			(uuid "3876ce9c-2db9-5d71-bee7-cd005fc1619c")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
-					(reference "R46")
+					(reference "R47")
 					(unit 1)
 				)
 			)
@@ -3910,7 +4052,7 @@
 		)
 		(uuid "24cafb37-90ec-5a09-aae8-4beb3eaac181")
 	)
-	(global_label "BTN_USER"
+	(global_label "LED_DATA"
 		(shape bidirectional)
 		(at 143.51 41.91 90)
 		(fields_autoplaced yes)
@@ -3920,7 +4062,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3d7eb444-5f5d-57d9-bafc-517b1570bd28")
+		(uuid "66d8ebe0-f115-5ebb-87d9-fcceddba5d3c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 143.51 41.91 0)
 			(effects
@@ -3942,17 +4084,54 @@
 		)
 		(uuid "3b09a62e-d3f1-5ccb-8e40-48932b56070f")
 	)
+	(global_label "MWI_A"
+		(shape bidirectional)
+		(at 143.51 54.61 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "46bd6c4b-100b-566c-b781-75e6f00e4986")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 143.51 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 143.51 54.61 180)
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 167.64 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "4ef36903-3b35-5e7a-b40d-59af3529b6f2")
-		(property "Reference" "#PWR115"
-			(at 143.51 54.61 0)
+		(uuid "adb1a9b3-c7ac-548b-a9ef-5f70a820e494")
+		(property "Reference" "J8"
+			(at 167.64 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MWI LED (JST PH, 1 = anode)"
+			(at 167.64 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+			(at 167.64 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3960,16 +4139,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 143.51 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 143.51 54.61 0)
+		(property "Datasheet" "~"
+			(at 167.64 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3977,26 +4148,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 143.51 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 143.51 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 143.51 54.61 0)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 167.64 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4005,12 +4158,316 @@
 			)
 		)
 		(pin "1"
-			(uuid "2dfe93e8-2405-5147-9cca-9f0d38d6fcce")
+			(uuid "7fa6e5fc-a92b-5f99-a72a-cfe344d4c544")
+		)
+		(pin "2"
+			(uuid "9f21747f-4bfa-50aa-9edc-dcd08045b1ff")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
-					(reference "#PWR115")
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 162.56 31.75)
+			(xy 160.02 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b6e9f79-1d81-5b14-b3e3-e2f5c0daabeb")
+	)
+	(global_label "MWI_A"
+		(shape bidirectional)
+		(at 160.02 31.75 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f09cce9a-c922-5fc5-a843-812f9d72295d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 160.02 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 162.56 34.29)
+			(xy 160.02 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9e9ca3b-f760-5a9b-adb3-f41420f9bd5e")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 160.02 34.29 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3168fdf9-53af-531d-8f96-0e0da8646ec3")
+		(property "Reference" "#PWR116"
+			(at 160.02 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 156.21 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 160.02 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 160.02 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a28c6bab-cd67-58c0-991d-b82f9be5628a")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
+					(reference "#PWR116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 177.8 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a2e34a6f-9d32-5cfb-89e9-0bc8bb437825")
+		(property "Reference" "R46"
+			(at 179.832 48.26 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 177.8 48.26 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 176.022 48.26 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 177.8 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 177.8 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d66e0d0a-e072-5ad5-b5e1-e89d26b5b78e")
+		)
+		(pin "2"
+			(uuid "5369c8b9-bba9-524b-bf3c-d52a25c3c3d8")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
+					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 177.8 44.45)
+			(xy 177.8 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84763095-94cf-5b1c-8a72-f65e660dc7ab")
+	)
+	(global_label "BTN_USER"
+		(shape bidirectional)
+		(at 177.8 41.91 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f9063fd6-d6bc-546a-99db-6ba7786d3226")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.8 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 177.8 52.07)
+			(xy 177.8 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bbc84f3-92a8-5fa1-9d28-a88dce3b7cb9")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 177.8 54.61 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b81fdbbb-2205-540a-8fca-b3224d13b524")
+		(property "Reference" "#PWR117"
+			(at 177.8 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 177.8 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 177.8 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 177.8 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1dee5380-8c59-56c4-a778-7c39e4df548e")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/251a7a41-1ac1-574c-841c-a32ea9035d1f"
+					(reference "#PWR117")
 					(unit 1)
 				)
 			)

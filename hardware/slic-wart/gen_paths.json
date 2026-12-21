@@ -500,6 +500,18 @@
    "sheetfile": "ui.kicad_sch",
    "sheetname": "Core card and UI"
   },
+  "R47": {
+   "path": "/251a7a41-1ac1-574c-841c-a32ea9035d1f/6cefe922-4967-5423-97b9-195c0baccebb",
+   "sheet": "ui",
+   "sheetfile": "ui.kicad_sch",
+   "sheetname": "Core card and UI"
+  },
+  "J8": {
+   "path": "/251a7a41-1ac1-574c-841c-a32ea9035d1f/adb1a9b3-c7ac-548b-a9ef-5f70a820e494",
+   "sheet": "ui",
+   "sheetfile": "ui.kicad_sch",
+   "sheetname": "Core card and UI"
+  },
   "H1": {
    "path": "/17ba5613-e89f-5a26-8519-ad9edab8bc82",
    "sheet": "root",
