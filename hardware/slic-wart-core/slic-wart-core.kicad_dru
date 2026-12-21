@@ -1,0 +1,8 @@
+(version 1)
+# Mains (AC_* nets) need creepage to everything low-voltage. 6 mm is the plan-doc figure for reinforced isolation at 120/240 VAC.
+(rule "Mains to low voltage"
+  (condition "A.NetClass == 'Mains' && B.NetClass != 'Mains' && B.Type != 'Hole'")
+  (constraint clearance (min 6mm)))
+(rule "Mains to mains"
+  (condition "A.NetClass == 'Mains' && B.NetClass == 'Mains'")
+  (constraint clearance (min 2.5mm)))

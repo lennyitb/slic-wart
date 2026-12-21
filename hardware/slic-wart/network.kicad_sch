@@ -9,7 +9,7 @@
 		(date "2026-12-20")
 		(rev "A")
 		(company "slic-wart")
-		(comment 1 "W5500 Ethernet with MagJack, RM2 WiFi")
+		(comment 1 "W5500 Ethernet with MagJack")
 	)
 	(lib_symbols
 		(symbol "Connector:RJ45_Amphenol_RJMG1BD3B8K1ANR"
@@ -3717,458 +3717,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "slic-wart:RM2"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -10.16 11.43 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "RM2"
-				(at -10.16 -11.43 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "slic-wart:RPi_RM2"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://datasheets.raspberrypi.com/rm2/rm2-datasheet.pdf"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Raspberry Pi Radio Module 2 (CYW43439 WiFi + BT), 21-pad castellated"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "RM2_0_1"
-				(rectangle
-					(start -10.16 10.16)
-					(end 10.16 -10.16)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "RM2_1_1"
-				(pin input line
-					(at -12.7 7.62 0)
-					(length 2.54)
-					(name "SCLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 5.08 0)
-					(length 2.54)
-					(name "DATA_IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -12.7 2.54 0)
-					(length 2.54)
-					(name "DATA_OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 0 0)
-					(length 2.54)
-					(name "CS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -12.7 -2.54 0)
-					(length 2.54)
-					(name "nIRQ"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -5.08 0)
-					(length 2.54)
-					(name "WL_ON"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -7.62 0)
-					(length 2.54)
-					(name "BT_ON"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 5.08 180)
-					(length 2.54)
-					(name "GPIO0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 2.54 180)
-					(length 2.54)
-					(name "GPIO1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 0 180)
-					(length 2.54)
-					(name "GPIO2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 12.7 -2.54 180)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 12.7 -5.08 180)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 12.7 -7.62 180)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 12.7 270)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 2.54 12.7 270)
-					(length 2.54)
-					(name "VDDIO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -12.7 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -12.7 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -12.7 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -12.7 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -12.7 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -12.7 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(symbol
 		(lib_id "Interface_Ethernet:W5500")
@@ -4662,8 +4210,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "350d4747-0e32-5b00-8f9a-09c227f8e74a")
-		(property "Reference" "#PWR085"
+		(uuid "ba5318d3-413e-527f-a866-117a8cb43ecf")
+		(property "Reference" "#PWR023"
 			(at 34.29 78.74 0)
 			(effects
 				(font
@@ -4717,12 +4265,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "866e560b-5e06-52eb-94fa-0f78b70f692c")
+			(uuid "8f8c7402-fd17-5fe6-b5a2-b3768b901299")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR085")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -4747,8 +4295,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "da1fe052-4b79-59f3-acbf-ef3a37e34da9")
-		(property "Reference" "#PWR086"
+		(uuid "9c990708-1713-5447-9ce7-ec2faa41ecdb")
+		(property "Reference" "#PWR024"
 			(at 34.29 81.28 0)
 			(effects
 				(font
@@ -4802,12 +4350,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9967e0bd-009b-52c4-a0ec-2769784d7763")
+			(uuid "fb199507-27ef-56e4-9d30-582fce1052cd")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR086")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -4832,8 +4380,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "49bc1fdc-39a4-5965-855d-06e915561326")
-		(property "Reference" "#PWR087"
+		(uuid "1529d762-5cf8-5389-b41b-e6a63f1be01a")
+		(property "Reference" "#PWR025"
 			(at 34.29 83.82 0)
 			(effects
 				(font
@@ -4887,12 +4435,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "43c5dd60-75b2-5067-afa6-a38bdb81996c")
+			(uuid "5c1da935-80ae-5be4-9713-b7823c0f409c")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR087")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -4917,8 +4465,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c4058bdd-09cd-575a-805f-8e0aadf401bc")
-		(property "Reference" "#PWR088"
+		(uuid "c6d29c16-880c-507a-b43e-8921c32f3b75")
+		(property "Reference" "#PWR026"
 			(at 34.29 86.36 0)
 			(effects
 				(font
@@ -4972,12 +4520,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "1df64a93-5f06-5dfd-852f-de8abdb79985")
+			(uuid "2389b0e3-f51a-5f7a-926c-f91996d4f36a")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR088")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -5002,8 +4550,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "16a17d2a-a884-59d7-9cd8-efd7def9d13a")
-		(property "Reference" "#PWR089"
+		(uuid "7371a9e3-66b2-576b-abd7-6d887e282de4")
+		(property "Reference" "#PWR027"
 			(at 34.29 88.9 0)
 			(effects
 				(font
@@ -5057,12 +4605,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b9dfa157-b1dd-5af1-84ba-e486c34e95fc")
+			(uuid "cce20ba7-187e-5dbb-a3f9-828c41fed6d3")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR089")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -5087,8 +4635,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f71e3920-e67c-59c9-85b4-fccf56560e44")
-		(property "Reference" "#PWR090"
+		(uuid "38f15d93-ff99-531a-9b5f-528ca188647c")
+		(property "Reference" "#PWR028"
 			(at 34.29 93.98 0)
 			(effects
 				(font
@@ -5142,12 +4690,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "333d5c23-5b29-572a-bf72-00b89a44b1f9")
+			(uuid "b0f90cad-03fc-59b7-a4eb-d5c289acba0b")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR090")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -5172,8 +4720,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f4c7bac1-b806-53d5-96b0-d3c124d54b5f")
-		(property "Reference" "#PWR091"
+		(uuid "81e968c9-4ad2-5e09-9dd5-0bf4bdc7bc23")
+		(property "Reference" "#PWR029"
 			(at 49.53 35.56 0)
 			(effects
 				(font
@@ -5227,12 +4775,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7690ab91-07c8-526c-b1e8-d2ed7c31afaa")
+			(uuid "09da138c-4b1a-5d79-bc2c-fafe61f839a2")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR091")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -5257,8 +4805,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1b65e838-8abb-5a75-80d2-825b4cacb41e")
-		(property "Reference" "#PWR092"
+		(uuid "2587eab0-45ae-5e8c-96da-463e408e6af4")
+		(property "Reference" "#PWR030"
 			(at 49.53 101.6 0)
 			(effects
 				(font
@@ -5312,12 +4860,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a2ae13d7-53cc-54d9-a06f-9d778761d178")
+			(uuid "9d04c8a7-a32e-59c9-9290-d5f7f12ccb69")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR092")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -5342,8 +4890,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1af40355-b048-5404-bcd1-cda9cade08aa")
-		(property "Reference" "#PWR093"
+		(uuid "c171d8ff-c3ba-52ed-8c9e-68146896aa68")
+		(property "Reference" "#PWR031"
 			(at 54.61 35.56 0)
 			(effects
 				(font
@@ -5397,12 +4945,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "c3f3d6ae-dd28-5b40-a45a-453af049b9aa")
+			(uuid "3cb36fb7-5015-561b-8dbe-829d389892da")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR093")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -5427,8 +4975,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "862a9f0a-097a-5370-8e8b-c5ce80399733")
-		(property "Reference" "#PWR094"
+		(uuid "ec0158e3-c482-5667-b7a0-2411effbd44f")
+		(property "Reference" "#PWR032"
 			(at 54.61 101.6 0)
 			(effects
 				(font
@@ -5482,12 +5030,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e4a95c69-c56c-558d-b54f-df6e96669202")
+			(uuid "c61608ff-af4b-5ea9-bdfa-ba4582f4c450")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR094")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -5946,8 +5494,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e3035202-4f93-55d5-903c-42e83c409fb5")
-		(property "Reference" "#PWR095"
+		(uuid "d3952d48-5045-5882-82ab-f59bc551ace3")
+		(property "Reference" "#PWR033"
 			(at 102.87 34.29 0)
 			(effects
 				(font
@@ -6001,12 +5549,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "4b4933cf-5b01-5902-a5ec-aa4148b2cd1d")
+			(uuid "1e85d287-a6fd-5e45-9e49-de2448152a55")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR095")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -6159,8 +5707,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ace028b9-b295-5857-bce2-5ee83482012e")
-		(property "Reference" "#PWR096"
+		(uuid "21bf27cd-f13c-5311-9efd-25b314604bd7")
+		(property "Reference" "#PWR034"
 			(at 135.89 52.07 0)
 			(effects
 				(font
@@ -6214,12 +5762,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3f8f3ab9-a0fc-5fc4-9b7e-ae7877d999e3")
+			(uuid "5ec95aab-832c-5f19-a811-a7bb3799587e")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR096")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -6244,8 +5792,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "964619c6-2f44-5c7f-96ae-37e9d850de58")
-		(property "Reference" "#PWR097"
+		(uuid "d61f1a56-b61f-516b-aaa1-3d393e5e54c0")
+		(property "Reference" "#PWR035"
 			(at 140.97 52.07 0)
 			(effects
 				(font
@@ -6299,12 +5847,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "6290ca84-a195-5cac-b263-d17912e3a7cd")
+			(uuid "37062109-21cc-566c-8790-ef438991938d")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR097")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -6329,8 +5877,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "62d60a51-0ce6-544f-979e-d3e04c8b92df")
-		(property "Reference" "#PWR098"
+		(uuid "368c3013-9d8d-514d-bfe6-04133b1c4f16")
+		(property "Reference" "#PWR036"
 			(at 151.13 31.75 0)
 			(effects
 				(font
@@ -6384,12 +5932,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7dab1018-decd-5001-81be-b4f85ed813fd")
+			(uuid "346824af-31ad-5645-8ed2-348f1a26796f")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR098")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -6446,8 +5994,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "58219f24-db71-5886-a8cd-a9715b0d06c4")
-		(property "Reference" "#PWR099"
+		(uuid "a3b0167b-f913-5028-8e5e-8248e68f1877")
+		(property "Reference" "#PWR037"
 			(at 151.13 41.91 0)
 			(effects
 				(font
@@ -6501,12 +6049,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a8295e83-cb06-58a3-ae1d-1d7287c1d479")
+			(uuid "33ce5f6a-6706-5f6a-af91-dc0e87365fb1")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR099")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -6545,637 +6093,8 @@
 		)
 	)
 	(symbol
-		(lib_id "slic-wart:RM2")
-		(at 196.85 50.8 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f2c5de5d-5043-5249-a4fc-fe293a42280e")
-		(property "Reference" "U6"
-			(at 186.69 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Raspberry Pi RM2"
-			(at 186.69 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "slic-wart:RPi_RM2"
-			(at 196.85 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://datasheets.raspberrypi.com/rm2/rm2-datasheet.pdf"
-			(at 196.85 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Raspberry Pi Radio Module 2 (CYW43439 WiFi + BT), 21-pad castellated"
-			(at 196.85 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "f4bcfba6-362a-542e-86df-98fefe5d9b6a")
-		)
-		(pin "5"
-			(uuid "bcebfa64-3aa5-54f2-af28-19f92f0ae3ac")
-		)
-		(pin "6"
-			(uuid "1e9d1049-f68c-5c38-92af-763ba47c9e9d")
-		)
-		(pin "9"
-			(uuid "bd01966c-8c27-5a25-ba0c-c53df0d8f4a0")
-		)
-		(pin "10"
-			(uuid "3d69d378-b587-5bb8-a581-62940eb6d47b")
-		)
-		(pin "12"
-			(uuid "77275b94-9c0f-552c-b640-bf6fa5c8895f")
-		)
-		(pin "13"
-			(uuid "3cdc6948-49ad-5c2a-b51b-7109d41170f3")
-		)
-		(pin "8"
-			(uuid "c1be6d5c-c5b3-527b-bff4-a3f2766c4fc1")
-		)
-		(pin "18"
-			(uuid "c0c9bade-1ccb-505b-a237-a933847e77a6")
-		)
-		(pin "17"
-			(uuid "410f6969-be1f-5dea-8007-c5c242abdeb1")
-		)
-		(pin "2"
-			(uuid "3cb9f3f5-b47d-507e-b41b-944854b0dee1")
-		)
-		(pin "19"
-			(uuid "24026097-c545-55ec-87b9-60a826fcf77b")
-		)
-		(pin "20"
-			(uuid "0d72ab14-3b33-579a-b29a-ab3827470e8f")
-		)
-		(pin "16"
-			(uuid "869318c9-506f-5486-9437-a10b570d12fb")
-		)
-		(pin "14"
-			(uuid "031364fc-24dc-5f90-88fa-db11fe285c27")
-		)
-		(pin "1"
-			(uuid "130738f4-5d2f-580c-95c9-99740ef6e16e")
-		)
-		(pin "4"
-			(uuid "21e231e8-46a9-577d-8964-9f3b1dc4a9aa")
-		)
-		(pin "7"
-			(uuid "414ae0b9-46fb-5304-b73c-a541bd35be51")
-		)
-		(pin "11"
-			(uuid "09fc8d54-7172-5153-b138-e35a0ecc0b97")
-		)
-		(pin "15"
-			(uuid "af1f7fd5-05be-5482-a435-424b671f1e99")
-		)
-		(pin "21"
-			(uuid "b74020eb-bb0b-5880-beb8-8110bbe17894")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "U6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 184.15 43.18)
-			(xy 181.61 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d81adfe-e46f-5c07-b790-1054846114c3")
-	)
-	(global_label "WL_CLK"
-		(shape bidirectional)
-		(at 181.61 43.18 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "956cde21-01c6-565b-87fa-19efe60610df")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.61 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 184.15 45.72)
-			(xy 181.61 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1422ac5-e300-5194-ae3e-762c071470a7")
-	)
-	(global_label "WL_DATA"
-		(shape bidirectional)
-		(at 181.61 45.72 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "50f92031-d17a-598c-bdc7-e1b2de8d684d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.61 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 184.15 48.26)
-			(xy 181.61 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a249ac26-9ad3-5025-afa8-680b7cf5f378")
-	)
-	(global_label "WL_DO"
-		(shape bidirectional)
-		(at 181.61 48.26 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "416417e1-1c8a-534b-9baa-723268f096c0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.61 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 184.15 50.8)
-			(xy 181.61 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7065d83f-3888-5316-949b-929568430d37")
-	)
-	(global_label "WL_CS"
-		(shape bidirectional)
-		(at 181.61 50.8 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "eaa5f9b2-0e5b-51b7-b331-991c53a58e17")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.61 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 184.15 53.34)
-			(xy 181.61 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed7906cb-1311-5301-a06c-f71fe492a98d")
-	)
-	(global_label "WL_IRQ"
-		(shape bidirectional)
-		(at 181.61 53.34 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "57ca3e68-92e7-5c52-b3de-dc3decc1c7dc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.61 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 184.15 55.88)
-			(xy 181.61 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9907e13-a25f-5e10-bc9f-1f54d12c5b73")
-	)
-	(global_label "WL_ON"
-		(shape bidirectional)
-		(at 181.61 55.88 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cbea5e7f-75a6-55ab-b49b-97f17f3dda71")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.61 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 184.15 58.42)
-			(xy 181.61 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5e1a0e4-fe98-5b27-ab1e-44a766202686")
-	)
-	(global_label "WL_ON"
-		(shape bidirectional)
-		(at 181.61 58.42 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b9b88b9c-7aed-5bce-9516-bfef1dc97625")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.61 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(no_connect
-		(at 209.55 45.72)
-		(uuid "4e5e3b51-9ea7-5cdf-9315-deb058492380")
-	)
-	(no_connect
-		(at 209.55 48.26)
-		(uuid "24f92322-b99d-5549-bb28-69d166ab8e63")
-	)
-	(no_connect
-		(at 209.55 50.8)
-		(uuid "aa139cda-edd4-5481-bf38-ffd493ecc2f3")
-	)
-	(no_connect
-		(at 209.55 53.34)
-		(uuid "d4c2432e-192a-5980-b98c-96a18ee9c5df")
-	)
-	(no_connect
-		(at 209.55 55.88)
-		(uuid "ef07daf6-dc22-5741-a1e0-edb0c2216cc9")
-	)
-	(no_connect
-		(at 209.55 58.42)
-		(uuid "c1d801f9-fa4d-5325-b63e-ec2e5dfd6a40")
-	)
-	(wire
-		(pts
-			(xy 194.31 38.1)
-			(xy 194.31 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58ec6df2-b6e0-52f6-9bef-8f9f7daf4792")
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 194.31 35.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f88289ec-2502-5dfb-8160-52655912b574")
-		(property "Reference" "#PWR100"
-			(at 194.31 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 194.31 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 194.31 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 194.31 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 194.31 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d5c20574-da09-510b-aa97-7454165f2bf6")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR100")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 199.39 38.1)
-			(xy 199.39 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5022302-c944-5813-ab39-b25376e238a8")
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 199.39 35.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "18ef9c31-9a97-5ac6-b9fd-79d456a84539")
-		(property "Reference" "#PWR101"
-			(at 199.39 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 199.39 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 199.39 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 199.39 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 199.39 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 199.39 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c880627a-f89c-5f47-bee8-2b4975a0041d")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 196.85 63.5)
-			(xy 196.85 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7cecc4e4-6abe-5344-aa83-e38c03b4b544")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 196.85 66.04 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4c2e3861-487d-58b7-8827-96cd5dc98ccb")
-		(property "Reference" "#PWR102"
-			(at 196.85 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 196.85 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 196.85 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 196.85 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 196.85 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 196.85 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5074558e-ae19-5b72-8b08-f9322e256bb4")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Crystal_GND24")
-		(at 232.41 33.02 0)
+		(at 186.69 33.02 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7183,7 +6102,7 @@
 		(dnp no)
 		(uuid "74e19216-a6d3-5feb-8476-cced208b4cc5")
 		(property "Reference" "Y2"
-			(at 235.585 27.94 0)
+			(at 189.865 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7192,7 +6111,7 @@
 			)
 		)
 		(property "Value" "25MHz"
-			(at 235.585 29.845 0)
+			(at 189.865 29.845 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7201,7 +6120,7 @@
 			)
 		)
 		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
-			(at 232.41 33.02 0)
+			(at 186.69 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7210,7 +6129,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 232.41 33.02 0)
+			(at 186.69 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7219,7 +6138,7 @@
 			)
 		)
 		(property "Description" "Four pin crystal, GND on pins 2 and 4"
-			(at 232.41 33.02 0)
+			(at 186.69 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7250,18 +6169,18 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 33.02)
-			(xy 226.06 33.02)
+			(xy 182.88 33.02)
+			(xy 180.34 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e5be680c-2be9-5a98-b7f3-6ce924328e8e")
+		(uuid "ad9a8d9d-3c24-502b-ba1e-cc751837472a")
 	)
 	(global_label "ETH_XI"
 		(shape bidirectional)
-		(at 226.06 33.02 180)
+		(at 180.34 33.02 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7269,9 +6188,9 @@
 			)
 			(justify right)
 		)
-		(uuid "accd7cf1-24ac-5bff-862c-688fcc4e481b")
+		(uuid "d74afc25-3e0f-58b9-94b4-7c16c8d66d74")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 226.06 33.02 0)
+			(at 180.34 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7282,26 +6201,26 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 38.1)
-			(xy 232.41 40.64)
+			(xy 186.69 38.1)
+			(xy 186.69 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b1048dca-5226-5740-9e72-8acc2e0fa164")
+		(uuid "ae0f7ef0-fbd8-58d0-830e-080cb1b3180a")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 232.41 40.64 0)
+		(at 186.69 40.64 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9ab02c91-e456-50ac-989f-9008bcce09e6")
-		(property "Reference" "#PWR103"
-			(at 232.41 40.64 0)
+		(uuid "e4880ee0-703e-5ae6-8b53-0ed3d3bd1966")
+		(property "Reference" "#PWR038"
+			(at 186.69 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7310,7 +6229,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 232.41 44.45 0)
+			(at 186.69 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7318,7 +6237,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 232.41 40.64 0)
+			(at 186.69 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7327,7 +6246,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 40.64 0)
+			(at 186.69 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7336,7 +6255,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 232.41 40.64 0)
+			(at 186.69 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7345,7 +6264,7 @@
 			)
 		)
 		(property "ki_keywords" "global power"
-			(at 232.41 40.64 0)
+			(at 186.69 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7354,12 +6273,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "650a0e1d-d144-5e8f-9275-a1f05f5d8d01")
+			(uuid "6c1ceeb2-64fc-5664-a246-7cdc440003a6")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR103")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -7367,18 +6286,18 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 33.02)
-			(xy 238.76 33.02)
+			(xy 190.5 33.02)
+			(xy 193.04 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6dcec5fc-a703-5f2b-8309-62bba5543d4a")
+		(uuid "eaf37c72-9118-5402-92ec-38f5b3f1190b")
 	)
 	(global_label "ETH_XO"
 		(shape bidirectional)
-		(at 238.76 33.02 0)
+		(at 193.04 33.02 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7386,9 +6305,9 @@
 			)
 			(justify left)
 		)
-		(uuid "10373624-5cd4-522a-8ae8-79f70a6632a3")
+		(uuid "97d55579-ca3c-5bf8-86e0-4e17e8e65679")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.76 33.02 0)
+			(at 193.04 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7399,7 +6318,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 257.81 49.53 0)
+		(at 210.82 49.53 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7407,7 +6326,7 @@
 		(dnp no)
 		(uuid "82e49bbf-6dd3-52f7-b9e8-d9b9fd87b5d9")
 		(property "Reference" "R27"
-			(at 259.842 49.53 90)
+			(at 212.852 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7415,7 +6334,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 257.81 49.53 90)
+			(at 210.82 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7423,7 +6342,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 256.032 49.53 90)
+			(at 209.042 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7432,7 +6351,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 257.81 49.53 0)
+			(at 210.82 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7441,7 +6360,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 257.81 49.53 0)
+			(at 210.82 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7466,18 +6385,18 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 45.72)
-			(xy 257.81 43.18)
+			(xy 210.82 45.72)
+			(xy 210.82 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8f3fdc40-e76d-546e-9032-8d6ccb806277")
+		(uuid "019400cf-6fcf-59bc-9f6b-cd32fa09e39d")
 	)
 	(global_label "ETH_LED_G"
 		(shape bidirectional)
-		(at 257.81 43.18 90)
+		(at 210.82 43.18 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7485,9 +6404,9 @@
 			)
 			(justify left)
 		)
-		(uuid "374c4813-298f-5478-8578-fc56f3b5deda")
+		(uuid "50ef6e5b-d705-5526-b473-6cfe8f4666af")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 257.81 43.18 0)
+			(at 210.82 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7498,18 +6417,18 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 53.34)
-			(xy 257.81 55.88)
+			(xy 210.82 53.34)
+			(xy 210.82 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "49f7e9e5-f336-534e-b555-156ee2566f09")
+		(uuid "2e67014e-1dd4-53a9-9a5c-b40c54c84ff6")
 	)
 	(global_label "ETH_LINKLED"
 		(shape bidirectional)
-		(at 257.81 55.88 270)
+		(at 210.82 55.88 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7517,9 +6436,9 @@
 			)
 			(justify right)
 		)
-		(uuid "e2051446-2d0a-51ac-83df-e478451cbfd4")
+		(uuid "5a473411-a820-546d-aa73-c21f9c2023ba")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 257.81 55.88 0)
+			(at 210.82 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7530,7 +6449,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 267.97 46.99 0)
+		(at 220.98 46.99 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7538,7 +6457,7 @@
 		(dnp no)
 		(uuid "19261845-3286-585f-b81e-81e80e96a19e")
 		(property "Reference" "C41"
-			(at 268.605 44.45 0)
+			(at 221.615 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7547,7 +6466,7 @@
 			)
 		)
 		(property "Value" "6.8nF"
-			(at 268.605 49.53 0)
+			(at 221.615 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7556,7 +6475,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 268.9352 50.8 0)
+			(at 221.9452 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7565,7 +6484,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 267.97 46.99 0)
+			(at 220.98 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7574,7 +6493,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 267.97 46.99 0)
+			(at 220.98 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7599,18 +6518,18 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 43.18)
-			(xy 267.97 40.64)
+			(xy 220.98 43.18)
+			(xy 220.98 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "53cffee2-f450-53e4-b77f-28a778ccb683")
+		(uuid "1d38091c-2137-5bce-bc49-03da4074f71c")
 	)
 	(global_label "ETH_RXP"
 		(shape bidirectional)
-		(at 267.97 40.64 90)
+		(at 220.98 40.64 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7618,9 +6537,9 @@
 			)
 			(justify left)
 		)
-		(uuid "4b2208b4-4931-5fbe-aeae-77afae9c3600")
+		(uuid "571f9d6b-5782-5dec-80a6-201a158cf0db")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.97 40.64 0)
+			(at 220.98 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7631,18 +6550,18 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 50.8)
-			(xy 267.97 53.34)
+			(xy 220.98 50.8)
+			(xy 220.98 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "14257ac6-efc9-5df8-90b6-c6b665526a60")
+		(uuid "1156d98f-50b1-5c56-82be-519e84b3ef0c")
 	)
 	(global_label "ETH_RDP"
 		(shape bidirectional)
-		(at 267.97 53.34 270)
+		(at 220.98 53.34 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7650,9 +6569,9 @@
 			)
 			(justify right)
 		)
-		(uuid "13cb635d-5d4c-55fe-aebb-ce494baf19d1")
+		(uuid "f825548a-516a-5e7d-8d17-8fe5c7b44887")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.97 53.34 0)
+			(at 220.98 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7663,7 +6582,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 279.4 46.99 0)
+		(at 232.41 46.99 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7671,7 +6590,7 @@
 		(dnp no)
 		(uuid "378adbdd-5d72-5e60-8ff6-2ff1ae51616e")
 		(property "Reference" "C42"
-			(at 280.035 44.45 0)
+			(at 233.045 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7680,7 +6599,7 @@
 			)
 		)
 		(property "Value" "6.8nF"
-			(at 280.035 49.53 0)
+			(at 233.045 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7689,7 +6608,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 280.3652 50.8 0)
+			(at 233.3752 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7698,7 +6617,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 279.4 46.99 0)
+			(at 232.41 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7707,7 +6626,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 279.4 46.99 0)
+			(at 232.41 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7732,18 +6651,18 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 43.18)
-			(xy 279.4 40.64)
+			(xy 232.41 43.18)
+			(xy 232.41 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "15f3c314-256c-5a9e-8d13-20e64e5a3bef")
+		(uuid "8cb9409e-9c8c-5508-8016-d57d7a0b5250")
 	)
 	(global_label "ETH_RXN"
 		(shape bidirectional)
-		(at 279.4 40.64 90)
+		(at 232.41 40.64 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7751,9 +6670,9 @@
 			)
 			(justify left)
 		)
-		(uuid "4186fdbf-0a2c-5c66-b873-0400fd858f3a")
+		(uuid "b3dbff77-375e-52bd-a289-178799a1489a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 279.4 40.64 0)
+			(at 232.41 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7764,18 +6683,18 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 50.8)
-			(xy 279.4 53.34)
+			(xy 232.41 50.8)
+			(xy 232.41 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ea877cba-e03a-5170-93cc-d45bf8a3a3e9")
+		(uuid "0e20f399-cc76-517f-9268-2e6278cb0f56")
 	)
 	(global_label "ETH_RDN"
 		(shape bidirectional)
-		(at 279.4 53.34 270)
+		(at 232.41 53.34 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7783,9 +6702,9 @@
 			)
 			(justify right)
 		)
-		(uuid "9c7ade24-e9b6-5dc1-a3e6-009c9232e6ba")
+		(uuid "f6612bce-8729-5954-b52f-3c81458e69ca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 279.4 53.34 0)
+			(at 232.41 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7796,7 +6715,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 289.56 49.53 0)
+		(at 242.57 49.53 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7804,7 +6723,7 @@
 		(dnp no)
 		(uuid "ecba91c6-ceca-521b-a5c1-9fa653db146a")
 		(property "Reference" "R26"
-			(at 291.592 49.53 90)
+			(at 244.602 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7812,7 +6731,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 289.56 49.53 90)
+			(at 242.57 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7820,7 +6739,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 287.782 49.53 90)
+			(at 240.792 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7829,7 +6748,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 289.56 49.53 0)
+			(at 242.57 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7838,7 +6757,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 289.56 49.53 0)
+			(at 242.57 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7863,18 +6782,18 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 45.72)
-			(xy 289.56 43.18)
+			(xy 242.57 45.72)
+			(xy 242.57 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1a105dbf-246c-5f78-9d76-9ed1e60512bd")
+		(uuid "19b393ad-2ad7-577f-8318-a3b76bef08e1")
 	)
 	(global_label "ETH_LED_Y"
 		(shape bidirectional)
-		(at 289.56 43.18 90)
+		(at 242.57 43.18 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7882,9 +6801,9 @@
 			)
 			(justify left)
 		)
-		(uuid "df48d827-fb0a-58ad-a1ab-a97838b6b0c7")
+		(uuid "97e6ef1c-114a-551a-82bf-bd7e48b34245")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 289.56 43.18 0)
+			(at 242.57 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7895,18 +6814,18 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 53.34)
-			(xy 289.56 55.88)
+			(xy 242.57 53.34)
+			(xy 242.57 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0eefe4b2-3020-50a5-b9e6-1c7988a0c194")
+		(uuid "d074aa1b-3bdb-5084-9176-ffde30b301e6")
 	)
 	(global_label "ETH_ACTLED"
 		(shape bidirectional)
-		(at 289.56 55.88 270)
+		(at 242.57 55.88 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7914,9 +6833,9 @@
 			)
 			(justify right)
 		)
-		(uuid "ac4f93b5-334e-5f6e-9589-437cd0e635bb")
+		(uuid "de3c71c2-851d-520d-95fa-f24a92ee24b5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 289.56 55.88 0)
+			(at 242.57 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7927,7 +6846,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 299.72 49.53 0)
+		(at 254 49.53 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7935,7 +6854,7 @@
 		(dnp no)
 		(uuid "2620866e-57b4-5b42-a9e1-9453096833ff")
 		(property "Reference" "C30"
-			(at 300.355 46.99 0)
+			(at 254.635 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7944,7 +6863,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 300.355 52.07 0)
+			(at 254.635 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7953,7 +6872,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 300.6852 53.34 0)
+			(at 254.9652 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7962,7 +6881,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 299.72 49.53 0)
+			(at 254 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7971,7 +6890,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 299.72 49.53 0)
+			(at 254 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7996,18 +6915,18 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 45.72)
-			(xy 299.72 43.18)
+			(xy 254 45.72)
+			(xy 254 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bfa98aba-b1bc-588b-93e5-b9bfce0d433e")
+		(uuid "b609a458-0e8a-5f08-80b6-1a0c5d6541b8")
 	)
 	(global_label "ETH_TOCAP"
 		(shape bidirectional)
-		(at 299.72 43.18 90)
+		(at 254 43.18 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8015,9 +6934,9 @@
 			)
 			(justify left)
 		)
-		(uuid "99b81322-aa4b-5746-9b70-9893a46094a0")
+		(uuid "6c271a47-767f-50c5-b9ff-a31ef66dc22c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 299.72 43.18 0)
+			(at 254 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8028,26 +6947,26 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 53.34)
-			(xy 299.72 55.88)
+			(xy 254 53.34)
+			(xy 254 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eb658892-35d2-5ba9-8fb7-0a47a463b8dc")
+		(uuid "9308c02c-549c-5ad0-8ac5-ad8ec91b3d34")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 299.72 55.88 0)
+		(at 254 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "bfdfa340-7e3d-5db5-b1d5-7c30c7dc864b")
-		(property "Reference" "#PWR104"
-			(at 299.72 55.88 0)
+		(uuid "01e0a407-4f55-573d-a4db-5344ae2c5eeb")
+		(property "Reference" "#PWR039"
+			(at 254 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8056,7 +6975,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 299.72 59.69 0)
+			(at 254 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8064,7 +6983,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 299.72 55.88 0)
+			(at 254 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8073,7 +6992,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 299.72 55.88 0)
+			(at 254 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8082,7 +7001,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 299.72 55.88 0)
+			(at 254 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8091,7 +7010,7 @@
 			)
 		)
 		(property "ki_keywords" "global power"
-			(at 299.72 55.88 0)
+			(at 254 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8100,12 +7019,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "5f89c2f9-ef89-576e-9225-6e1353c34edd")
+			(uuid "cf7d8909-13c2-5187-a2d5-d67011def73b")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR104")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -8113,7 +7032,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 311.15 48.26 0)
+		(at 265.43 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8121,7 +7040,7 @@
 		(dnp no)
 		(uuid "70954660-e9fb-5960-bc08-3c7ee7a4a563")
 		(property "Reference" "C31"
-			(at 311.785 45.72 0)
+			(at 266.065 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8130,7 +7049,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 311.785 50.8 0)
+			(at 266.065 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8139,7 +7058,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 312.1152 52.07 0)
+			(at 266.3952 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8148,7 +7067,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 311.15 48.26 0)
+			(at 265.43 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8157,7 +7076,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 311.15 48.26 0)
+			(at 265.43 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8182,18 +7101,18 @@
 	)
 	(wire
 		(pts
-			(xy 311.15 44.45)
-			(xy 311.15 41.91)
+			(xy 265.43 44.45)
+			(xy 265.43 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8094cc47-e8ae-5829-b9fe-2175698fd254")
+		(uuid "0116a4f3-44f9-5a6b-9eb5-2f2e34ebaf6a")
 	)
 	(global_label "ETH_1V2O"
 		(shape bidirectional)
-		(at 311.15 41.91 90)
+		(at 265.43 41.91 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8201,9 +7120,9 @@
 			)
 			(justify left)
 		)
-		(uuid "9a33b57c-4d0c-5f06-bf4a-1b33a8dbcee7")
+		(uuid "a8d776e6-d829-504c-ad9f-4ab3d2c88744")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 311.15 41.91 0)
+			(at 265.43 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8214,26 +7133,26 @@
 	)
 	(wire
 		(pts
-			(xy 311.15 52.07)
-			(xy 311.15 54.61)
+			(xy 265.43 52.07)
+			(xy 265.43 54.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "50d74110-cbd1-560e-89bf-1d402e4a3a17")
+		(uuid "1d029060-137c-551d-9f68-80bb864840ac")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 311.15 54.61 0)
+		(at 265.43 54.61 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "04015130-688a-5f7f-b071-65ca29a33a27")
-		(property "Reference" "#PWR105"
-			(at 311.15 54.61 0)
+		(uuid "4d9b50f2-bc37-53d4-b71c-70fa0d1ea372")
+		(property "Reference" "#PWR040"
+			(at 265.43 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8242,7 +7161,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 311.15 58.42 0)
+			(at 265.43 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8250,7 +7169,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 311.15 54.61 0)
+			(at 265.43 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8259,7 +7178,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 311.15 54.61 0)
+			(at 265.43 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8268,7 +7187,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 311.15 54.61 0)
+			(at 265.43 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8277,7 +7196,7 @@
 			)
 		)
 		(property "ki_keywords" "global power"
-			(at 311.15 54.61 0)
+			(at 265.43 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8286,12 +7205,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9f73b650-31ca-56db-ba3d-712fa23e284b")
+			(uuid "a36f550e-0190-5755-9316-84ba8973e3b6")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR105")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -8299,7 +7218,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 322.58 48.26 0)
+		(at 275.59 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8307,7 +7226,7 @@
 		(dnp no)
 		(uuid "6468ac7f-e293-5efd-bdf4-0f10009659b3")
 		(property "Reference" "C43"
-			(at 323.215 45.72 0)
+			(at 276.225 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8316,7 +7235,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 323.215 50.8 0)
+			(at 276.225 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8325,7 +7244,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 323.5452 52.07 0)
+			(at 276.5552 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8334,7 +7253,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 322.58 48.26 0)
+			(at 275.59 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8343,7 +7262,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 322.58 48.26 0)
+			(at 275.59 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8368,18 +7287,18 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 44.45)
-			(xy 322.58 41.91)
+			(xy 275.59 44.45)
+			(xy 275.59 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ec803496-ae83-590e-9e77-c813c703edd7")
+		(uuid "69c10506-dfdb-516f-b969-001e0df3b6f2")
 	)
 	(global_label "ETH_RXCT"
 		(shape bidirectional)
-		(at 322.58 41.91 90)
+		(at 275.59 41.91 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8387,9 +7306,9 @@
 			)
 			(justify left)
 		)
-		(uuid "2ccb4fc4-ae2d-562c-9c68-f59502fd5686")
+		(uuid "e9e2c157-b724-5f19-a788-fea267c330bd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.58 41.91 0)
+			(at 275.59 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8400,26 +7319,26 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 52.07)
-			(xy 322.58 54.61)
+			(xy 275.59 52.07)
+			(xy 275.59 54.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "77ff48df-417d-58bc-ab51-4338e7429b3c")
+		(uuid "ee6c4e1d-13f2-5b94-bd83-b2afbc18274e")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 322.58 54.61 0)
+		(at 275.59 54.61 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c9382471-96b3-5215-bc0e-6689cd6b1c0c")
-		(property "Reference" "#PWR106"
-			(at 322.58 54.61 0)
+		(uuid "5e59c29d-71a7-5993-b2c5-b2b5947c79b6")
+		(property "Reference" "#PWR041"
+			(at 275.59 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8428,7 +7347,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 322.58 58.42 0)
+			(at 275.59 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8436,7 +7355,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 322.58 54.61 0)
+			(at 275.59 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8445,7 +7364,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 322.58 54.61 0)
+			(at 275.59 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8454,7 +7373,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 322.58 54.61 0)
+			(at 275.59 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8463,7 +7382,7 @@
 			)
 		)
 		(property "ki_keywords" "global power"
-			(at 322.58 54.61 0)
+			(at 275.59 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8472,12 +7391,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b49a9e73-297b-5794-bfa4-4ce30bdf899d")
+			(uuid "7aacc575-15fc-56d8-b565-344e4d4511bf")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR106")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -8485,7 +7404,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 332.74 46.99 0)
+		(at 287.02 46.99 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8493,7 +7412,7 @@
 		(dnp no)
 		(uuid "19aeb52e-9a2e-5fd2-9bad-c135929c908a")
 		(property "Reference" "R24"
-			(at 334.772 46.99 90)
+			(at 289.052 46.99 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8501,7 +7420,7 @@
 			)
 		)
 		(property "Value" "49.9R 1%"
-			(at 332.74 46.99 90)
+			(at 287.02 46.99 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8509,7 +7428,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 330.962 46.99 90)
+			(at 285.242 46.99 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8518,7 +7437,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 332.74 46.99 0)
+			(at 287.02 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8527,7 +7446,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 332.74 46.99 0)
+			(at 287.02 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8552,18 +7471,18 @@
 	)
 	(wire
 		(pts
-			(xy 332.74 43.18)
-			(xy 332.74 40.64)
+			(xy 287.02 43.18)
+			(xy 287.02 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "29ab74bf-54de-5e0d-a54d-cd7e839f5d55")
+		(uuid "1692292a-0eb7-54d8-b615-a3239fc5af54")
 	)
 	(global_label "ETH_RXP"
 		(shape bidirectional)
-		(at 332.74 40.64 90)
+		(at 287.02 40.64 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8571,9 +7490,9 @@
 			)
 			(justify left)
 		)
-		(uuid "9ea78a25-8d83-5ad6-9723-8c939758b968")
+		(uuid "a37f7479-1be3-5cab-8e89-3347637f36f9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 332.74 40.64 0)
+			(at 287.02 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8584,18 +7503,18 @@
 	)
 	(wire
 		(pts
-			(xy 332.74 50.8)
-			(xy 332.74 53.34)
+			(xy 287.02 50.8)
+			(xy 287.02 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b9492a4a-e4a9-58fc-bd87-5aa1480e613b")
+		(uuid "b5ca7ba7-75b5-549b-b741-fca495630dbd")
 	)
 	(global_label "ETH_RXCT"
 		(shape bidirectional)
-		(at 332.74 53.34 270)
+		(at 287.02 53.34 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8603,9 +7522,9 @@
 			)
 			(justify right)
 		)
-		(uuid "9c3fa790-3f79-5c0f-bf6f-5b5ab6e7de78")
+		(uuid "5b012a93-a88e-532d-9f2f-52030cf723b3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 332.74 53.34 0)
+			(at 287.02 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8616,7 +7535,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 342.9 46.99 0)
+		(at 297.18 46.99 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8624,7 +7543,7 @@
 		(dnp no)
 		(uuid "9b107e79-5b95-5d28-b2a7-b0027ea31895")
 		(property "Reference" "R25"
-			(at 344.932 46.99 90)
+			(at 299.212 46.99 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8632,7 +7551,7 @@
 			)
 		)
 		(property "Value" "49.9R 1%"
-			(at 342.9 46.99 90)
+			(at 297.18 46.99 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8640,7 +7559,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 341.122 46.99 90)
+			(at 295.402 46.99 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8649,7 +7568,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 342.9 46.99 0)
+			(at 297.18 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8658,7 +7577,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 342.9 46.99 0)
+			(at 297.18 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8683,18 +7602,18 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 43.18)
-			(xy 342.9 40.64)
+			(xy 297.18 43.18)
+			(xy 297.18 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bafefc06-c7d5-5970-b421-cd976d3abaa2")
+		(uuid "ef526f24-037c-5e96-81c0-d76b759088d3")
 	)
 	(global_label "ETH_RXN"
 		(shape bidirectional)
-		(at 342.9 40.64 90)
+		(at 297.18 40.64 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8702,9 +7621,9 @@
 			)
 			(justify left)
 		)
-		(uuid "ae6380ba-b46d-5929-9be0-1671d1c2f0d0")
+		(uuid "27cf6ee5-ea82-56c5-9d46-c4859cab46c7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 342.9 40.64 0)
+			(at 297.18 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8715,18 +7634,18 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 50.8)
-			(xy 342.9 53.34)
+			(xy 297.18 50.8)
+			(xy 297.18 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5113b242-b635-537e-853b-206f65288e12")
+		(uuid "6f6e0ab2-e2ed-590f-a63a-542e40a832ab")
 	)
 	(global_label "ETH_RXCT"
 		(shape bidirectional)
-		(at 342.9 53.34 270)
+		(at 297.18 53.34 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8734,9 +7653,9 @@
 			)
 			(justify right)
 		)
-		(uuid "9382688f-fbde-53f3-9849-c111e9dad89c")
+		(uuid "da2cbb1d-a1e0-59e7-a805-2e2b9484e298")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 342.9 53.34 0)
+			(at 297.18 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8747,7 +7666,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 354.33 45.72 0)
+		(at 307.34 45.72 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8755,7 +7674,7 @@
 		(dnp no)
 		(uuid "b74730ae-96b2-5a3b-a181-e101887ed59f")
 		(property "Reference" "C32"
-			(at 354.965 43.18 0)
+			(at 307.975 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8764,7 +7683,7 @@
 			)
 		)
 		(property "Value" "18pF"
-			(at 354.965 48.26 0)
+			(at 307.975 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8773,7 +7692,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 355.2952 49.53 0)
+			(at 308.3052 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8782,7 +7701,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 354.33 45.72 0)
+			(at 307.34 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8791,7 +7710,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 354.33 45.72 0)
+			(at 307.34 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8816,18 +7735,18 @@
 	)
 	(wire
 		(pts
-			(xy 354.33 41.91)
-			(xy 354.33 39.37)
+			(xy 307.34 41.91)
+			(xy 307.34 39.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1ab1e65b-1f82-54a3-876e-b9cad317c8ef")
+		(uuid "24c4e325-d66a-5c63-8117-3d9ae497bdc2")
 	)
 	(global_label "ETH_XI"
 		(shape bidirectional)
-		(at 354.33 39.37 90)
+		(at 307.34 39.37 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8835,9 +7754,9 @@
 			)
 			(justify left)
 		)
-		(uuid "67abd7a6-97fb-5c80-b4be-b64521aeebc5")
+		(uuid "7d95c00f-dbb4-5430-b73a-a894d19d6380")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 354.33 39.37 0)
+			(at 307.34 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8848,26 +7767,26 @@
 	)
 	(wire
 		(pts
-			(xy 354.33 49.53)
-			(xy 354.33 52.07)
+			(xy 307.34 49.53)
+			(xy 307.34 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e6544b92-baa6-5fc5-ad4f-55fcf72cb6b4")
+		(uuid "648a240f-5956-533c-b18c-8961ded11676")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 354.33 52.07 0)
+		(at 307.34 52.07 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0931bcad-35c8-5909-97b3-51e707b70234")
-		(property "Reference" "#PWR107"
-			(at 354.33 52.07 0)
+		(uuid "6aca3c04-b89f-52ed-9098-b64a9bf388e1")
+		(property "Reference" "#PWR042"
+			(at 307.34 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8876,7 +7795,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 354.33 55.88 0)
+			(at 307.34 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8884,7 +7803,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 354.33 52.07 0)
+			(at 307.34 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8893,7 +7812,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 354.33 52.07 0)
+			(at 307.34 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8902,7 +7821,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 354.33 52.07 0)
+			(at 307.34 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8911,7 +7830,7 @@
 			)
 		)
 		(property "ki_keywords" "global power"
-			(at 354.33 52.07 0)
+			(at 307.34 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8920,12 +7839,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "96e4a72d-fe0f-55fd-904c-d938f709f12d")
+			(uuid "c36bc57a-0e3e-508c-a3ea-066a452e9293")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR107")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -8933,7 +7852,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 364.49 45.72 0)
+		(at 318.77 45.72 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8941,7 +7860,7 @@
 		(dnp no)
 		(uuid "34cdda2f-f134-5e92-a184-9bec68d9517d")
 		(property "Reference" "C33"
-			(at 365.125 43.18 0)
+			(at 319.405 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8950,7 +7869,7 @@
 			)
 		)
 		(property "Value" "18pF"
-			(at 365.125 48.26 0)
+			(at 319.405 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8959,7 +7878,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 365.4552 49.53 0)
+			(at 319.7352 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8968,7 +7887,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 364.49 45.72 0)
+			(at 318.77 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8977,7 +7896,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 364.49 45.72 0)
+			(at 318.77 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9002,18 +7921,18 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 41.91)
-			(xy 364.49 39.37)
+			(xy 318.77 41.91)
+			(xy 318.77 39.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7e70c087-281e-5e36-b190-a84847353cf0")
+		(uuid "365b2b80-1457-5149-8c49-bfac84bb7f1b")
 	)
 	(global_label "ETH_XO"
 		(shape bidirectional)
-		(at 364.49 39.37 90)
+		(at 318.77 39.37 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9021,9 +7940,9 @@
 			)
 			(justify left)
 		)
-		(uuid "98eba39b-a3fb-5cc3-a2bd-773155bafe6e")
+		(uuid "876eebb7-6f69-59ef-8c6b-f1cc21a62d2e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 364.49 39.37 0)
+			(at 318.77 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9034,26 +7953,26 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 49.53)
-			(xy 364.49 52.07)
+			(xy 318.77 49.53)
+			(xy 318.77 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dd228def-e84f-5cbf-b301-38bcf664246d")
+		(uuid "ea5ec91e-da5d-5307-b2c2-5ed7af17e7aa")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 364.49 52.07 0)
+		(at 318.77 52.07 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "928fe8f2-92ed-586f-ae65-13fe4956a673")
-		(property "Reference" "#PWR108"
-			(at 364.49 52.07 0)
+		(uuid "9aeb6852-86dd-5d62-8347-9d5dbf06f599")
+		(property "Reference" "#PWR043"
+			(at 318.77 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9062,7 +7981,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 364.49 55.88 0)
+			(at 318.77 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9070,7 +7989,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 364.49 52.07 0)
+			(at 318.77 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9079,7 +7998,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 364.49 52.07 0)
+			(at 318.77 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9088,7 +8007,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 364.49 52.07 0)
+			(at 318.77 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9097,7 +8016,7 @@
 			)
 		)
 		(property "ki_keywords" "global power"
-			(at 364.49 52.07 0)
+			(at 318.77 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9106,12 +8025,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "6435ef1d-619e-5a02-8e80-51f0832730bd")
+			(uuid "5b196fa9-017b-5bb0-96f8-639532dec4e7")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR108")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -9119,269 +8038,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 375.92 45.72 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3ca9ac14-8fa4-5edc-9e87-37e9a5646bf7")
-		(property "Reference" "R29"
-			(at 377.952 45.72 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 375.92 45.72 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 374.142 45.72 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 375.92 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 375.92 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a9b83569-5944-55cf-981a-9aa1063034d5")
-		)
-		(pin "2"
-			(uuid "db26b28d-6cc1-5e1f-91cd-5a64075e11d8")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "R29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 375.92 41.91)
-			(xy 375.92 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26e83827-19ca-519a-8c24-531fb4b49629")
-	)
-	(global_label "WL_IRQ"
-		(shape bidirectional)
-		(at 375.92 39.37 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "aa4a6fe8-1543-504c-a804-ddf1f8118cb0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 375.92 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 375.92 49.53)
-			(xy 375.92 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4a91bc6-ff2c-579d-aec8-fa77dfc8b506")
-	)
-	(global_label "WL_DATA"
-		(shape bidirectional)
-		(at 375.92 52.07 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4501f15b-c963-5631-95ee-fc43fb2f942a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 375.92 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 386.08 44.45 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7ae4869e-8019-5db2-a6f6-f19b74d49795")
-		(property "Reference" "R28"
-			(at 388.112 44.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "470R"
-			(at 386.08 44.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 384.302 44.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 386.08 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 386.08 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "bd4450b2-a98e-53c9-99d2-f892a4419aa4")
-		)
-		(pin "2"
-			(uuid "320ce891-b4ab-578b-8c35-339e3571ee9c")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "R28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 386.08 40.64)
-			(xy 386.08 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33f09f68-c9a6-5626-b85c-5613a85d7a11")
-	)
-	(global_label "WL_DO"
-		(shape bidirectional)
-		(at 386.08 38.1 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0d64478c-7a9c-5f9e-8b47-20e09dbdbf62")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 386.08 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 386.08 48.26)
-			(xy 386.08 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47c15ce9-61c4-522f-9c0a-2b55cc0b4e77")
-	)
-	(global_label "WL_DATA"
-		(shape bidirectional)
-		(at 386.08 50.8 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1f0b9dcd-e83d-5c87-9603-33a3888c8024")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 386.08 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 396.24 49.53 0)
+		(at 328.93 49.53 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9389,7 +8046,7 @@
 		(dnp no)
 		(uuid "7bfcdd55-5b02-5ade-a5fa-6ae0fd400986")
 		(property "Reference" "R20"
-			(at 398.272 49.53 90)
+			(at 330.962 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9397,7 +8054,7 @@
 			)
 		)
 		(property "Value" "12.4k 1%"
-			(at 396.24 49.53 90)
+			(at 328.93 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9405,7 +8062,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 394.462 49.53 90)
+			(at 327.152 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9414,7 +8071,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 396.24 49.53 0)
+			(at 328.93 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9423,7 +8080,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 396.24 49.53 0)
+			(at 328.93 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9448,18 +8105,18 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 45.72)
-			(xy 396.24 43.18)
+			(xy 328.93 45.72)
+			(xy 328.93 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cdfa518f-b8db-5899-846e-44f458c8f149")
+		(uuid "34ba0757-a9a4-5e3f-9330-dee9f0bb3fd6")
 	)
 	(global_label "ETH_EXRES"
 		(shape bidirectional)
-		(at 396.24 43.18 90)
+		(at 328.93 43.18 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9467,9 +8124,9 @@
 			)
 			(justify left)
 		)
-		(uuid "4cd5747f-cb75-5e29-958f-b5f9e8828114")
+		(uuid "2d145c3f-65c8-5dca-a0c5-f4fc7d2b5cc2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 396.24 43.18 0)
+			(at 328.93 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9480,26 +8137,26 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 53.34)
-			(xy 396.24 55.88)
+			(xy 328.93 53.34)
+			(xy 328.93 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "28ecac3b-8e4d-55dc-b5f8-4071ab4e3894")
+		(uuid "9e826552-bd72-5e0e-9d46-dcec33172aa0")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 396.24 55.88 0)
+		(at 328.93 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "799fb16a-485f-5eb4-a8ca-efb6c1e78ca8")
-		(property "Reference" "#PWR109"
-			(at 396.24 55.88 0)
+		(uuid "d3889aa0-aa23-5b34-b474-5bf14fdbc509")
+		(property "Reference" "#PWR044"
+			(at 328.93 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9508,7 +8165,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 396.24 59.69 0)
+			(at 328.93 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9516,7 +8173,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 396.24 55.88 0)
+			(at 328.93 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9525,7 +8182,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 396.24 55.88 0)
+			(at 328.93 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9534,7 +8191,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 396.24 55.88 0)
+			(at 328.93 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9543,7 +8200,7 @@
 			)
 		)
 		(property "ki_keywords" "global power"
-			(at 396.24 55.88 0)
+			(at 328.93 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9552,12 +8209,1446 @@
 			)
 		)
 		(pin "1"
-			(uuid "0d276690-96f0-5794-a81f-d77dfb6ede1a")
+			(uuid "c4aa4ed7-be94-5b4a-99df-867e07bf3f60")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR109")
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 340.36 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "63234bb1-4ac5-567d-8117-8e19a36f9903")
+		(property "Reference" "C34"
+			(at 340.995 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 340.995 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 341.3252 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 340.36 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 340.36 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6707f127-f767-5579-afa9-d96476eb9abe")
+		)
+		(pin "2"
+			(uuid "a9bdb509-f5b7-5c3b-93c5-cfd9075ff12e")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 340.36 38.1)
+			(xy 340.36 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7911ddf7-bc97-5441-99bf-3155858ea858")
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 340.36 35.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d44a7a3c-9767-5240-8e9c-61cfe2436755")
+		(property "Reference" "#PWR045"
+			(at 340.36 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 340.36 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 340.36 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+			(at 340.36 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 340.36 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f10ee400-1542-5c3f-afae-8dbfeb22ba37")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 340.36 45.72)
+			(xy 340.36 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25cb8c70-f4d2-52c9-93db-6a0a2b6b0b48")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 340.36 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "30cf0a9b-764c-5702-85e3-f533ded80a83")
+		(property "Reference" "#PWR046"
+			(at 340.36 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 340.36 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 340.36 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 340.36 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 340.36 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b4f44cf1-fe4a-5542-b9c8-f51383d9c0b0")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 350.52 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2ebc8c3e-624c-5ecb-badc-4131b5a6ec1d")
+		(property "Reference" "C35"
+			(at 351.155 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 351.155 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 351.4852 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 350.52 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 350.52 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "85b2086f-7efa-507d-a8c2-1dfabcd54027")
+		)
+		(pin "2"
+			(uuid "b07c5ca5-f072-5eb8-b037-2fa2e424b465")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 350.52 38.1)
+			(xy 350.52 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9318e914-9d42-5140-aa93-2aec42f01b0b")
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 350.52 35.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "127e2220-a4da-584e-8668-7ad5d5526f98")
+		(property "Reference" "#PWR047"
+			(at 350.52 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 350.52 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 350.52 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 350.52 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+			(at 350.52 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 350.52 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a44b7686-ac2d-5ea9-9a31-930cd9ce011b")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 350.52 45.72)
+			(xy 350.52 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f34b90d2-719e-538c-b603-fed2b6d93947")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 350.52 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0e7eb7e7-b7bf-59cb-a89a-59a9c8a30347")
+		(property "Reference" "#PWR048"
+			(at 350.52 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 350.52 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 350.52 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 350.52 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 350.52 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 350.52 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6a11edcf-1beb-5639-8b43-0a5a18acd34c")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "#PWR048")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 361.95 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "734570ee-3c91-5409-92bd-2638f51cefd9")
+		(property "Reference" "C36"
+			(at 362.585 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 362.585 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 362.9152 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 361.95 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 361.95 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f17dc2f6-8d20-558b-a8aa-36e44a338c91")
+		)
+		(pin "2"
+			(uuid "ab8cdd0a-caf7-56d1-bdad-b3939e01d01c")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 361.95 38.1)
+			(xy 361.95 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12e6dd14-4956-59a6-af68-7d34bb1555ad")
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 361.95 35.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f02b83c6-59b9-5cdb-bd03-6e2562681d97")
+		(property "Reference" "#PWR049"
+			(at 361.95 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 361.95 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 361.95 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 361.95 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+			(at 361.95 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 361.95 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3133dc10-8193-56d0-a89e-30b968b4e0d4")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 361.95 45.72)
+			(xy 361.95 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "700b3ccc-bd4d-5e49-97ce-47bde8b53f29")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 361.95 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "da8dae2e-f41c-5088-8dcd-ff0166e752cc")
+		(property "Reference" "#PWR050"
+			(at 361.95 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 361.95 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 361.95 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 361.95 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 361.95 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 361.95 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "37183713-fe17-5e24-8fd9-9693f30dba52")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 373.38 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3c48cf05-7fa0-5913-96f3-7436d40d8b47")
+		(property "Reference" "C37"
+			(at 374.015 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 374.015 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 374.3452 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 373.38 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 373.38 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9d76355d-5768-51d1-9deb-3cb8ba778d7f")
+		)
+		(pin "2"
+			(uuid "390c44a8-eb20-5b4b-adbf-1b1b5e282522")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 373.38 38.1)
+			(xy 373.38 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3c7e2fd-6d0b-5186-9e14-afe6ab4c8bbf")
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 373.38 35.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7bd252d9-6682-54e5-90fe-d4701f224427")
+		(property "Reference" "#PWR051"
+			(at 373.38 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 373.38 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 373.38 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 373.38 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+			(at 373.38 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 373.38 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "af549666-7daa-5e45-aac1-037c2a08b767")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "#PWR051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 373.38 45.72)
+			(xy 373.38 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9c25741-ed0f-5ed6-8bec-10751ed09a38")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 373.38 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9cbd83aa-4103-56c2-bfbf-a4db36e54af6")
+		(property "Reference" "#PWR052"
+			(at 373.38 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 373.38 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 373.38 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 373.38 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 373.38 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 373.38 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b854e6d8-ce3c-5c4e-ac33-473521fb438a")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 384.81 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "45b3cffd-e199-5db0-a9fc-e6fe375e8466")
+		(property "Reference" "C38"
+			(at 385.445 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 385.445 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 385.7752 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 384.81 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 384.81 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d4487306-bcee-538c-b62b-a07c67c7aef3")
+		)
+		(pin "2"
+			(uuid "327b4fc3-c7cf-5866-ae0a-302a57783d9c")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 384.81 38.1)
+			(xy 384.81 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0a091c9-5e21-5b2d-bd6f-90ee133471ee")
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 384.81 35.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "71967c59-8247-5874-8170-fca4c58a8435")
+		(property "Reference" "#PWR053"
+			(at 384.81 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 384.81 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 384.81 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 384.81 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+			(at 384.81 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 384.81 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1599eeaf-438a-570e-ab33-69c545779860")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 384.81 45.72)
+			(xy 384.81 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e49dfeac-c58c-5592-84f8-5d6ea5668162")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 384.81 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "713f7a60-088b-522e-8799-0678711144ac")
+		(property "Reference" "#PWR054"
+			(at 384.81 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 384.81 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 384.81 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 384.81 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 384.81 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 384.81 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7683a931-92a9-5b92-95a0-7a1fc1056cd3")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 394.97 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4313f04b-41f4-5f6d-85a8-31351064179b")
+		(property "Reference" "C39"
+			(at 395.605 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 395.605 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 395.9352 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 394.97 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 394.97 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "70bb3f9f-1af0-590a-875d-fc8613eb2300")
+		)
+		(pin "2"
+			(uuid "24bfea53-e7f1-5a56-927e-f423bc6c7469")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "C39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 394.97 38.1)
+			(xy 394.97 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97cd21b3-698f-5e96-9ef4-1fef7c0683cb")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 394.97 35.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "14329fc1-021c-519f-8c9c-af9c3a3c7d55")
+		(property "Reference" "#PWR055"
+			(at 394.97 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 394.97 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 394.97 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 394.97 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 394.97 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 394.97 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0d5bfed8-b5c5-5cc4-b3ed-b0125bd05528")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 394.97 45.72)
+			(xy 394.97 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e59595a0-ae73-584e-8a8c-ae181179bf2f")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 394.97 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6e7cfbae-0281-550e-ab1d-01fdfa9ac6f4")
+		(property "Reference" "#PWR056"
+			(at 394.97 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 394.97 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 394.97 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 394.97 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 394.97 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 394.97 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b8e5a375-f0e3-5f46-98e0-6236b8277a59")
+		)
+		(instances
+			(project "slic-wart"
+				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -9571,8 +9662,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "63234bb1-4ac5-567d-8117-8e19a36f9903")
-		(property "Reference" "C34"
+		(uuid "abedc3a6-37c7-59ac-9c3f-a3b63539fc40")
+		(property "Reference" "C40"
 			(at 24.765 129.54 0)
 			(effects
 				(font
@@ -9581,7 +9672,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "22nF"
 			(at 24.765 134.62 0)
 			(effects
 				(font
@@ -9618,15 +9709,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "6707f127-f767-5579-afa9-d96476eb9abe")
+			(uuid "c3d40948-cbf9-5fb7-bb83-7f6ed504bd02")
 		)
 		(pin "2"
-			(uuid "a9bdb509-f5b7-5c3b-93c5-cfd9075ff12e")
+			(uuid "a8069621-9e76-5c64-97db-e633df552b53")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "C34")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -9651,8 +9742,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "dc9b5242-2e05-5ff2-92a1-14269e8bc872")
-		(property "Reference" "#PWR110"
+		(uuid "94c1c08e-d5c5-55bb-bb3f-2151b7cf958f")
+		(property "Reference" "#PWR057"
 			(at 24.13 125.73 0)
 			(effects
 				(font
@@ -9706,12 +9797,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9b541d6c-5df0-51ce-be08-3abfac26a8dc")
+			(uuid "8480d581-7637-5ac8-90c3-3e6ec9b879f8")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR110")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -9736,8 +9827,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ac40b4b3-5286-5025-990e-cae45a8ce3ba")
-		(property "Reference" "#PWR111"
+		(uuid "a4a98d40-6f61-5c79-93fb-94052c3a0760")
+		(property "Reference" "#PWR058"
 			(at 24.13 138.43 0)
 			(effects
 				(font
@@ -9791,1924 +9882,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "244e7c4b-2dea-506f-a939-d8f22d7d21bd")
+			(uuid "54608092-5735-575b-a0bc-6c19b526e48a")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR111")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 35.56 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "2ebc8c3e-624c-5ecb-badc-4131b5a6ec1d")
-		(property "Reference" "C35"
-			(at 36.195 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 36.195 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 36.5252 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 35.56 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 35.56 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "85b2086f-7efa-507d-a8c2-1dfabcd54027")
-		)
-		(pin "2"
-			(uuid "b07c5ca5-f072-5eb8-b037-2fa2e424b465")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "C35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 35.56 128.27)
-			(xy 35.56 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5087857-8ad5-582d-b3d1-906366a21add")
-	)
-	(symbol
-		(lib_id "power:+3.3VA")
-		(at 35.56 125.73 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "dab9772f-e937-5154-942a-223e46baef23")
-		(property "Reference" "#PWR112"
-			(at 35.56 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3VA"
-			(at 35.56 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 35.56 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 35.56 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 35.56 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 35.56 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "70dcb472-3510-5598-be59-9ab3343acb9b")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR112")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 35.56 135.89)
-			(xy 35.56 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63b5715f-4afd-59ea-ae97-5ad6a94db82c")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 35.56 138.43 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5e87f8e7-8a7d-5c78-8a98-b5e1b4904562")
-		(property "Reference" "#PWR113"
-			(at 35.56 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 35.56 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 35.56 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 35.56 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 35.56 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 35.56 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a0483ebf-e2ed-5b88-b81d-c13a7ed6f8bb")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR113")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 46.99 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "734570ee-3c91-5409-92bd-2638f51cefd9")
-		(property "Reference" "C36"
-			(at 47.625 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 47.625 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 47.9552 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 46.99 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 46.99 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f17dc2f6-8d20-558b-a8aa-36e44a338c91")
-		)
-		(pin "2"
-			(uuid "ab8cdd0a-caf7-56d1-bdad-b3939e01d01c")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "C36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 46.99 128.27)
-			(xy 46.99 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ddf256c1-d50b-55f6-a5b0-6fb874e1323b")
-	)
-	(symbol
-		(lib_id "power:+3.3VA")
-		(at 46.99 125.73 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ed24a1f3-b765-5476-9470-f4d3dab2f622")
-		(property "Reference" "#PWR114"
-			(at 46.99 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3VA"
-			(at 46.99 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 46.99 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 46.99 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 46.99 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "47fc537d-3719-5b78-b1fb-03be13396215")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR114")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 46.99 135.89)
-			(xy 46.99 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ef67a47-043d-5b74-8fdf-cce3446d365f")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 46.99 138.43 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4beda555-a6a6-57fa-8a86-732d9a394c11")
-		(property "Reference" "#PWR115"
-			(at 46.99 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 46.99 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 46.99 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 46.99 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 46.99 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "07187d7b-4312-5561-9e3b-e2bb8a2d6817")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR115")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 58.42 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3c48cf05-7fa0-5913-96f3-7436d40d8b47")
-		(property "Reference" "C37"
-			(at 59.055 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 59.055 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 59.3852 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 58.42 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 58.42 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9d76355d-5768-51d1-9deb-3cb8ba778d7f")
-		)
-		(pin "2"
-			(uuid "390c44a8-eb20-5b4b-adbf-1b1b5e282522")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "C37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 58.42 128.27)
-			(xy 58.42 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05786373-c41a-5a73-a38c-21790bcdbea0")
-	)
-	(symbol
-		(lib_id "power:+3.3VA")
-		(at 58.42 125.73 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e3ec84b0-4e98-539e-8ba2-46d19465fc7c")
-		(property "Reference" "#PWR116"
-			(at 58.42 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3VA"
-			(at 58.42 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 58.42 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 58.42 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 58.42 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "62ed2830-373c-5767-87af-7811cd3d7a91")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR116")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 58.42 135.89)
-			(xy 58.42 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41e995e3-44d3-556a-9fac-d5a5026ae6a0")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 58.42 138.43 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "2ae7c7a4-b1de-5e6f-976b-bb46c111ffec")
-		(property "Reference" "#PWR117"
-			(at 58.42 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 58.42 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 58.42 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 58.42 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2726ba45-6a3a-5cba-a939-8da85467a717")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR117")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 68.58 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "45b3cffd-e199-5db0-a9fc-e6fe375e8466")
-		(property "Reference" "C38"
-			(at 69.215 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 69.215 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 69.5452 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 68.58 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 68.58 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d4487306-bcee-538c-b62b-a07c67c7aef3")
-		)
-		(pin "2"
-			(uuid "327b4fc3-c7cf-5866-ae0a-302a57783d9c")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "C38")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 68.58 128.27)
-			(xy 68.58 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d42e0abf-ca6d-58fd-b7aa-77c805701636")
-	)
-	(symbol
-		(lib_id "power:+3.3VA")
-		(at 68.58 125.73 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "9b808445-9b81-57ed-af05-a30db628f7fd")
-		(property "Reference" "#PWR118"
-			(at 68.58 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3VA"
-			(at 68.58 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 68.58 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 68.58 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 68.58 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fcaea6fc-19e3-5bb2-8b38-0340db190d85")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR118")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 68.58 135.89)
-			(xy 68.58 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69bdb93b-7047-57a6-be1b-b4a03679d763")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 68.58 138.43 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "240f9787-9236-5c49-a866-da1df6a77092")
-		(property "Reference" "#PWR119"
-			(at 68.58 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 68.58 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 68.58 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 68.58 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 68.58 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4bf48c63-e3d3-5054-ae8a-9f080ca971cf")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR119")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 80.01 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4313f04b-41f4-5f6d-85a8-31351064179b")
-		(property "Reference" "C39"
-			(at 80.645 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 80.645 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 80.9752 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 80.01 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 80.01 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "70bb3f9f-1af0-590a-875d-fc8613eb2300")
-		)
-		(pin "2"
-			(uuid "24bfea53-e7f1-5a56-927e-f423bc6c7469")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "C39")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 80.01 128.27)
-			(xy 80.01 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12c6e417-8949-540c-955b-8b78358cddb8")
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 80.01 125.73 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e292bd1a-2ac0-569a-8d68-63f7d8f78e2c")
-		(property "Reference" "#PWR120"
-			(at 80.01 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 80.01 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 80.01 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 80.01 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 80.01 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "beafbaa8-4990-5404-887c-98a74d94b73f")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR120")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 80.01 135.89)
-			(xy 80.01 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a88198f9-f52f-58a3-9345-79ecd59a9cc7")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 80.01 138.43 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e71d71d6-712f-5cbe-b16f-05bb02ef8888")
-		(property "Reference" "#PWR121"
-			(at 80.01 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 80.01 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 80.01 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 80.01 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 80.01 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d868efab-95b4-5994-959a-6bc8ba8acdad")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR121")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 91.44 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "abedc3a6-37c7-59ac-9c3f-a3b63539fc40")
-		(property "Reference" "C40"
-			(at 92.075 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22nF"
-			(at 92.075 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 92.4052 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 91.44 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 91.44 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c3d40948-cbf9-5fb7-bb83-7f6ed504bd02")
-		)
-		(pin "2"
-			(uuid "a8069621-9e76-5c64-97db-e633df552b53")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "C40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 91.44 128.27)
-			(xy 91.44 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f285a80-bcdd-53ab-83c4-548dcd828375")
-	)
-	(symbol
-		(lib_id "power:+3.3VA")
-		(at 91.44 125.73 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7af9c133-55b4-57a1-9f03-b6736c49fcea")
-		(property "Reference" "#PWR122"
-			(at 91.44 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3VA"
-			(at 91.44 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 91.44 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 91.44 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 91.44 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "45a4f447-3b95-57f9-a27e-a1e78fd654a1")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR122")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 91.44 135.89)
-			(xy 91.44 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "811391f3-d362-50b5-b8e5-aa68b7d96d58")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 91.44 138.43 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ef68e3f3-0a35-5805-9e37-40c9df35e498")
-		(property "Reference" "#PWR123"
-			(at 91.44 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 91.44 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 91.44 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 91.44 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "40c23f0a-d0c2-5a0f-a96d-fc049e7fa252")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR123")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 102.87 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "91eb2c95-2545-54d9-9fa2-267eb88f2cf1")
-		(property "Reference" "C44"
-			(at 103.505 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 103.505 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 103.8352 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 102.87 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 102.87 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a408bfce-ff54-58b6-b89a-81002e6f3cc8")
-		)
-		(pin "2"
-			(uuid "13b093f3-4af7-5212-91b2-01310f2b8860")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "C44")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 102.87 128.27)
-			(xy 102.87 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4a8ee7e-1eb6-5c52-acca-dc3694e8b1d0")
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 102.87 125.73 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3be6c347-a3f4-59c9-8702-f24dfeb8fcc3")
-		(property "Reference" "#PWR124"
-			(at 102.87 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 102.87 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 102.87 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 102.87 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 102.87 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 102.87 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ed7b33ca-9519-5140-b21e-d5508653ed42")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR124")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 102.87 135.89)
-			(xy 102.87 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c10fa925-baee-5735-8982-f20737ca3592")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 102.87 138.43 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "af5993a8-11c1-5ff6-9def-944a9b467518")
-		(property "Reference" "#PWR125"
-			(at 102.87 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 102.87 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 102.87 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 102.87 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 102.87 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 102.87 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "692bde8b-fc6b-5993-b582-7220811a0e7d")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR125")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 114.3 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a74aa7e7-2746-5383-a1a6-cb1908bc5826")
-		(property "Reference" "C45"
-			(at 114.935 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 114.935 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 115.2652 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 114.3 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 114.3 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5035a016-936e-5920-a3fb-fa58d9d2cd0d")
-		)
-		(pin "2"
-			(uuid "129a4f82-c10b-5e8b-87bb-dbe99b9c54e7")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "C45")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 114.3 128.27)
-			(xy 114.3 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5f34bbd-ffbc-5236-acbc-958a685aba87")
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 114.3 125.73 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4d7fa003-75b9-5ba7-993c-784d336cc0da")
-		(property "Reference" "#PWR126"
-			(at 114.3 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 114.3 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 114.3 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 114.3 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 114.3 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "93330bfe-1298-53df-ab32-1a89f3603e9d")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR126")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 114.3 135.89)
-			(xy 114.3 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55479550-16f8-5909-b0de-afb89450c78b")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 114.3 138.43 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c4d5e72a-4067-573b-8ac1-ab29ce4b26dc")
-		(property "Reference" "#PWR127"
-			(at 114.3 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 114.3 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 114.3 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 114.3 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "global power"
-			(at 114.3 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "82e4bffc-325f-5f67-b846-837e59534981")
-		)
-		(instances
-			(project "slic-wart"
-				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR127")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -11716,7 +9895,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 124.46 137.16 0)
+		(at 35.56 137.16 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11724,7 +9903,7 @@
 		(dnp no)
 		(uuid "fc0cdd82-d736-59f6-be00-97a4ff1e0694")
 		(property "Reference" "R21"
-			(at 126.492 137.16 90)
+			(at 37.592 137.16 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11732,7 +9911,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 124.46 137.16 90)
+			(at 35.56 137.16 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11740,7 +9919,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 122.682 137.16 90)
+			(at 33.782 137.16 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11749,7 +9928,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 124.46 137.16 0)
+			(at 35.56 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11758,7 +9937,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 124.46 137.16 0)
+			(at 35.56 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11783,18 +9962,18 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 133.35)
-			(xy 124.46 130.81)
+			(xy 35.56 133.35)
+			(xy 35.56 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6c6be85d-b785-537a-b4d2-4d71d86f4f4d")
+		(uuid "5b970d6f-b7df-5e0c-85d5-dde9adb8d2f2")
 	)
 	(global_label "ETH_RST"
 		(shape bidirectional)
-		(at 124.46 130.81 90)
+		(at 35.56 130.81 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11802,9 +9981,9 @@
 			)
 			(justify left)
 		)
-		(uuid "22250eb2-f0e6-5ddb-9e31-b45e50d7603e")
+		(uuid "ee1df950-29b9-5395-a390-0a444a6e1d18")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 124.46 130.81 0)
+			(at 35.56 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11815,26 +9994,26 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 140.97)
-			(xy 124.46 143.51)
+			(xy 35.56 140.97)
+			(xy 35.56 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "128eae3e-0302-5cfc-8052-43b6ab62bfa0")
+		(uuid "c776bc6a-655f-535a-8bd2-d6bcdf21986d")
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 124.46 143.51 180)
+		(at 35.56 143.51 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7bae47fe-b782-5d98-b931-bf0c14471dc1")
-		(property "Reference" "#PWR128"
-			(at 124.46 143.51 0)
+		(uuid "ca01d88e-0ccd-5839-8b8d-82b026d5adea")
+		(property "Reference" "#PWR059"
+			(at 35.56 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11843,7 +10022,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 124.46 147.32 0)
+			(at 35.56 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11851,7 +10030,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 143.51 0)
+			(at 35.56 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11860,7 +10039,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 143.51 0)
+			(at 35.56 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11869,7 +10048,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 124.46 143.51 0)
+			(at 35.56 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11878,7 +10057,7 @@
 			)
 		)
 		(property "ki_keywords" "global power"
-			(at 124.46 143.51 0)
+			(at 35.56 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11887,12 +10066,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "185eb45f-8683-5305-abc7-96dceae780c9")
+			(uuid "0cdc91ce-5d30-506f-84e1-5671ce41a57f")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR128")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -11900,7 +10079,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 134.62 137.16 0)
+		(at 45.72 137.16 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11908,7 +10087,7 @@
 		(dnp no)
 		(uuid "cee5acec-92e4-58b9-817d-10071ff356b1")
 		(property "Reference" "R22"
-			(at 136.652 137.16 90)
+			(at 47.752 137.16 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11916,7 +10095,7 @@
 			)
 		)
 		(property "Value" "49.9R 1%"
-			(at 134.62 137.16 90)
+			(at 45.72 137.16 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11924,7 +10103,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 132.842 137.16 90)
+			(at 43.942 137.16 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11933,7 +10112,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 134.62 137.16 0)
+			(at 45.72 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11942,7 +10121,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 134.62 137.16 0)
+			(at 45.72 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11967,18 +10146,18 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 133.35)
-			(xy 134.62 130.81)
+			(xy 45.72 133.35)
+			(xy 45.72 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "149fbe94-e5b6-5fc0-8c93-663787b5a744")
+		(uuid "8640cf96-e2c4-5275-9d02-a85a668ce009")
 	)
 	(global_label "ETH_TXP"
 		(shape bidirectional)
-		(at 134.62 130.81 90)
+		(at 45.72 130.81 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11986,9 +10165,9 @@
 			)
 			(justify left)
 		)
-		(uuid "a4fce7f7-9168-5f47-ba5f-14f2be5f7f3b")
+		(uuid "91ce8035-b966-5193-9ca6-8a062a475714")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.62 130.81 0)
+			(at 45.72 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11999,26 +10178,26 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 140.97)
-			(xy 134.62 143.51)
+			(xy 45.72 140.97)
+			(xy 45.72 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "abb342c9-09dd-5b79-b194-08f14f4a44ca")
+		(uuid "bd1e8ceb-be7a-5e45-9ab2-e6bd1a51c8eb")
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 134.62 143.51 180)
+		(at 45.72 143.51 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "dcd89655-899a-54f4-b30d-f44a925b0a7d")
-		(property "Reference" "#PWR129"
-			(at 134.62 143.51 0)
+		(uuid "318b2040-f3d0-54aa-9e84-837690fd8db7")
+		(property "Reference" "#PWR060"
+			(at 45.72 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12027,7 +10206,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 134.62 147.32 0)
+			(at 45.72 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12035,7 +10214,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.62 143.51 0)
+			(at 45.72 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12044,7 +10223,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 143.51 0)
+			(at 45.72 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12053,7 +10232,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 134.62 143.51 0)
+			(at 45.72 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12062,7 +10241,7 @@
 			)
 		)
 		(property "ki_keywords" "global power"
-			(at 134.62 143.51 0)
+			(at 45.72 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12071,12 +10250,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "728c01f1-ef20-5677-815a-fff3feeaadab")
+			(uuid "f9beed76-a762-5086-9457-c07f2da451bf")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR129")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -12084,7 +10263,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 144.78 137.16 0)
+		(at 55.88 137.16 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12092,7 +10271,7 @@
 		(dnp no)
 		(uuid "3b740231-df82-5caa-9b7b-26dd16e11980")
 		(property "Reference" "R23"
-			(at 146.812 137.16 90)
+			(at 57.912 137.16 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12100,7 +10279,7 @@
 			)
 		)
 		(property "Value" "49.9R 1%"
-			(at 144.78 137.16 90)
+			(at 55.88 137.16 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12108,7 +10287,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 143.002 137.16 90)
+			(at 54.102 137.16 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12117,7 +10296,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 144.78 137.16 0)
+			(at 55.88 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12126,7 +10305,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 144.78 137.16 0)
+			(at 55.88 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12151,18 +10330,18 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 133.35)
-			(xy 144.78 130.81)
+			(xy 55.88 133.35)
+			(xy 55.88 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c8701617-f6e3-53e9-9897-e3c7e70b7f7f")
+		(uuid "22398d67-b7b9-515e-92c5-63402eecd71b")
 	)
 	(global_label "ETH_TXN"
 		(shape bidirectional)
-		(at 144.78 130.81 90)
+		(at 55.88 130.81 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12170,9 +10349,9 @@
 			)
 			(justify left)
 		)
-		(uuid "fefc3582-831a-5179-9f55-514511474b1e")
+		(uuid "b9ff266c-0668-5439-a6ef-3313e2550912")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.78 130.81 0)
+			(at 55.88 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12183,26 +10362,26 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 140.97)
-			(xy 144.78 143.51)
+			(xy 55.88 140.97)
+			(xy 55.88 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e7a38abd-c00e-5dc7-b3ef-c4e76e568a05")
+		(uuid "dd32bfd2-8a43-529f-968e-5b36962bbc63")
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 144.78 143.51 180)
+		(at 55.88 143.51 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5eb4d696-463e-5c10-b429-03f1938de7f0")
-		(property "Reference" "#PWR130"
-			(at 144.78 143.51 0)
+		(uuid "71a5dac3-177a-56fd-841e-490649ea084f")
+		(property "Reference" "#PWR061"
+			(at 55.88 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12211,7 +10390,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 144.78 147.32 0)
+			(at 55.88 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12219,7 +10398,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 143.51 0)
+			(at 55.88 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12228,7 +10407,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 143.51 0)
+			(at 55.88 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12237,7 +10416,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 144.78 143.51 0)
+			(at 55.88 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12246,7 +10425,7 @@
 			)
 		)
 		(property "ki_keywords" "global power"
-			(at 144.78 143.51 0)
+			(at 55.88 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12255,12 +10434,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8ea3745f-359e-5e15-83a1-0b08694d9554")
+			(uuid "1e4e44fc-19d8-57e6-86ea-7f55d604f7ff")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR130")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -12268,7 +10447,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
-		(at 154.94 130.81 0)
+		(at 66.04 130.81 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12276,7 +10455,7 @@
 		(dnp no)
 		(uuid "d5c7fcab-901f-594c-b71f-1f7ef63cf601")
 		(property "Reference" "FB1"
-			(at 156.845 129.54 0)
+			(at 67.945 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12285,7 +10464,7 @@
 			)
 		)
 		(property "Value" "600R@100MHz"
-			(at 156.845 132.08 0)
+			(at 67.945 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12294,7 +10473,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
-			(at 153.162 130.81 90)
+			(at 64.262 130.81 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12303,7 +10482,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 154.94 130.81 0)
+			(at 66.04 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12312,7 +10491,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead, small symbol"
-			(at 154.94 130.81 0)
+			(at 66.04 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12337,26 +10516,26 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 128.27)
-			(xy 154.94 125.73)
+			(xy 66.04 128.27)
+			(xy 66.04 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e110c96c-1a12-553c-9f08-c73ba6263cb8")
+		(uuid "924d23a1-722e-575b-8cf5-5e0b424eaa0a")
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 154.94 125.73 0)
+		(at 66.04 125.73 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "515c1093-b91d-5303-ba44-d5a96c47c01f")
-		(property "Reference" "#PWR131"
-			(at 154.94 125.73 0)
+		(uuid "0f1df94a-5f9d-5d18-8e83-5246c5e697bd")
+		(property "Reference" "#PWR062"
+			(at 66.04 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12365,7 +10544,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 154.94 121.92 0)
+			(at 66.04 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12373,7 +10552,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 154.94 125.73 0)
+			(at 66.04 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12382,7 +10561,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 125.73 0)
+			(at 66.04 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12391,7 +10570,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 154.94 125.73 0)
+			(at 66.04 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12400,7 +10579,7 @@
 			)
 		)
 		(property "ki_keywords" "global power"
-			(at 154.94 125.73 0)
+			(at 66.04 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12409,12 +10588,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "95565540-ebde-511b-9281-71d194cf249a")
+			(uuid "09f6c6d8-b3f8-5039-a901-332b4f528796")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR131")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -12422,26 +10601,26 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 133.35)
-			(xy 154.94 135.89)
+			(xy 66.04 133.35)
+			(xy 66.04 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "11c8754f-75df-5036-80c0-b20ec9eca864")
+		(uuid "7dca11e6-aa8a-5b4d-ac7a-69b3655baeae")
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 154.94 135.89 180)
+		(at 66.04 135.89 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e82299f8-fc39-56fe-b46e-5e0bf9722784")
-		(property "Reference" "#PWR132"
-			(at 154.94 135.89 0)
+		(uuid "5f664366-13b8-5dc0-9561-ff8e40accca8")
+		(property "Reference" "#PWR063"
+			(at 66.04 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12450,7 +10629,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 154.94 139.7 0)
+			(at 66.04 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12458,7 +10637,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 154.94 135.89 0)
+			(at 66.04 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12467,7 +10646,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 135.89 0)
+			(at 66.04 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12476,7 +10655,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 154.94 135.89 0)
+			(at 66.04 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12485,7 +10664,7 @@
 			)
 		)
 		(property "ki_keywords" "global power"
-			(at 154.94 135.89 0)
+			(at 66.04 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12494,12 +10673,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "6b0626d5-24a0-5012-afa3-5dfd80fb8982")
+			(uuid "e63cf981-6609-5400-b333-e82fe3c06741")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR132")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -12507,15 +10686,15 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 165.1 123.19 0)
+		(at 76.2 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "de1cd6d4-3a21-5972-9a1e-fb3d89e2ad04")
-		(property "Reference" "#FLG06"
-			(at 165.1 121.285 0)
+		(uuid "a5679e25-c204-5de6-a221-b08fc8f02ef4")
+		(property "Reference" "#FLG04"
+			(at 76.2 121.285 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12524,7 +10703,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 165.1 119.38 0)
+			(at 76.2 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12532,7 +10711,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 123.19 0)
+			(at 76.2 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12541,7 +10720,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 165.1 123.19 0)
+			(at 76.2 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12550,7 +10729,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 165.1 123.19 0)
+			(at 76.2 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12559,12 +10738,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "1e8b63f4-cbe3-517a-8ea7-f69dc21751f2")
+			(uuid "9c0ec7b9-6020-5d10-a203-cc2b10503320")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#FLG06")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -12572,26 +10751,26 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 123.19)
-			(xy 165.1 125.73)
+			(xy 76.2 123.19)
+			(xy 76.2 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6531cbf0-e2e7-5a20-bcc1-cda60e4eb5cd")
+		(uuid "abc2a17b-b722-52d7-9341-f1f51507b9cf")
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 165.1 125.73 180)
+		(at 76.2 125.73 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "6cc8469b-d2ae-5fc4-8f2f-959882abc3ad")
-		(property "Reference" "#PWR133"
-			(at 165.1 125.73 0)
+		(uuid "b9c07301-cba4-52fd-bf9a-46e93cfaa9ca")
+		(property "Reference" "#PWR064"
+			(at 76.2 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12600,7 +10779,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 165.1 129.54 0)
+			(at 76.2 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12608,7 +10787,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 125.73 0)
+			(at 76.2 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12617,7 +10796,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 125.73 0)
+			(at 76.2 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12626,7 +10805,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 165.1 125.73 0)
+			(at 76.2 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12635,7 +10814,7 @@
 			)
 		)
 		(property "ki_keywords" "global power"
-			(at 165.1 125.73 0)
+			(at 76.2 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12644,12 +10823,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3e78fa97-e3a0-521d-8531-0cbc9102cc15")
+			(uuid "3dbe0538-1f89-574b-a003-e6a6fa4e25c2")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/dc1ccedf-f75f-5418-8d8c-f288c3deed48"
-					(reference "#PWR133")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)

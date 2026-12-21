@@ -6,13 +6,13 @@ from libload import get_symbol, pins as sym_pins, LIBDIR
 import design
 
 OUT = sys.argv[1]
-PROJECT = 'slic-wart'
+PROJECT = design.PROJECT
 NS = uuid.UUID('6a1c0f2e-5b7d-4c7e-9a43-51c3a1a0b001')
 def U(*k):
     return str(uuid.uuid5(NS, '/'.join(str(x) for x in k)))
 
-ROOT_UUID = U('root')
-SHEET_UUID = {s: U('sheet', s) for s, _, _ in design.SHEETS}
+ROOT_UUID = U('root') if design.BOARD == 'main' else U('root', design.BOARD)
+SHEET_UUID = {s: U('sheet', s) for s, _, _ in design.SHEETS}  # sheet keys are unique across both boards
 
 def lib_symbol(lib_id):
     lib, name = lib_id.split(':')
@@ -241,7 +241,7 @@ def main():
         layout_sheet(sh, by_sheet[key], f'/{ROOT_UUID}/{SHEET_UUID[key]}')
         write_sheet(sh, f'{OUT}/{key}.kicad_sch', i + 2, f'slic-wart rev A: {title}', comment)
     # root
-    root = Sheet('root', 'slic-wart')
+    root = Sheet('root', PROJECT)
     x = 30
     for i, (key, title, comment) in enumerate(design.SHEETS):
         su = SHEET_UUID[key]
@@ -259,17 +259,24 @@ def main():
         root.add([Sym('text'), comment, [Sym('exclude_from_sim'), Sym('no')], [Sym('at'), X, fmt(Y + h + 5.08), 0],
                   [Sym('effects'), [Sym('font'), [Sym('size'), 1.27, 1.27]], [Sym('justify'), Sym('left')]],
                   [Sym('uuid'), U('txt', key)]])
-    for j, p in enumerate(by_sheet['root']):
+    for j, p in enumerate(by_sheet.get('root', [])):
         place_part(root, p, 30 + j * 15.24, 177.8, f'/{ROOT_UUID}')
-    notes = ('Rev A notes:\n'
-             '- Board outline, the four PCB-boss mounting holes and the two prong-tab slots are measured from the Polycase PM2414T02XWT STEP and locked in the layout.\n'
-             '- Mains side (J1, J2, F1, RV1, PS1 input) keeps 6 mm from all low-voltage copper (custom DRC rule).\n'
-             '- RP2350 GPIO map: see the MCU sheet labels. RM2 uses the Pico 2 W pins (GPIO23/24/25/29) so the SDK cyw43 driver works unchanged.\n'
-             '- W5500 uses SPI0 on GPIO16-21, as on the WIZnet W5500-EVB-Pico2. microSD uses GPIO10-15 (SPI1, or 4-bit SDIO via PIO).')
+    if design.BOARD == 'main':
+        notes = ('Rev A notes:\n'
+                 '- Board outline, the four PCB-boss mounting holes and the two prong-tab slots are measured from the Polycase PM2414T02XWT STEP and locked in the layout.\n'
+                 '- Mains side (J1, J2, F1, RV1, PS1 input) keeps 6 mm from all low-voltage copper (custom DRC rule).\n'
+                 '- The RP2350, flash, PSRAM and RM2 live on the core card (project slic-wart-core), which stands up on the top side and plugs in at J10.\n'
+                 '- W5500 uses SPI0 on GPIO16-21, as on the WIZnet W5500-EVB-Pico2. microSD uses GPIO10-15 (SPI1, or 4-bit SDIO via PIO).')
+    else:
+        notes = ('Core card notes:\n'
+                 '- 4-layer card that stands on edge on the main board top side; J10 is a right-angle 2x16 1.27 mm header whose tails solder into the main board.\n'
+                 '- RM2 uses the Pico 2 W pins (GPIO23/24/25/29) so the SDK cyw43 driver works unchanged. Its antenna is at the card top edge.\n'
+                 '- J10 pinout matches the main board J10 exactly (design.py J10_PINS).')
     root.add([Sym('text'), notes, [Sym('exclude_from_sim'), Sym('no')], [Sym('at'), 25.4, 215.9, 0],
               [Sym('effects'), [Sym('font'), [Sym('size'), 1.27, 1.27]], [Sym('justify'), Sym('left')]],
               [Sym('uuid'), U('txt', 'notes')]])
-    write_sheet(root, f'{OUT}/{PROJECT}.kicad_sch', 1, 'slic-wart rev A', 'Wall wart with a phone company inside')
+    write_sheet(root, f'{OUT}/{PROJECT}.kicad_sch', 1, 'slic-wart rev A' if design.BOARD == 'main' else 'slic-wart core card rev A',
+                'Wall wart with a phone company inside')
     # record symbol uuids for pcbgen
     mapping = {}
     for p in design.parts:
@@ -279,6 +286,6 @@ def main():
         path = f'/{su}' if sheet == 'root' else f'/{SHEET_UUID[sheet]}/{su}'
         mapping[p['ref']] = dict(path=path, sheet=sheet, sheetfile=(f'{sheet}.kicad_sch' if sheet != 'root' else f'{PROJECT}.kicad_sch'),
                                  sheetname=(dict((k, t) for k, t, _ in design.SHEETS).get(sheet, '')))
-    json.dump(dict(root=ROOT_UUID, sheets=SHEET_UUID, parts=mapping), open(f'{OUT}/../gen_paths.json', 'w'), indent=1)
+    json.dump(dict(root=ROOT_UUID, sheets=SHEET_UUID, parts=mapping), open(f'{OUT}/gen_paths.json', 'w'), indent=1)
 
 main()

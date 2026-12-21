@@ -1,6 +1,11 @@
-# slic-wart rev A design data: parts, nets and footprints.
+# slic-wart rev A design data: parts, nets and footprints, for two boards.
+# BOARD=main (default): wall-wart main board.  BOARD=core: the stand-up core card (RP2350, flash, PSRAM, RM2).
 # Each part: ref, lib_id, value, footprint, sheet, pins {pin_number: net}, extra props.
 # Net None = no-connect flag. Pins not listed are hidden/stacked or NC by design (checked in gen).
+
+import os
+BOARD = os.environ.get('BOARD', 'main')
+PROJECT = {'main': 'slic-wart', 'core': 'slic-wart-core'}[BOARD]
 
 POWER_NETS = {'+5V': 'power:+5V', '+3V3': 'power:+3V3', 'GND': 'power:GND', '+1V1': 'power:+1V1', '+3.3VA': 'power:+3.3VA'}
 
@@ -46,9 +51,9 @@ for n in ['+3V3', 'AC_A_F', 'AC_B']:
 # ---------------- MCU ----------------
 S = 'mcu'
 gp = {0: 'PSRAM_CS', 1: 'SLIC_FR', 2: 'SLIC_RM', 3: 'SLIC_SHK', 4: 'UART_TX', 5: 'UART_RX', 6: 'SLIC_PD_N', 7: 'AUDIO_PWM',
-      8: 'LED_STATUS', 9: 'BTN_USER', 10: 'SD_CLK', 11: 'SD_CMD', 12: 'SD_D0', 13: 'SD_D1', 14: 'SD_D2', 15: 'SD_D3',
+      8: 'LED_DATA', 9: 'BTN_USER', 10: 'SD_CLK', 11: 'SD_CMD', 12: 'SD_D0', 13: 'SD_D1', 14: 'SD_D2', 15: 'SD_D3',
       16: 'ETH_MISO', 17: 'ETH_CS', 18: 'ETH_SCK', 19: 'ETH_MOSI', 20: 'ETH_RST', 21: 'ETH_INT', 22: 'SD_DET',
-      23: 'WL_ON', 24: 'WL_DATA', 25: 'WL_CS', 26: 'AUDIO_IN', 27: 'VSENSE_5V', 28: 'LED_AUX', 29: 'WL_CLK'}
+      23: 'WL_ON', 24: 'WL_DATA', 25: 'WL_CS', 26: 'AUDIO_IN', 27: 'VSENSE_5V', 28: 'GP28', 29: 'WL_CLK'}
 gpio_pin = {0: '2', 1: '3', 2: '4', 3: '5', 4: '7', 5: '8', 6: '9', 7: '10', 8: '12', 9: '13', 10: '14', 11: '15', 12: '16', 13: '17',
             14: '18', 15: '19', 16: '27', 17: '28', 18: '29', 19: '31', 20: '32', 21: '33', 22: '34', 23: '35', 24: '36', 25: '37',
             26: '40', 27: '41', 28: '42', 29: '43'}
@@ -91,11 +96,6 @@ P('J6', 'Connector:Conn_ARM_SWD_TagConnect_TC2030-NL', 'SWD (TC2030-NL)', 'Conne
   {'1': '+3V3', '2': 'SWDIO', '3': 'RUN', '4': 'SWCLK', '5': 'GND', '6': 'UART_TX'})
 P('TP1', 'Connector:TestPoint', 'UART_RX', 'TestPoint:TestPoint_Pad_D1.0mm', S, {'1': 'UART_RX'})
 P('TP2', 'Connector:TestPoint', 'UART_TX', 'TestPoint:TestPoint_Pad_D1.0mm', S, {'1': 'UART_TX'})
-R('R18', '1k', 'LED_STATUS', 'LED_STATUS_A', S)
-P('D2', 'Device:LED', 'Green', 'LED_SMD:LED_0603_1608Metric', S, {'2': 'LED_STATUS_A', '1': 'GND'})
-R('R19', '1k', 'LED_AUX', 'LED_AUX_A', S)
-P('D3', 'Device:LED', 'Amber', 'LED_SMD:LED_0603_1608Metric', S, {'2': 'LED_AUX_A', '1': 'GND'})
-P('SW3', 'Switch:SW_Push', 'USER', 'Button_Switch_SMD:SW_SPST_B3U-1000P', S, {'1': 'BTN_USER', '2': 'GND'})
 FLAG(S, '+1V1')
 FLAG(S, 'VREG_AVDD')
 
@@ -132,6 +132,7 @@ P('J3', 'Connector:RJ45_Amphenol_RJMG1BD3B8K1ANR', 'RJMG1BD3B8K1ANR (MagJack)', 
    'L1': '+3V3', 'L2': 'ETH_LED_Y', 'L4': '+3V3', 'L3': 'ETH_LED_G'})
 R('R26', '330R', 'ETH_LED_Y', 'ETH_ACTLED', S)
 R('R27', '330R', 'ETH_LED_G', 'ETH_LINKLED', S)
+S = 'wifi'
 P('U6', 'slic-wart:RM2', 'Raspberry Pi RM2', 'slic-wart:RPi_RM2', S,
   {'1': 'GND', '2': None, '3': 'WL_CLK', '5': 'WL_DATA', '6': 'WL_DO', '8': None, '9': 'WL_CS', '10': 'WL_IRQ',
    '12': 'WL_ON', '13': 'WL_ON', '14': '+3V3', '16': '+3V3', '17': None, '18': None, '19': None, '20': None})
@@ -139,7 +140,7 @@ R('R28', '470R', 'WL_DO', 'WL_DATA', S, fp=R0402)
 R('R29', '10k', 'WL_IRQ', 'WL_DATA', S, fp=R0402)
 C('C44', '10uF', '+3V3', 'GND', S, fp=C0805)
 C('C45', '100nF', '+3V3', 'GND', S)
-FLAG(S, '+3.3VA')
+FLAG('network', '+3.3VA')
 
 # ---------------- Phone ----------------
 S = 'phone'
@@ -180,13 +181,40 @@ for ref, n in [('R40', 'SD_CMD'), ('R41', 'SD_D0'), ('R42', 'SD_D1'), ('R43', 'S
 C('C57', '10uF', '+3V3', 'GND', S)
 C('C58', '100nF', '+3V3', 'GND', S)
 
+# ---------------- Core card connector (same pinout on both boards) ----------------
+J10_PINS = {'1': '+3V3', '2': '+3V3', '3': 'GND', '4': 'GND', '5': 'ETH_SCK', '6': 'ETH_MOSI', '7': 'ETH_MISO', '8': 'ETH_CS',
+            '9': 'GND', '10': 'ETH_INT', '11': 'ETH_RST', '12': 'SD_CLK', '13': 'SD_CMD', '14': 'SD_D0', '15': 'SD_D1', '16': 'GND',
+            '17': 'SD_D2', '18': 'SD_D3', '19': 'SD_DET', '20': 'SLIC_FR', '21': 'SLIC_RM', '22': 'SLIC_SHK', '23': 'SLIC_PD_N',
+            '24': 'GND', '25': 'AUDIO_PWM', '26': 'AUDIO_IN', '27': 'VSENSE_5V', '28': 'LED_DATA', '29': 'BTN_USER', '30': 'GP28',
+            '31': 'GND', '32': 'GND'}
+S = 'coreio'
+P('J10', 'Connector_Generic:Conn_02x16_Odd_Even', 'To main board (right-angle 2x16 1.27 mm)', 'Connector_PinHeader_1.27mm:PinHeader_2x16_P1.27mm_Horizontal',
+  S, J10_PINS, desc='Right-angle header; its tails solder straight into the main board')
+C('C59', '22uF', '+3V3', 'GND', S, fp=C0805)
+FLAG(S, '+3V3')
+FLAG(S, 'GND')
+
+S = 'ui'
+P('J10', 'Connector_Generic:Conn_02x16_Odd_Even', 'Core card', 'Connector_PinHeader_1.27mm:PinHeader_2x16_P1.27mm_Vertical',
+  S, J10_PINS, desc='Hole pattern for the core card header tails')
+P('SW3', 'Switch:SW_Push', 'USER', 'Button_Switch_SMD:SW_SPST_B3U-1000P', S, {'1': 'BTN_USER', '2': 'GND'})
+R('R46', '10k', 'BTN_USER', '+3V3', S, fp=R0402)
+
 # ---------------- Root: mechanical ----------------
 S = 'root'
 for i in range(1, 5):
     P(f'H{i}', 'Mechanical:MountingHole', 'PM2414 boss, #4 screw', 'slic-wart:PM2414_Boss_Hole', S, {})
 
-SHEETS = [('power', 'Power', 'AC input, isolated 5 V module, 3.3 V buck, bench 5 V pads'),
-          ('mcu', 'MCU', 'RP2350A, QSPI flash, optional PSRAM, clocks, debug'),
-          ('network', 'Network', 'W5500 Ethernet with MagJack, RM2 WiFi'),
-          ('phone', 'Phone', 'Ag1171 SLIC, RJ11, audio path'),
-          ('storage', 'Storage', 'microSD (SPI or 4-bit SDIO via PIO)')]
+ALL_SHEETS = {
+    'main': [('power', 'Power', 'AC input, isolated 5 V module, 3.3 V buck, bench 5 V pads'),
+             ('network', 'Network', 'W5500 Ethernet with MagJack'),
+             ('phone', 'Phone', 'Ag1171 SLIC, RJ11, audio path'),
+             ('storage', 'Storage', 'microSD (SPI or 4-bit SDIO via PIO)'),
+             ('ui', 'Core card and UI', 'Core card connector, user button, status LED')],
+    'core': [('mcu', 'MCU', 'RP2350A, QSPI flash, optional PSRAM, clocks, debug'),
+             ('wifi', 'WiFi', 'Raspberry Pi RM2'),
+             ('coreio', 'Main board connector', 'Right-angle 2x16 1.27 mm header to the main board')],
+}
+SHEETS = ALL_SHEETS[BOARD]
+_keep = {k for k, _, _ in SHEETS} | ({'root'} if BOARD == 'main' else set())
+parts = [p for p in parts if p['sheet'] in _keep]

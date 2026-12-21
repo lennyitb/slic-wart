@@ -164,8 +164,8 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "6c2b69d0-1024-5506-9756-10f2eccebb8f")
-		(property "Sheetname" "MCU"
+		(uuid "dc1ccedf-f75f-5418-8d8c-f288c3deed48")
+		(property "Sheetname" "Network"
 			(at 101.6 50.0884 0)
 			(effects
 				(font
@@ -174,7 +174,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "mcu.kicad_sch"
+		(property "Sheetfile" "network.kicad_sch"
 			(at 101.6 76.3884 0)
 			(effects
 				(font
@@ -191,7 +191,7 @@
 			)
 		)
 	)
-	(text "RP2350A, QSPI flash, optional PSRAM, clocks, debug"
+	(text "W5500 Ethernet with MagJack"
 		(exclude_from_sim no)
 		(at 101.6 80.88 0)
 		(effects
@@ -200,7 +200,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d9c7f719-5a22-5aa9-9e85-3edfbe8fd562")
+		(uuid "fb4fc0b6-5c90-5a28-b8be-db554a74d0d7")
 	)
 	(sheet
 		(at 177.8 50.8)
@@ -217,8 +217,8 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "dc1ccedf-f75f-5418-8d8c-f288c3deed48")
-		(property "Sheetname" "Network"
+		(uuid "79e0583b-e046-5b07-97bd-790a75a094db")
+		(property "Sheetname" "Phone"
 			(at 177.8 50.0884 0)
 			(effects
 				(font
@@ -227,7 +227,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "network.kicad_sch"
+		(property "Sheetfile" "phone.kicad_sch"
 			(at 177.8 76.3884 0)
 			(effects
 				(font
@@ -244,7 +244,7 @@
 			)
 		)
 	)
-	(text "W5500 Ethernet with MagJack, RM2 WiFi"
+	(text "Ag1171 SLIC, RJ11, audio path"
 		(exclude_from_sim no)
 		(at 177.8 80.88 0)
 		(effects
@@ -253,7 +253,7 @@
 			)
 			(justify left)
 		)
-		(uuid "fb4fc0b6-5c90-5a28-b8be-db554a74d0d7")
+		(uuid "0b8614eb-a317-5243-821b-168cc474efb4")
 	)
 	(sheet
 		(at 25.4 101.6)
@@ -270,8 +270,8 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "79e0583b-e046-5b07-97bd-790a75a094db")
-		(property "Sheetname" "Phone"
+		(uuid "cf2fe67f-2034-5356-a54e-a6dae9e1fbc2")
+		(property "Sheetname" "Storage"
 			(at 25.4 100.8884 0)
 			(effects
 				(font
@@ -280,7 +280,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "phone.kicad_sch"
+		(property "Sheetfile" "storage.kicad_sch"
 			(at 25.4 127.1884 0)
 			(effects
 				(font
@@ -297,7 +297,7 @@
 			)
 		)
 	)
-	(text "Ag1171 SLIC, RJ11, audio path"
+	(text "microSD (SPI or 4-bit SDIO via PIO)"
 		(exclude_from_sim no)
 		(at 25.4 131.68 0)
 		(effects
@@ -306,7 +306,7 @@
 			)
 			(justify left)
 		)
-		(uuid "0b8614eb-a317-5243-821b-168cc474efb4")
+		(uuid "df3a4728-7c68-5c69-812c-e81bae0092bb")
 	)
 	(sheet
 		(at 101.6 101.6)
@@ -323,8 +323,8 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "cf2fe67f-2034-5356-a54e-a6dae9e1fbc2")
-		(property "Sheetname" "Storage"
+		(uuid "251a7a41-1ac1-574c-841c-a32ea9035d1f")
+		(property "Sheetname" "Core card and UI"
 			(at 101.6 100.8884 0)
 			(effects
 				(font
@@ -333,7 +333,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "storage.kicad_sch"
+		(property "Sheetfile" "ui.kicad_sch"
 			(at 101.6 127.1884 0)
 			(effects
 				(font
@@ -350,7 +350,7 @@
 			)
 		)
 	)
-	(text "microSD (SPI or 4-bit SDIO via PIO)"
+	(text "Core card connector, user button, status LED"
 		(exclude_from_sim no)
 		(at 101.6 131.68 0)
 		(effects
@@ -359,7 +359,7 @@
 			)
 			(justify left)
 		)
-		(uuid "df3a4728-7c68-5c69-812c-e81bae0092bb")
+		(uuid "6175dcb4-221e-5850-9ab4-3f384b1af5aa")
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
@@ -605,7 +605,7 @@
 			)
 		)
 	)
-	(text "Rev A notes:\n- Board outline, the four PCB-boss mounting holes and the two prong-tab slots are measured from the Polycase PM2414T02XWT STEP and locked in the layout.\n- Mains side (J1, J2, F1, RV1, PS1 input) keeps 6 mm from all low-voltage copper (custom DRC rule).\n- RP2350 GPIO map: see the MCU sheet labels. RM2 uses the Pico 2 W pins (GPIO23/24/25/29) so the SDK cyw43 driver works unchanged.\n- W5500 uses SPI0 on GPIO16-21, as on the WIZnet W5500-EVB-Pico2. microSD uses GPIO10-15 (SPI1, or 4-bit SDIO via PIO)."
+	(text "Rev A notes:\n- Board outline, the four PCB-boss mounting holes and the two prong-tab slots are measured from the Polycase PM2414T02XWT STEP and locked in the layout.\n- Mains side (J1, J2, F1, RV1, PS1 input) keeps 6 mm from all low-voltage copper (custom DRC rule).\n- The RP2350, flash, PSRAM and RM2 live on the core card (project slic-wart-core), which stands up on the top side and plugs in at J10.\n- W5500 uses SPI0 on GPIO16-21, as on the WIZnet W5500-EVB-Pico2. microSD uses GPIO10-15 (SPI1, or 4-bit SDIO via PIO)."
 		(exclude_from_sim no)
 		(at 25.4 215.9 0)
 		(effects

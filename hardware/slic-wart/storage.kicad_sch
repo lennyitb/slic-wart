@@ -1119,8 +1119,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7dffafad-f99c-503c-b21d-687a59de76f4")
-		(property "Reference" "#PWR158"
+		(uuid "a5c7cde3-16d5-54cc-9d03-73beacdbca0e")
+		(property "Reference" "#PWR089"
 			(at 31.75 44.45 0)
 			(effects
 				(font
@@ -1174,12 +1174,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "f4df9e3b-0971-5f77-8582-962a86291ca9")
+			(uuid "2005f5fe-9f07-5284-81fc-00d7ec59cc14")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
-					(reference "#PWR158")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -1236,8 +1236,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ec131b25-ac1d-58c6-8c3e-39b206b6b695")
-		(property "Reference" "#PWR159"
+		(uuid "fd513b9d-2820-52ab-8a85-e16a68ab2139")
+		(property "Reference" "#PWR090"
 			(at 31.75 49.53 0)
 			(effects
 				(font
@@ -1291,12 +1291,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "f6333eca-b449-59f6-b245-34e2adb262fa")
+			(uuid "b5c42f6b-a2ca-5fa9-a869-d3f1d961720e")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
-					(reference "#PWR159")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -1417,8 +1417,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "80a58703-32f8-5ef8-90cf-66cb2b9face0")
-		(property "Reference" "#PWR160"
+		(uuid "5652b478-cf47-5984-b066-65e3b6efb83f")
+		(property "Reference" "#PWR091"
 			(at 31.75 59.69 0)
 			(effects
 				(font
@@ -1472,12 +1472,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "4a3ec12c-fe88-5337-acb4-e8ddace3f7d8")
+			(uuid "9238b743-82a3-5041-91f1-af79345ab6b4")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
-					(reference "#PWR160")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -1502,8 +1502,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5a3aca0c-5f5c-5d60-b957-a45605b3dc1c")
-		(property "Reference" "#PWR161"
+		(uuid "de219d4d-b245-54b1-b1f1-f8f3b66d5223")
+		(property "Reference" "#PWR092"
 			(at 80.01 59.69 0)
 			(effects
 				(font
@@ -1557,12 +1557,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d2eb8d03-922e-55f2-a6d5-cde7ab706c8a")
+			(uuid "0133dda6-58d4-528e-8b21-e14d93b726cd")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
-					(reference "#PWR161")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -1656,8 +1656,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2ebcd101-1d93-5ca1-87bd-b746e37c3fc9")
-		(property "Reference" "#PWR162"
+		(uuid "ec9bb00c-04b9-5c66-be8f-42b16b4c4e10")
+		(property "Reference" "#PWR093"
 			(at 95.25 35.56 0)
 			(effects
 				(font
@@ -1711,12 +1711,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "ae2896f3-25f5-5816-8836-28336c564fb5")
+			(uuid "86282034-6130-590d-bc49-438a3a619afc")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
-					(reference "#PWR162")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -1741,8 +1741,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c87e2c38-a833-5936-984a-947a89c2da6b")
-		(property "Reference" "#PWR163"
+		(uuid "86ff8995-c034-504f-b941-167504d36910")
+		(property "Reference" "#PWR094"
 			(at 95.25 48.26 0)
 			(effects
 				(font
@@ -1796,12 +1796,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "407538b0-f2ff-5ccc-a13b-626f33596cdc")
+			(uuid "f9ad9684-d9e2-5b53-a800-e97ff1d2b64f")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
-					(reference "#PWR163")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -1895,8 +1895,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "72a8bf81-9994-580d-b03d-fc3c37d22be8")
-		(property "Reference" "#PWR164"
+		(uuid "d435432e-2228-5af7-bb4b-24f0c247a3b8")
+		(property "Reference" "#PWR095"
 			(at 106.68 35.56 0)
 			(effects
 				(font
@@ -1950,12 +1950,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e8861d6b-5934-53fe-af67-19370e306340")
+			(uuid "0bfa00eb-3f0c-56ee-b669-64883f3d1cec")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
-					(reference "#PWR164")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -1980,8 +1980,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a6798aca-aa54-5afe-a352-f620ac31d72b")
-		(property "Reference" "#PWR165"
+		(uuid "13cfcf9d-c515-54fc-885b-ae30eb00179d")
+		(property "Reference" "#PWR096"
 			(at 106.68 48.26 0)
 			(effects
 				(font
@@ -2035,12 +2035,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9806639f-1f61-5498-abcb-aa1427d46659")
+			(uuid "816b24c4-9602-5735-8494-f474f64b16a5")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
-					(reference "#PWR165")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -2164,8 +2164,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f805379d-4e1e-52d7-8fd1-e89f6b978ddb")
-		(property "Reference" "#PWR166"
+		(uuid "970c2b5c-fa57-57ab-8ce7-3b1974aafae4")
+		(property "Reference" "#PWR097"
 			(at 116.84 52.07 0)
 			(effects
 				(font
@@ -2219,12 +2219,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3bde298b-1c54-5b64-95f4-3c4d80165157")
+			(uuid "1dc5f947-3588-5183-bb6f-c175c6df90d0")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
-					(reference "#PWR166")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -2348,8 +2348,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "afa1e3cd-6599-59b7-95f5-9ad2920c47f5")
-		(property "Reference" "#PWR167"
+		(uuid "7964d485-5a26-55c6-8d64-da0c6d59a963")
+		(property "Reference" "#PWR098"
 			(at 127 52.07 0)
 			(effects
 				(font
@@ -2403,12 +2403,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "5bb9c2a4-c5cb-537a-b34c-8176aef12a7a")
+			(uuid "0a1e0c1e-32ee-5220-a722-b80d55ab5ec2")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
-					(reference "#PWR167")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -2532,8 +2532,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5a0afa5e-d373-57e9-962e-e6555613f146")
-		(property "Reference" "#PWR168"
+		(uuid "045e4435-6769-5294-ab04-6865e21cf81e")
+		(property "Reference" "#PWR099"
 			(at 137.16 50.8 0)
 			(effects
 				(font
@@ -2587,12 +2587,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "78353a0c-62a2-5727-bfd5-f2e215314d97")
+			(uuid "e0040e70-b579-51be-905b-0ae698828dec")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
-					(reference "#PWR168")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -2716,8 +2716,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e75c86bc-c3ba-573d-8c99-642536819094")
-		(property "Reference" "#PWR169"
+		(uuid "de35fe23-8b2f-505c-ae9c-58ea24b50547")
+		(property "Reference" "#PWR100"
 			(at 147.32 50.8 0)
 			(effects
 				(font
@@ -2771,12 +2771,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a0efba6a-fe30-522a-be5c-c5e07e721844")
+			(uuid "f813e638-4819-5f7f-88e6-569b6c922475")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
-					(reference "#PWR169")
+					(reference "#PWR100")
 					(unit 1)
 				)
 			)
@@ -2900,8 +2900,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "4589387f-65f6-52ab-becd-c129208a4eab")
-		(property "Reference" "#PWR170"
+		(uuid "d077954c-a8e1-52f6-9bca-f50eb55f5a9d")
+		(property "Reference" "#PWR101"
 			(at 157.48 50.8 0)
 			(effects
 				(font
@@ -2955,12 +2955,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "ed3fbc48-aeaa-5de5-953c-f24f2b053130")
+			(uuid "c956335c-c6b4-5bfb-b991-229565daacd2")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
-					(reference "#PWR170")
+					(reference "#PWR101")
 					(unit 1)
 				)
 			)
@@ -3084,8 +3084,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "66b066d3-165b-5554-8ddd-4ef5c6610011")
-		(property "Reference" "#PWR171"
+		(uuid "06c5d8af-b197-58c2-9f88-9f7c80e004b9")
+		(property "Reference" "#PWR102"
 			(at 167.64 50.8 0)
 			(effects
 				(font
@@ -3139,12 +3139,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "0a18000f-1903-5e37-b07e-dd09b520d350")
+			(uuid "037cf82b-7756-5ad6-b7da-c5bd4f76e650")
 		)
 		(instances
 			(project "slic-wart"
 				(path "/9ef8b68c-092b-58bc-bf9c-830537b34764/cf2fe67f-2034-5356-a54e-a6dae9e1fbc2"
-					(reference "#PWR171")
+					(reference "#PWR102")
 					(unit 1)
 				)
 			)

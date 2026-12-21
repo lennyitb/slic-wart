@@ -1,7 +1,10 @@
-import json, sys
+import json, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import design
 prj = sys.argv[1]
+NAME = design.PROJECT
 d = json.load(open('/usr/share/kicad/template/kicad.kicad_pro'))
-d['meta']['filename'] = 'slic-wart.kicad_pro'
+d['meta']['filename'] = f'{NAME}.kicad_pro'
 def cls(name, clearance, track, via_d=0.6, via_dr=0.3, prio=0):
     return {"name": name, "clearance": clearance, "track_width": track, "via_diameter": via_d, "via_drill": via_dr,
             "uvia_diameter": 0.3, "uvia_drill": 0.1, "diff_pair_width": 0.2, "diff_pair_gap": 0.25, "diff_pair_via_gap": 0.25,
@@ -22,8 +25,8 @@ r.update({"min_clearance": 0.15, "min_track_width": 0.15, "min_via_diameter": 0.
           "min_copper_edge_clearance": 0.3, "min_hole_clearance": 0.25, "min_hole_to_hole": 0.25})
 d['board']['design_settings']['track_widths'] = [0.0, 0.2, 0.25, 0.4, 0.6, 1.0]
 d['board']['design_settings']['via_dimensions'] = [{"diameter": 0.0, "drill": 0.0}, {"diameter": 0.6, "drill": 0.3}]
-json.dump(d, open(f'{prj}/slic-wart.kicad_pro', 'w'), indent=2)
-open(f'{prj}/slic-wart.kicad_dru', 'w').write('''(version 1)
+json.dump(d, open(f'{prj}/{NAME}.kicad_pro', 'w'), indent=2)
+open(f'{prj}/{NAME}.kicad_dru', 'w').write('''(version 1)
 # Mains (AC_* nets) need creepage to everything low-voltage. 6 mm is the plan-doc figure for reinforced isolation at 120/240 VAC.
 (rule "Mains to low voltage"
   (condition "A.NetClass == 'Mains' && B.NetClass != 'Mains' && B.Type != 'Hole'")

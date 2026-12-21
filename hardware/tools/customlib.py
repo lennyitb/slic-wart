@@ -116,7 +116,7 @@ def write_footprints(d):
     s += rect('F.CrtYd', left - 0.75, top - 0.25, right + 0.75, bot + 0.75, 0.05)
     s += f'\t(fp_text user "ANTENNA" (at 0 {top + 2.5:.3f} 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))\n'
     kb = bot - 11.5; kt = bot - 30.0
-    s += ('\t(zone (net 0) (net_name "") (layers "F.Cu" "B.Cu") (name "RM2 RF keep-out") (hatch edge 0.5)\n'
+    s += ('\t(zone (net 0) (net_name "") (layers "*.Cu") (name "RM2 RF keep-out") (hatch edge 0.5)\n'
           '\t\t(connect_pads (clearance 0)) (min_thickness 0.25) (filled_areas_thickness no)\n'
           '\t\t(keepout (tracks not_allowed) (vias not_allowed) (pads not_allowed) (copperpour not_allowed) (footprints allowed))\n'
           '\t\t(placement (enabled no) (sheetname ""))\n'
