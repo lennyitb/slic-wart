@@ -17,8 +17,8 @@ Main board, locked: the board outline and its four corner notches, the four PM24
 prong-tab slots (J1, J2), and the J10 holes for the core card.
 
 Core card: the outline, J10 and the RM2 are locked. The RP2350 power section is copied exactly from Raspberry Pi's
-RP2350A minimal design (R4, MIT license) and locked. See "RP2350 power" below. In1 is solid GND and In2 is a solid 3V3
-plane.
+RP2350A minimal design (R4, MIT license) and grouped, not locked, so it moves as one piece (group "RP2350
+power"). See "RP2350 power" below. In1 is solid GND and In2 is a solid 3V3 plane.
 
 Placed but not routed: everything else, on both boards. DRC shows only unrouted connections, silkscreen overlaps, and a
 few pads that get one thermal spoke instead of two.
