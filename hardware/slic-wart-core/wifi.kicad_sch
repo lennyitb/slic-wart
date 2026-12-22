@@ -969,7 +969,7 @@
 		(at 48.26 50.8 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "e0ac6a62-2d69-5670-ab39-41d4fdead02a")
@@ -1645,6 +1645,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 71.12 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "05e065db-3c5c-5f87-a2f3-4824f3d67262")
 		)
@@ -1768,6 +1777,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 80.01 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25117"
 			(at 80.01 44.45 0)
 			(effects
 				(font
@@ -1901,6 +1919,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 91.44 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 91.44 41.91 0)
 			(effects
 				(font

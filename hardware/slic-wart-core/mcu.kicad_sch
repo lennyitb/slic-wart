@@ -3008,6 +3008,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C42411118"
+			(at 63.5 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "46"
 			(uuid "ab557d22-1cb1-5f62-bedf-44b79b516af4")
 		)
@@ -5373,6 +5382,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C97521"
+			(at 135.89 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "990af74e-b8e0-5487-b11a-290363f8e7cf")
 		)
@@ -5813,6 +5831,15 @@
 		)
 		(property "Description" "64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, SOIC-8 (SOP-8)"
 			(at 177.8 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C5333729"
+			(at 177.8 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6269,6 +6296,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C20625731"
+			(at 205.74 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7044d431-35f7-58c6-80a7-077d94714710")
 		)
@@ -6493,6 +6529,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C23733"
+			(at 228.6 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "88654e0d-d381-5e9d-bf50-10d430f115ed")
 		)
@@ -6677,6 +6722,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 238.76 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6a42bdb2-9af5-5e77-8823-8c6125d34391")
 		)
@@ -6800,6 +6854,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 248.92 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25105"
 			(at 248.92 41.91 0)
 			(effects
 				(font
@@ -6994,6 +7057,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C1548"
+			(at 260.35 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "aa97087a-e373-54c3-889e-84c4bb26c7d2")
 		)
@@ -7170,6 +7242,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 270.51 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 270.51 48.26 0)
 			(effects
 				(font
@@ -7364,6 +7445,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C1548"
+			(at 280.67 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "07c81340-1ecd-58ce-aa70-81bed992ef9d")
 		)
@@ -7548,6 +7638,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 292.1 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "2f735ee9-031c-544c-ab39-4ec9b7684698")
 		)
@@ -7673,6 +7772,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 302.26 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 302.26 41.91 0)
 			(effects
 				(font
@@ -7920,6 +8028,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 313.69 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "f2c21719-a243-5945-8c71-064d6576b745")
 		)
@@ -8151,6 +8268,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 325.12 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 325.12 41.91 0)
 			(effects
 				(font
@@ -8398,6 +8524,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 335.28 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "38b858d4-47aa-5518-be82-6e8482af52e9")
 		)
@@ -8629,6 +8764,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 346.71 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 346.71 41.91 0)
 			(effects
 				(font
@@ -8876,6 +9020,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 358.14 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "b65bdc58-407e-5c41-9733-4fb50f15dd65")
 		)
@@ -9107,6 +9260,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 369.57 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 369.57 41.91 0)
 			(effects
 				(font
@@ -9354,6 +9516,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 381 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "2b3f80b3-c87f-502c-b6ef-b3a1ed27a2d0")
 		)
@@ -9585,6 +9756,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 391.16 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 391.16 41.91 0)
 			(effects
 				(font
@@ -9832,6 +10012,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 24.13 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6587c60b-5e1c-56e9-9b8a-276676aaf2f9")
 		)
@@ -10063,6 +10252,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 35.56 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C82453"
 			(at 35.56 170.18 0)
 			(effects
 				(font
@@ -10310,6 +10508,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C82453"
+			(at 46.99 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "98c86d73-af6b-54ff-9b8d-3fd0bc1d45f8")
 		)
@@ -10541,6 +10748,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 58.42 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C19702"
 			(at 58.42 170.18 0)
 			(effects
 				(font
@@ -10788,6 +11004,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 68.58 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7a2d25a9-4870-5b18-911a-33b41fdbd040")
 		)
@@ -11027,6 +11252,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 80.01 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "93f371f7-2850-5197-b02b-5d7a64d06538")
 		)
@@ -11256,6 +11490,24 @@
 			)
 		)
 		(property "Description" "Inductor"
+			(at 91.44 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C42411119"
+			(at 91.44 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "FT Rotation Offset" "180"
 			(at 91.44 170.18 0)
 			(effects
 				(font
@@ -11624,6 +11876,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 110.49 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 110.49 170.18 0)
 			(effects
 				(font

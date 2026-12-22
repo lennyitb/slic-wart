@@ -1875,7 +1875,7 @@
 		(at 43.18 49.53 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "fe5e1028-4042-5c66-9fd7-d642e34a810a")
@@ -3842,6 +3842,24 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C231329"
+			(at 121.92 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "FT Rotation Offset" "90"
+			(at 121.92 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "53f4b7c4-d597-552c-a2af-3c9fc69b14c0")
 		)
@@ -4026,6 +4044,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C22808"
+			(at 143.51 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "70133947-90bb-5924-b73d-75b4c96f6e8e")
 		)
@@ -4110,7 +4137,7 @@
 		(at 167.64 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "adb1a9b3-c7ac-548b-a9ef-5f70a820e494")
@@ -4333,6 +4360,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 177.8 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 177.8 48.26 0)
 			(effects
 				(font

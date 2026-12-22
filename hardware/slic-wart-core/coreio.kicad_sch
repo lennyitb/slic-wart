@@ -1511,7 +1511,7 @@
 		(at 43.18 49.53 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "19344aa2-458a-56fe-989f-265d501efbbd")
@@ -3113,6 +3113,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 73.66 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C45783"
 			(at 73.66 41.91 0)
 			(effects
 				(font

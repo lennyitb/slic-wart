@@ -147,6 +147,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cf90e03f-3eae-4498-8ac9-9e139b6e9d3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/6c5f771c-df91-50dc-bc1f-d92099cab4b7")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -281,6 +293,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1ab6efb9-c461-4c07-828d-cf0868aa523d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/ee68c5d8-5cde-5f54-80e7-566eb80a8a33")
@@ -419,6 +443,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "23982410-ba9a-487b-8e9a-885ebb3f7a77")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/da1a609b-de18-5390-b4f2-08062e5d351e")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -551,6 +587,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C97521"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ecc0e5a1-7089-4a6c-855f-71fc47cd2c8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/ef063a16-3f77-596f-9b69-93ea6b42085f")
@@ -907,6 +955,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C19702"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "45849a38-9dee-4654-9824-3be38047c789")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/aa6ef287-4500-5a68-b5ea-3f06da4e8313")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -1049,6 +1109,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9685f823-d9d2-41f9-9b9c-ec81c76cd8aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/438bd50b-4893-5115-a2c3-c10189d816e4")
@@ -1197,6 +1269,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C25105"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "02cd241a-97f5-4257-9754-0c1b6c21e6d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/9f55c519-7075-554d-a1dd-fd278fca78a4")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -1329,6 +1413,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ed1d6530-bc5c-4b8a-9d16-0e97dc5467f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/d534a28f-047c-59c7-99cd-8f0ad651dafa")
@@ -1475,6 +1571,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "97ce601e-8797-40ec-98de-10e9f91ed08f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/248caf3b-fc5a-5b0c-bb0a-76c0f415f741")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -1617,6 +1725,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C5333729"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8276f81c-3035-4cc9-8e1a-df4ea0dbf15b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/fb5b9620-1472-524f-93f6-4d7314869d2f")
@@ -1973,6 +2093,29 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C42411119"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bfcbf37d-998a-4cb4-9ec9-f2dadbda1291")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "359d6ea2-9e77-450e-98d8-7e83a14dadb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/1f4a0aef-84e7-554b-9663-6501d2f4ae0f")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -2129,6 +2272,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d2623ec9-cf5b-4037-b86d-6849e5c58dae")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/b363e4b5-4294-5c47-a2ba-260e58f59a78")
@@ -2373,6 +2528,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C82453"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8c5d52fd-1cba-433b-be64-4e9d2243068a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/9def160b-56ce-5fd8-8834-ca020c31b1e0")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -2507,6 +2674,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "66de9fa8-be84-4905-b0c1-a3d5339ee4a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/c373917f-2bd3-5716-aca5-bb846b01e32f/7938e8d7-64b1-5793-9c97-c18edb543314")
@@ -2653,6 +2832,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d6d54487-0fa9-411a-8657-f850a54e8b3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/72e64ae2-76fc-5c4d-9d24-4d760afa5bd6")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -2797,6 +2988,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C45783"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b729fdd0-eb25-4d45-b7d5-199286364c4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/7263d0ae-9585-50c4-98a8-f6da3b845941/6e9b7fbc-5a58-571f-b6bc-b6c32a382984")
 		(sheetname "Main board connector")
 		(sheetfile "coreio.kicad_sch")
@@ -2938,6 +3141,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C20625731"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "22bbf507-657c-463d-b94f-371aed2e3ac8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/b0f9ffc9-8382-55b7-9a76-623771300ced")
@@ -3101,6 +3316,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C42411118"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4ad60e0a-6aed-4831-bd8f-ce8070985984")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/3c655bc5-fc60-52a0-9f6d-411292fede85")
@@ -4741,6 +4968,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "42ddee60-4443-4d53-acae-9992d4032128")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/fca4b044-3f1d-5612-8915-0873b967c4d5")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -4877,6 +5116,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a6973308-ef1d-4096-8cf1-0dd5f8072fee")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/184f3cda-0bd2-5a4e-8d39-c4be34c00a31")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -5009,6 +5260,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bf981cc8-986d-4abe-a454-309a7293d6e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/115aba35-f22b-58c4-b301-5032684aafb7")
@@ -5153,6 +5416,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8c908aae-2b75-4c91-97df-433c23bacf0e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/66407970-8626-5689-a4a1-99e5455593fd")
@@ -5303,7 +5578,7 @@
 		(path "/7263d0ae-9585-50c4-98a8-f6da3b845941/19344aa2-458a-56fe-989f-265d501efbbd")
 		(sheetname "Main board connector")
 		(sheetfile "coreio.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.81 0.81)
@@ -7358,6 +7633,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4b9f4f4c-ac6d-4ec7-ae9e-c22ce368b220")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/8cdbf178-1ede-553a-af6a-204876a71bf2")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -7492,6 +7779,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ec4876be-6fe1-43eb-a01b-1581c9f47d23")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/eb7bc891-7aac-55b0-9944-c4670869b622")
@@ -7630,6 +7929,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "111c3b42-92ff-4d97-a14d-c35ef82300bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/f5faebbf-8f4e-5929-9c24-12eb79158040")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -7764,6 +8075,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "161a906a-52ff-4195-b961-b3b02b4c1a83")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/a6abfc2f-dd96-5c33-96ab-36aa9de5b1ef")
@@ -7903,7 +8226,7 @@
 		(path "/c373917f-2bd3-5716-aca5-bb846b01e32f/e0ac6a62-2d69-5670-ab39-41d4fdead02a")
 		(sheetname "WiFi")
 		(sheetfile "wifi.kicad_sch")
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -7.37 8.37)
@@ -8292,6 +8615,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C1548"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7e9ae254-a1d1-446f-bbc9-ab883ae9e42f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/6edbc9f8-1eec-50b8-9145-55159b5eb149")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -8540,6 +8875,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6c37402e-31f7-4deb-967f-6829e648ebd7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/c373917f-2bd3-5716-aca5-bb846b01e32f/f76eafc5-f3f5-554e-96fd-c66826410624")
@@ -8830,6 +9177,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C1548"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "56ba56c4-dbd1-4c44-87af-0d3268d50d2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/4ed06ff8-af13-55ed-8c1e-3758ed54d9a9")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -8976,6 +9335,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C23733"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c021d4b1-e341-40a6-80f8-53a737efe9b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/88fdee0e-98e0-5836-b520-e4b97bbf7283")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -9112,6 +9483,18 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C82453"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "28a6b867-d834-42cc-807c-53ab5a604828")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c2b69d0-1024-5506-9756-10f2eccebb8f/ae9d499f-e832-5cfa-8097-df52eb46b80a")
 		(sheetname "MCU")
 		(sheetfile "mcu.kicad_sch")
@@ -9246,6 +9629,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C25117"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ddcda9b6-1b10-4a9e-a246-970b40900b14")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/c373917f-2bd3-5716-aca5-bb846b01e32f/37f3e2fc-e970-5502-9f6f-a3bb15176861")

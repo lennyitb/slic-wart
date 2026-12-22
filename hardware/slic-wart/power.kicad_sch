@@ -2505,6 +2505,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C780769"
+			(at 40.64 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "41c5d26b-73a7-5986-8b90-7e57aeea1479")
 		)
@@ -2941,7 +2950,7 @@
 		(at 95.25 34.29 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "c83b859d-027b-5992-82dc-695010bbb9f4")
@@ -3297,6 +3306,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 121.92 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "0979e0c6-1636-57f1-9b9b-fdf5a6777af0")
 		)
@@ -3381,7 +3399,7 @@
 		(at 133.35 45.72 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "2c814afc-c81b-54fa-b0fe-ef5e34c1eb50")
@@ -3493,7 +3511,7 @@
 		(at 133.35 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "8460fc4d-cc73-5864-bc03-a3dcb44a5998")
@@ -3624,7 +3642,7 @@
 		(at 144.78 41.91 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "5df463e3-cc17-5e7f-98d6-2d1564804a81")
@@ -3910,6 +3928,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 156.21 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "24477126-b042-54fd-a36c-543eff5b3f3b")
 		)
@@ -4094,6 +4121,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 166.37 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "dc68252c-5d90-58f5-832e-8f5253963c41")
 		)
@@ -4231,7 +4267,7 @@
 		(at 175.26 44.45 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "d2ba98db-0b78-5dc3-8f0f-b6b52a489056")
@@ -4403,6 +4439,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 186.69 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 186.69 41.91 0)
 			(effects
 				(font
@@ -4650,6 +4695,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 198.12 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "72a99e3a-d375-5a6b-a8dd-cb6793825cfa")
 		)
@@ -4881,6 +4935,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 208.28 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C45783"
 			(at 208.28 41.91 0)
 			(effects
 				(font
@@ -5128,6 +5191,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C45783"
+			(at 219.71 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "22d3405d-254d-5ba5-8010-7097cddd91a1")
 		)
@@ -5365,6 +5437,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C48427"
+			(at 229.87 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "ad3b21c7-5596-54a4-bcf6-d298bbeea448")
 		)
@@ -5502,7 +5583,7 @@
 		(at 254 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "cc7a87a5-df56-525c-a235-74f1c9035a31")
@@ -5607,7 +5688,7 @@
 		(at 278.13 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "f55b6189-d1f3-52d3-9e63-0b7df0440535")
