@@ -82,7 +82,7 @@ the J10 header) go in by hand or by wave.
   that section (the 1V1 and 3V3 rings under the chip, the LX and 1V1 regulator pours, the regulator GND pour), with
   the reference's widths, via sizes (0.6/0.25 mm), pad clearances and thermal settings.
 - The reference has every part on its top side. Here every part is on B, so the whole section is mirrored onto B (its
-  top copper is our B, its bottom copper is our F) and rotated 270 degrees. Nothing moves relative to anything else.
+  top copper is our B, its bottom copper is our F) and rotated 90 degrees. Nothing moves relative to anything else.
 - Part mapping: RPi C6/C7/C9 -> C21/C22/C23 (4.7 uF), R3 -> R10 (33R), L1 -> L1, C8/C10/C11 -> C18/C19/C20 (1V1),
   C12 to C18 -> C10 to C16 (3V3). The parts follow the reference BOM (Murata GRM155R71E104KE14D,
   GRM155R60J475ME47D, Yageo RC0402FR-0733RL, Abracon AOTA-B201610S3R3-101-T).
@@ -91,7 +91,7 @@ the J10 header) go in by hand or by wave.
   from an LDO on the same layer.
 - The core card's rules allow 0.12 mm clearance and 0.25 mm drills, because the reference's 4.7 uF footprint sets
   0.125 mm on its own pads and its vias are 0.25 mm drills.
-- The crystal (Y1, R11, C25, C26) is not copied. It sits beside XIN/XOUT on the chip's left side.
+- The crystal (Y1, R11, C25, C26) is not copied. It sits beside XIN/XOUT on the chip's right side (KiCad's default view).
 
 ### Header
 
