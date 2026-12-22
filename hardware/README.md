@@ -50,9 +50,13 @@ the J10 header) go in by hand or by wave.
   `AC_` prefix on any new mains net. The GND pours stop at x = +15.5 mm from the board center
   next to the HLK's AC pins and at +19.5 mm past |z| = 11.5 mm, except around C1, where they reach x = +24.5 mm below z = -17 mm. The 6 mm rule, not
   the pour edge, is the real limit.
-- Fuse: a 5x20 mm glass slow-blow (T1A 250 VAC, for example Bel 5ST 1-R) in two Bel FC-203-22 PCB clips, lying across
+- Fuse: a 5x20 mm glass slow-blow (T2A 250 VAC, for example Bel 0652C2000-11) in two Bel FC-203-22 PCB clips, lying across
   the board between the HLK and the blades. The HLK sits 3.5 mm closer to the jacks than before to make room.
   The unfused clip (AC_A) is the one next to its own blade (J1).
+- Inrush: RT1, a 5D-9 NTC thermistor (5 ohm, 11 mm disc), sits between the blades in series with the HLK's AC_B input
+  (net AC_B_L). The varistor RV1 stays ahead of it. RT1 runs hot, so keep it clear of the case and wiring.
+- Jacks: J3 is a Pulse J0011D01BNL and J4 a TE 5555165-1. Both replace Amphenol parts that are out of production.
+  Do not swap J3 for the J0011D21BNL: its side springs would hit the case post.
 - Bring-up: bench 5 V on TP3 and TP4. SWD is the TC2030 footprint J6 on the main board's back side, wired to the
   RP2350 through J10. UART0 is on test pads TP1/TP2 on the core card.
 
@@ -172,8 +176,7 @@ footprint if you want to swap.
 
 - The right-angle header's tail offsets (see "Core card").
 - HLK-10M05 height against the case (25.9 mm on the top side; resellers list the module at 21.8 mm) and its creepage to the prong tabs.
-- The RJ45 LED pins. On the RJMG1BD3B8K1ANR symbol, L1 and L4 are anodes tied to 3V3. L2 sinks into the W5500 and
-  L3 sinks to GND. Check which color is which.
+- The RJ45 LEDs, per Pulse's drawing: L1/L2 is yellow (Ethernet activity), L3/L4 is green (on whenever 3V3 is up).
 - The RJ11 protection is for phones inside the building only, not for wiring that runs outdoors.
 - The microSD card positions above come from Hirose's catalog dimensions. Check them against the current drawing before
   cutting the case.

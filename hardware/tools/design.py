@@ -29,9 +29,10 @@ def FLAG(sheet, net):
 S = 'power'
 P('J1', 'Connector_Generic:Conn_01x01', 'Prong A', 'slic-wart:PM2414_Blade_Tab', S, {'1': 'AC_A'}, desc='PM2414 blade solder tab (plated slot)')
 P('J2', 'Connector_Generic:Conn_01x01', 'Prong B', 'slic-wart:PM2414_Blade_Tab', S, {'1': 'AC_B'}, desc='PM2414 blade solder tab (plated slot)')
-P('F1', 'Device:Fuse', 'T1A 250VAC 5x20 slow-blow glass (Bel 5ST 1-R), Bel FC-203-22 clips', 'Fuse:Fuseholder_Clip-5x20mm_Bel_FC-203-22_Lateral_P17.80x5.00mm_D1.17mm_Horizontal', S, {'1': 'AC_A', '2': 'AC_A_F'})
+P('F1', 'Device:Fuse', 'T2A 250VAC 5x20 slow-blow glass (Bel 0652C2000-11), Bel FC-203-22 clips', 'Fuse:Fuseholder_Clip-5x20mm_Bel_FC-203-22_Lateral_P17.80x5.00mm_D1.17mm_Horizontal', S, {'1': 'AC_A', '2': 'AC_A_F'})
 P('RV1', 'Device:Varistor', '07D431K (275VAC)', 'Varistor:RV_Disc_D7mm_W3.4mm_P5mm', S, {'1': 'AC_A_F', '2': 'AC_B'})
-P('PS1', 'Converter_ACDC:HLK-10M05', 'HLK-10M05', 'Converter_ACDC:Converter_ACDC_Hi-Link_HLK-10Mxx', S, {'1': 'AC_A_F', '2': 'AC_B', '4': '+5V', '3': 'GND'})
+P('PS1', 'Converter_ACDC:HLK-10M05', 'HLK-10M05', 'Converter_ACDC:Converter_ACDC_Hi-Link_HLK-10Mxx', S, {'1': 'AC_A_F', '2': 'AC_B_L', '4': '+5V', '3': 'GND'})
+P('RT1', 'Device:Thermistor_NTC', '5D-9 inrush NTC (5R, 3A)', 'slic-wart:NTC_Disc_D11mm_W5.5mm_P7.5mm', S, {'1': 'AC_B', '2': 'AC_B_L'})
 P('C1', 'Device:C_Polarized', '470uF 10V', 'Capacitor_THT:CP_Radial_D8.0mm_P3.50mm', S, {'1': '+5V', '2': 'GND'})
 C('C2', '100nF', '+5V', 'GND', S)
 P('TP3', 'Connector:TestPoint', 'Bench +5V', 'TestPoint:TestPoint_Pad_2.0x2.0mm', S, {'1': '+5V'}, desc='Bring-up: feed 5 V here with PS1 unplugged from mains')
@@ -45,7 +46,7 @@ C('C5', '22uF', '+3V3', 'GND', S, fp=C0805)
 C('C6', '22uF', '+3V3', 'GND', S, fp=C0805)
 R('R3', '10k', '+5V', 'VSENSE_5V', S)
 R('R4', '10k', 'VSENSE_5V', 'GND', S)
-for n in ['+3V3', 'AC_A_F', 'AC_B']:
+for n in ['+3V3', 'AC_A_F', 'AC_B_L']:
     FLAG(S, n)
 
 # ---------------- MCU ----------------
@@ -125,7 +126,7 @@ C('C42', '6.8nF', 'ETH_RXN', 'ETH_RDN', S)
 R('R24', '49.9R 1%', 'ETH_RXP', 'ETH_RXCT', S)
 R('R25', '49.9R 1%', 'ETH_RXN', 'ETH_RXCT', S)
 C('C43', '10nF', 'ETH_RXCT', 'GND', S)
-P('J3', 'Connector:RJ45_Amphenol_RJMG1BD3B8K1ANR', 'RJMG1BD3B8K1ANR (MagJack)', 'Connector_RJ:RJ45_Amphenol_RJMG1BD3B8K1ANR', S,
+P('J3', 'Connector:RJ45_Amphenol_RJMG1BD3B8K1ANR', 'J0011D01BNL (Pulse MagJack)', 'slic-wart:RJ45_Pulse_J0011D01BNL_Horizontal', S,
   {'R1': 'ETH_TXP', 'R2': 'ETH_TXN', 'R4': '+3.3VA', 'R3': 'ETH_RDP', 'R6': 'ETH_RDN', 'R5': 'ETH_RXCT', 'R8': 'GND', 'SH': 'GND',
    'L1': '+3V3', 'L2': 'ETH_LED_Y', 'L4': '+3V3', 'L3': 'ETH_LED_G'})
 R('R26', '330R', 'ETH_LED_Y', 'ETH_ACTLED', S)
@@ -169,7 +170,7 @@ P('D2', 'Device:D_Zener', 'P6SMB82A (82 V unidirectional TVS)', 'Diode_SMD:D_SMB
 R('R37', '39k 1%', 'LINE_TIP', 'LINE_RING', S, fp='Resistor_SMD:R_1206_3216Metric')   # DC bias for on-hook transmission (caller ID); 1206 for the power while ringing
 C('C55', '47uF', '+5V', 'GND', S, fp='Capacitor_SMD:C_1206_3216Metric')
 C('C56', '100nF', '+5V', 'GND', S)
-P('J4', 'Connector:RJ12', 'RJ11 (6P4C)', 'Connector_RJ:RJ12_Amphenol_54601-x06_Horizontal', S,
+P('J4', 'Connector:RJ12', '5555165-1 (TE RJ11 jack, 6P6C)', 'slic-wart:RJ25_TE_5555165-1_Horizontal', S,
   {'3': 'LINE_RING', '4': 'LINE_TIP', '1': None, '2': None, '5': None, '6': None})
 
 # ---------------- Storage ----------------

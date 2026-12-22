@@ -3649,7 +3649,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "RJ11 (6P4C)"
+		(property "Value" "5555165-1 (TE RJ11 jack, 6P6C)"
 			(at 271.78 29.21 0)
 			(effects
 				(font
@@ -3658,7 +3658,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_RJ:RJ12_Amphenol_54601-x06_Horizontal"
+		(property "Footprint" "slic-wart:RJ25_TE_5555165-1_Horizontal"
 			(at 269.24 40.005 90)
 			(effects
 				(font
@@ -3667,7 +3667,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/cc6d508df0c2b82dff5b27fde40047c8.pdf"
 			(at 269.24 40.005 90)
 			(effects
 				(font
