@@ -58,9 +58,12 @@ the J10 header) go in by hand or by wave.
 
 ## Core card
 
-- 46.5 x 24.5 mm, 4 layers (F, In1 GND, In2 3V3, B), 1.6 mm. It stands at z = -20.6 mm, from x = -28.75 to +17.75 mm
+- 46.5 x 25.3 mm, 4 layers (F, In1 GND, In2 3V3, B), 1.6 mm. It stands at z = -20.6 mm, from x = -28.75 to +17.75 mm
   (main-board coordinates, origin at the board center). Its top edge is about 1 mm below the inside of the case front,
   counting 0.4 mm of header body under the card. Check this on the first build before closing the case.
+- The bottom edge is 0.8 mm lower than the generator scripts draw it, so tracks from J10's even pins can run out below the
+  header. With the XKB X1321WR-2x16J-C40D18 header the card then sits about 0.25 mm above the main board. The RM2, the
+  header and the card's top edge did not move.
 - All parts are on the B side (faces the HLK): RP2350A, its regulator and decoupling, RM2, flash (W25Q128JVSIQ), PSRAM,
   12 MHz crystal and the header body. The F side is bare GND pour.
 - There are no BOOTSEL or RUN buttons. BOOTSEL is test pad TP5 (short it to GND at power-up). RUN comes out on J10 and
