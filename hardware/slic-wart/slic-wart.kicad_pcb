@@ -19310,8 +19310,8 @@
 			)
 		)
 	)
-	(gr_text "slic-wart rev A"
-		(at 130 78.5 0)
+	(gr_text "slic-wart rev A\nLenny Phelan"
+		(at 190.2 86.4 0)
 		(layer "B.SilkS")
 		(uuid "feb9b728-1248-4a66-a980-adae14399bec")
 		(effects
