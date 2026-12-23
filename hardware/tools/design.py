@@ -165,7 +165,7 @@ C('C52', '10nF', 'AUD_F2', 'SLIC_VIN', S)
 C('C53', '10nF 250V', 'LINE_TIP', 'GND', S, fp=C0805)
 C('C54', '10nF 250V', 'LINE_RING', 'GND', S, fp=C0805)
 # Line protection from the Ag1171 datasheet (section 4.2, figure 4): a bridge steers either wire into one 82 V clamp.
-P('D1', 'Diode_Bridge:MB4S', 'MB4S', 'Package_TO_SOT_SMD:TO-269AA', S, {'1': 'LINE_TIP', '2': 'LINE_RING', '3': 'LINE_CLAMP', '4': 'GND'})
+P('D1', 'Diode_Bridge:MB4S', 'MB10S', 'Package_TO_SOT_SMD:TO-269AA', S, {'1': 'LINE_TIP', '2': 'LINE_RING', '3': 'LINE_CLAMP', '4': 'GND'})
 P('D2', 'Device:D_Zener', 'P6SMB82A (82 V unidirectional TVS)', 'Diode_SMD:D_SMB', S, {'1': 'LINE_CLAMP', '2': 'GND'})
 R('R37', '39k 1%', 'LINE_TIP', 'LINE_RING', S, fp='Resistor_SMD:R_1206_3216Metric')   # DC bias for on-hook transmission (caller ID); 1206 for the power while ringing
 C('C55', '47uF', '+5V', 'GND', S, fp='Capacitor_SMD:C_1206_3216Metric')

@@ -40,7 +40,7 @@ the J10 header) go in by hand or by wave.
   x = -11.5 mm. The card goes in through a slot you cut in the side wall. The wall is about 3.4 mm thick there. Measured
   against the outer face, the card's end sits about 2.9 mm inside when locked, 3.7 mm inside when pushed to release, and
   1.1 mm outside when ejected. So the slot also needs a fingertip-sized scoop in the wall.
-- RJ11 line protection is the circuit from the Ag1171 datasheet (section 4.2, figure 4): D1 (MB4S bridge) steers either
+- RJ11 line protection is the circuit from the Ag1171 datasheet (section 4.2, figure 4): D1 (MB10S bridge) steers either
   wire into D2 (P6SMB82A, an 82 V clamp). R37 (39k across tip and ring) lets the SLIC send audio while on hook, which
   caller ID needs. It adds about 18 mA of idle current.
 - Ag1171 supply caps C55 and C56 sit at pins 12 and 13, and D4 sits at pin 14 (PD), which the datasheet calls a

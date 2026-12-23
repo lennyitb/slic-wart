@@ -3,17 +3,18 @@
 
   python3 partnumbers.py sch            # any Python
   <KiCad's python3> partnumbers.py pcb  # needs pcbnew
+  python3 partnumbers.py bom            # after every Fabrication Toolkit run: merges BOM lines that share a number
 
 It only adds or updates the hidden "LCSC" and "FT Rotation Offset" fields and the assembly attributes, so it is safe to run on routed boards. Close the
 boards in KiCad first. The Fabrication Toolkit plugin reads the "LCSC" field for the "LCSC Part #" column of its BOM.
 """
-import os, re, sys
+import csv, os, re, sys
 
 HW = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 
 # (value, footprint name) -> LCSC number, for the parts JLCPCB assembles.
-# Give each BOM line its own number. JLCPCB silently unticks every line of a number that appears on two lines, and the plugin
-# makes one line per (value, footprint, number), so the same capacitor on two footprint names would be left off the board.
+# JLCPCB silently unticks every line of a number that appears on two BOM lines, and the plugin makes one line per (value,
+# footprint, number). So give each line its own number, or run the "bom" step, which C21/C22 and C23 on the core need.
 SMD = {
     # core card
     ('RP2350A', 'rpi_rp2350a_vias'): 'C42411118',
@@ -22,8 +23,8 @@ SMD = {
     ('W25Q128JVSIQ', 'SOIC-8_5.3x5.3mm_P1.27mm'): 'C97521',
     ('APS6404L-3SQR-SN (optional PSRAM)', 'SOIC-8_3.9x4.9mm_P1.27mm'): 'C5333729',
     ('100nF', 'generic_capc1005x50'): 'C1525',         # Samsung CL05B104KO5NNNC
-    ('4.7uF', 'generic_capc1005x50'): 'C23733',        # Samsung CL05A475MP5NRNC, 10 V (VREG_AVDD filter only)
-    ('4.7uF', 'generic_capc1005x50_wide'): 'C82453',   # Murata GRM155R60J475ME47D, as in the Raspberry Pi reference
+    ('4.7uF', 'generic_capc1005x50'): 'C23733',        # Samsung CL05A475MP5NRNC, 10 V X5R, a JLCPCB basic part
+    ('4.7uF', 'generic_capc1005x50_wide'): 'C23733',
     ('33R', 'generic_resc1005x35'): 'C25105',
     ('100nF', 'C_0402_1005Metric'): 'C307331',          # Samsung CL05B104KB54PNC, 50 V
     ('15pF', 'C_0402_1005Metric'): 'C1548',
@@ -40,7 +41,7 @@ SMD = {
     ('4.7uH', 'L_Cenker_CKCS4020'): 'C48427',          # Sunlord SWPA4020S4R7MT; the Cenker part is nearly out of stock
     ('74AHCT1G125', 'SOT-23-5'): 'C7484',              # TI SN74AHCT1G125DBVR
     ('BAT54W', 'SOT-323_SC-70'): 'C7507576',           # Nexperia BAT54W-QF
-    ('MB4S', 'TO-269AA'): 'C151727',                   # MCC MB4S-TP
+    ('MB10S', 'TO-269AA'): 'C2488',                    # MB10S-50MIL, a JLCPCB basic part
     ('P6SMB82A (82 V unidirectional TVS)', 'D_SMB'): 'C1973215',   # Littelfuse
     ('25MHz', 'Crystal_SMD_3225-4Pin_3.2x2.5mm'): 'C70593',        # YXC X322525MRB4SI, 18 pF, 10 ppm
     ('microSD push-push (Hirose DM3AT-SF-PEJM5)', 'microSD_HC_Hirose_DM3AT-SF-PEJM5'): 'C114218',
@@ -69,7 +70,7 @@ SMD = {
 }
 # Extra degrees for the Fabrication Toolkit's placement file ("FT Rotation Offset" field), checked in JLCPCB's placement preview:
 # its marker dot, or the leads, must match the silkscreen and pads. L1's direction matters to the RP2350 regulator.
-ROTATE = {('slic-wart-core', 'L1'): '180', ('slic-wart', 'D4'): '180', ('slic-wart', 'SW3'): '90'}
+ROTATE = {('slic-wart-core', 'L1'): '180', ('slic-wart', 'D1'): '180', ('slic-wart', 'D4'): '180', ('slic-wart', 'SW3'): '90'}
 
 # Fitted by hand, so left out of the assembly BOM and placement file
 BY_HAND = {'slic-wart': ['C1', 'F1', 'J1', 'J2', 'J3', 'J4', 'J8', 'J10', 'PS1', 'RT1', 'RV1', 'U7'],
@@ -142,9 +143,29 @@ def do_pcb(project, path):
     pcbnew.SaveBoard(path, b)
 
 
+def do_bom(path):
+    with open(path, encoding='utf-8-sig', newline='') as f:
+        head, *rows = csv.reader(f)
+    out = {}
+    for r in rows:
+        key = r[4] or r[0]
+        if key in out:
+            if out[key][3] != r[3]:
+                sys.exit('%s: %s is used for both %s and %s' % (path, key, out[key][3], r[3]))
+            out[key][0] += ', ' + r[0]
+            out[key][2] = str(int(out[key][2]) + int(r[2]))
+            print('  merged', r[0], 'into', out[key][0])
+        else:
+            out[key] = r
+    with open(path, 'w', encoding='utf-8-sig', newline='') as f:
+        csv.writer(f).writerows([head, *out.values()])
+
+
 for project in BY_HAND:
     d = os.path.join(HW, project)
-    if sys.argv[1] == 'sch':
+    if sys.argv[1] == 'bom':
+        do_bom(os.path.join(d, 'production', 'bom.csv'))
+    elif sys.argv[1] == 'sch':
         for n in sorted(os.listdir(d)):
             if n.endswith('.kicad_sch'):
                 do_sch(project, os.path.join(d, n))

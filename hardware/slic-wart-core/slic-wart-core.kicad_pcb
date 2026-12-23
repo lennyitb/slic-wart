@@ -2113,6 +2113,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2528,7 +2529,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C82453"
+		(property "LCSC" "C23733"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9483,7 +9484,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C82453"
+		(property "LCSC" "C23733"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)

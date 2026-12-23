@@ -6950,7 +6950,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "MB4S"
+		(property "Value" "MB10S"
 			(at 0 -3.5 90)
 			(layer "B.Fab")
 			(uuid "b2c2565c-53b7-40f7-aae5-0eaab281da6b")
@@ -6990,7 +6990,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C151727"
+		(property "LCSC" "C2488"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -6999,6 +6999,17 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "189888fa-6166-461a-b2bc-ffc440c42c5a")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -14518,6 +14529,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16291,6 +16303,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)

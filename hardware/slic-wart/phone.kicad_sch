@@ -3410,7 +3410,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MB4S"
+		(property "Value" "MB10S"
 			(at 233.68 48.26 0)
 			(effects
 				(font
@@ -3447,7 +3447,16 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C151727"
+		(property "LCSC" "C2488"
+			(at 231.14 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "FT Rotation Offset" "180"
 			(at 231.14 53.34 0)
 			(effects
 				(font
