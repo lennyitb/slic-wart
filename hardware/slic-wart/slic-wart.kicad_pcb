@@ -7010,6 +7010,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -22674,28 +22675,20 @@
 		(uuid "21095317-3993-4729-9fe2-6e811a5f098c")
 	)
 	(segment
-		(start 184.745 100)
-		(end 179.945 95.2)
+		(start 175.5 100)
+		(end 187.15 100)
 		(width 1)
 		(layer "F.Cu")
 		(net "AC_B_L")
-		(uuid "1a1cc10b-cedb-4b8a-990a-af0ef570c85f")
+		(uuid "6c7bf2d9-d993-4863-84fd-5fa6359dcb47")
 	)
 	(segment
-		(start 187.15 100)
-		(end 184.745 100)
+		(start 170.7 95.2)
+		(end 175.5 100)
 		(width 1)
 		(layer "F.Cu")
 		(net "AC_B_L")
-		(uuid "c395f8b3-e5e1-413d-a6f6-766e73fa6d7f")
-	)
-	(segment
-		(start 179.945 95.2)
-		(end 170.7 95.2)
-		(width 1)
-		(layer "F.Cu")
-		(net "AC_B_L")
-		(uuid "fb632c11-53c5-4a4b-9f30-9b4bacf52940")
+		(uuid "dd5d9927-3369-443f-9183-845f967691fb")
 	)
 	(segment
 		(start 147 84.5)
