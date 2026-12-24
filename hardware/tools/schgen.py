@@ -14,8 +14,19 @@ def U(*k):
 ROOT_UUID = U('root') if design.BOARD == 'main' else U('root', design.BOARD)
 SHEET_UUID = {s: U('sheet', s) for s, _, _ in design.SHEETS}  # sheet keys are unique across both boards
 
+# Symbols already embedded in the project's sheets. They win over the installed KiCad library, so a newer KiCad
+# doesn't redraw parts that this design already uses.
+EMBEDDED = {}
+for f in sorted(os.listdir(OUT)):
+    if f.endswith('.kicad_sch'):
+        for s in find(find1(parse(open(f'{OUT}/{f}').read())[0], 'lib_symbols'), 'symbol'):
+            EMBEDDED.setdefault(s[1], s)
+
 def lib_symbol(lib_id):
     lib, name = lib_id.split(':')
+    if lib_id in EMBEDDED:
+        sym = copy.deepcopy(EMBEDDED[lib_id]); sym[1] = name
+        return sym
     path = f'{OUT}/slic-wart.kicad_sym' if lib == 'slic-wart' else f'{LIBDIR}/{lib}.kicad_sym'
     return get_symbol(path, name)
 
@@ -80,9 +91,11 @@ def place_part(sh, part, X, Y, inst_path):
         elif name == 'Value': val = part['value']
         elif name == 'Footprint': val = part['fp']
         at = find1(p, 'at')
-        eff = find1(p, 'effects')
+        eff = copy.deepcopy(find1(p, 'effects'))
+        if find1(p, 'hide') and eff and not find1(eff, 'hide'):   # KiCad 10 libraries hide the property, not its effects
+            eff.append([Sym('hide'), Sym('yes')])
         np = [Sym('property'), name, val, [Sym('at'), fmt(X + float(at[1])), fmt(Y - float(at[2])), float(at[3]) if len(at) > 3 else 0]]
-        if eff: np.append(copy.deepcopy(eff))
+        if eff: np.append(eff)
         props.append(np)
     if part.get('desc'):
         props.append([Sym('property'), 'Notes', part['desc'], [Sym('at'), X, Y, 0], [Sym('effects'), [Sym('font'), [Sym('size'), 1.27, 1.27]], [Sym('hide'), Sym('yes')]]])
@@ -266,7 +279,8 @@ def main():
                  '- Board outline, the four PCB-boss mounting holes and the two prong-tab slots are measured from the Polycase PM2414T02XWT STEP and locked in the layout.\n'
                  '- Mains side (J1, J2, F1, RV1, PS1 input) keeps 6 mm from all low-voltage copper (custom DRC rule).\n'
                  '- The RP2350, flash, PSRAM and RM2 live on the core card (project slic-wart-core), which stands up on the top side and plugs in at J10.\n'
-                 '- W5500 uses SPI0 on GPIO16-21, as on the WIZnet W5500-EVB-Pico2. microSD uses GPIO10-15 (SPI1, or 4-bit SDIO via PIO).')
+                 '- W5500 uses SPI0 on GPIO16-21, as on the WIZnet W5500-EVB-Pico2. microSD uses SPI1 on GPIO10-12 with chip select on GPIO15.\n'
+                 '- The ES8311 audio codec uses GPIO7, 13, 14 and 22 (I2S via PIO) and GPIO26/27 (I2C1). J10 names on the core card still say SD_D1, SD_D2, SD_DET, AUDIO_PWM, AUDIO_IN, VSENSE_5V.')
     else:
         notes = ('Core card notes:\n'
                  '- 4-layer card that stands on edge on the main board top side; J10 is a right-angle 2x16 1.27 mm header whose tails solder into the main board.\n'

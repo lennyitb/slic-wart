@@ -53,12 +53,50 @@ def write_symbols(path):
         pin('power_in', 2.54, 12.7, 270, 'VDDIO', '14'),
         pin('power_in', 0, -12.7, 90, 'GND', '1'),
     ] + [pin('passive', 0, -12.7, 90, 'GND', n, hide=True) for n in ['4', '7', '11', '15', '21']]
+    es = [
+        pin('input', -12.7, 10.16, 0, 'SCLK', '6'),
+        pin('bidirectional', -12.7, 7.62, 0, 'LRCK', '8'),
+        pin('input', -12.7, 5.08, 0, 'DSDIN', '9'),
+        pin('output', -12.7, 2.54, 0, 'ASDOUT', '7'),
+        pin('input', -12.7, 0, 0, 'MCLK', '2'),
+        pin('input', -12.7, -5.08, 0, 'CCLK', '1'),
+        pin('bidirectional', -12.7, -7.62, 0, 'CDATA', '19'),
+        pin('input', -12.7, -10.16, 0, 'CE', '20'),
+        pin('output', 12.7, 10.16, 180, 'OUTP', '12'),
+        pin('output', 12.7, 7.62, 180, 'OUTN', '13'),
+        pin('input', 12.7, 2.54, 180, 'MIC1P', '18'),
+        pin('input', 12.7, 0, 180, 'MIC1N', '17'),
+        pin('passive', 12.7, -5.08, 180, 'DACVREF', '14'),
+        pin('passive', 12.7, -7.62, 180, 'ADCVREF', '15'),
+        pin('passive', 12.7, -10.16, 180, 'VMID', '16'),
+        pin('power_in', -5.08, 15.24, 270, 'PVDD', '3'),
+        pin('power_in', 0, 15.24, 270, 'DVDD', '4'),
+        pin('power_in', 5.08, 15.24, 270, 'AVDD', '11'),
+        pin('power_in', -5.08, -15.24, 90, 'DGND', '5'),
+        pin('power_in', 0, -15.24, 90, 'AGND', '10'),
+        pin('passive', 5.08, -15.24, 90, 'EP', '21'),
+    ]
+    op = [
+        pin('input', -12.7, 5.08, 0, 'A+', '3'),
+        pin('input', -12.7, 2.54, 0, 'A-', '2'),
+        pin('output', 12.7, 5.08, 180, 'A OUT', '1'),
+        pin('input', -12.7, -2.54, 0, 'B+', '5'),
+        pin('input', -12.7, -5.08, 0, 'B-', '6'),
+        pin('output', 12.7, -5.08, 180, 'B OUT', '7'),
+        pin('power_in', 0, 10.16, 270, 'V+', '8'),
+        pin('power_in', 0, -10.16, 90, 'V-', '4'),
+    ]
     out = '(kicad_symbol_lib\n\t(version 20241209)\n\t(generator "slic-wart-gen")\n\t(generator_version "9.0")\n'
     out += symbol('Ag1171', 'U', 'Ag1171', 'slic-wart:Silvertel_Ag1171_SIL14',
                   'https://silvertel.com/images/datasheets/Ag1171-datasheet-Low-cost-ringing-SLIC-with-single-supply.pdf',
                   'Silvertel Ag1171 SLIC module, 3.3-5 V single supply, ringing generator, 14-pin SIL', 10.16, 10.16, ag)
     out += symbol('RM2', 'U', 'RM2', 'slic-wart:RPi_RM2', 'https://datasheets.raspberrypi.com/rm2/rm2-datasheet.pdf',
                   'Raspberry Pi Radio Module 2 (CYW43439 WiFi + BT), 21-pad castellated', 10.16, 10.16, rm)
+    out += symbol('ES8311', 'U', 'ES8311', 'Package_DFN_QFN:QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm',
+                  'https://www.lcsc.com/datasheet/C962342.pdf',
+                  'Everest ES8311 mono 24-bit audio codec, I2S and I2C, QFN-20', 10.16, 12.7, es)
+    out += symbol('TLV9062_Dual', 'U', 'TLV9062', 'Package_SO:VSSOP-8_3x3mm_P0.65mm', 'https://www.ti.com/lit/ds/symlink/tlv9062.pdf',
+                  'TI TLV9062 dual 10 MHz rail-to-rail op-amp, both halves in one box, VSSOP-8', 10.16, 7.62, op)
     out += ')\n'
     open(path, 'w').write(out)
 
