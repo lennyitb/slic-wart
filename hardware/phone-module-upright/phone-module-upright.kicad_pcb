@@ -47002,17 +47002,30 @@
 			(justify mirror)
 		)
 	)
+	(gr_text "Rev A"
+		(at 111.05 103.3 0)
+		(layer "B.SilkS")
+		(uuid "7529fe5a-15f8-48a1-835c-2965ba94c9c9")
+		(effects
+			(font
+				(size 1.778 1.524)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(gr_text "Lenny Phelan\nSUPER SLIC"
-		(at 104.55 105.01 90)
+		(at 104.55 80.25 90)
 		(layer "B.SilkS")
 		(uuid "2a3801bb-21a2-4a29-a15b-ff0780b0e324")
 		(effects
 			(font
-				(size 1.45 2.45)
-				(thickness 0.3)
+				(size 1.45 2.032)
+				(thickness 0.3625)
 				(bold yes)
 			)
-			(justify right bottom mirror)
+			(justify left bottom mirror)
 		)
 	)
 	(segment
