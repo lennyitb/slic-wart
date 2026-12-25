@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "filename": "phone-module.kicad_pro",
+    "version": 3
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "71837727-5d36-5897-bab7-5702c9694916",
+      "Root"
+    ],
+    [
+      "e4e0fdde-fc50-5980-a26c-48657950f762",
+      "1. Connections and low-voltage power"
+    ],
+    [
+      "19953dbe-0009-5d71-b95b-6a9d1678b126",
+      "2. Controller"
+    ],
+    [
+      "e4c1f719-941d-5298-9d1a-7f3211172153",
+      "3. High-voltage supply"
+    ],
+    [
+      "d03efdc7-37f9-5786-a336-ee2ea13d4435",
+      "4. Line amplifiers"
+    ],
+    [
+      "1771c02c-8583-58a3-aa2b-000725a525ec",
+      "5. Sound to and from the phone"
+    ],
+    [
+      "29727c73-aa6e-57a9-a729-d4fd7feacfd4",
+      "6. Phone line, lamp safety and sensing"
+    ]
+  ],
+  "text_variables": {}
+}
