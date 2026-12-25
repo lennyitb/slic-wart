@@ -8,6 +8,8 @@ Two KiCad 9 projects:
 
 Also here:
 
+- `phone-module/`: a separate design, schematic only: a one-line phone module with its own high-voltage supply. Not part of
+  rev A. It has its own README.
 - `docs/`: schematic PDFs for both boards and pictures of both sides of each board.
 - `tools/`: the Python that generated both projects (see "Regenerating" below).
 
