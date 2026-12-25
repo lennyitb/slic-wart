@@ -58,8 +58,8 @@ Fabrication Toolkit can write the parts list and position file.
 - L301 is the part most likely to run out: JLCPCB had 92 on 2026-12-25.
 - Fabrication Toolkit turns some parts the wrong way. Its corrections for U201, U301, U401, U501, U502, D601 and K601 are stored on
   the board as "FT Rotation Offset". They need the plugin's automatic translations option left on. Checked in JLCPCB's
-  placement preview on 2026-12-25 with the files in `jlcpcb/`: all 52 part types matched, and every part with a direction faces
-  the right way. Look again after any change.
+  placement preview on 2026-12-25: all 52 part types matched, and every part with a direction faced the right way. Later that
+  day a few parts on the inside face moved to make room for the label, without turning. Look again after any change.
 - JLCPCB has no picture for U401 and U502 (TLV9062IDGKR) and draws a small checkerboard instead. That is not an error. Their
   direction was checked with a stand-in part (OPA2333AIDGKR, same package).
 - Keep one footprint for each part number. JLCPCB skips a part number that is on two lines of the parts list.
