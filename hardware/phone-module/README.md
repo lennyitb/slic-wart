@@ -20,14 +20,16 @@ The first page is a block diagram. Double-click a block to open its sheet:
 
 ## Board
 
-70 x 44 mm, four layers, 189 parts, all surface-mount parts on the top.
+66 x 49 mm, four layers, 191 parts, all surface-mount parts on the top.
 
-- J101 (pins 1 to 12) is on the left edge and J601 (TIP and RING) is on the right edge, 66.04 mm (26 x 2.54 mm) apart,
-  with every pin on one 2.54 mm grid. Solder the headers from the back, pins down, and the module plugs into perfboard.
+- All 14 pins are in one row along a long edge: J101 (pins 1 to 12), one empty position, then J601 (TIP and RING), at the
+  usual 2.54 mm spacing. The empty position keeps the phone line 3.4 mm from pin 12. The holes are 1.5 mm from the board
+  edge, so they take straight pins (board lies flat) or right-angle pins (board stands up).
 - Layers from the top: parts and signals; ground; power; signals and ground. The power layer is split into 5 V, 3.3 V,
   3.3 V audio, 5 V audio and the high-voltage supply for the output transistors.
 - The 5 V converter is at the bottom left, the controller and codec are above it, the two line amplifiers are the matching
-  blocks right of center, and everything that touches the phone line is at the right edge.
+  blocks right of center, and the parts that touch the phone line are at the right. TIP and RING run on the back, along the
+  right and top edges, to their pins.
 - `phone-module.kicad_dru` holds the high-voltage rules. Nets that can reach 122 V keep 0.6 mm from everything else on the
   outer layers and 0.3 mm on the inner layers. IPC-2221B asks for 0.6 mm and 0.2 mm at 101 to 150 V. Keep this file beside
   the board, and refill zones only when it is there.
@@ -43,6 +45,6 @@ Nothing has been built and there is no firmware.
 - The amplifier, audio and phone-line sheets were exported and simulated. Sound levels, ringing and lamp current match the
   design simulations. The transistor and op amp models are generic. The layout itself was not simulated.
 - R304, C305 and C306 (the converter's feedback loop) are calculated values. Check them on the bench.
-- The LM5155 datasheet suggests a filter capacitor on the current-sense pin (U301 pin 5). The circuit has none. If the
-  converter runs unevenly, add one there first.
+- R312 (100 ohm) and C314 (330 pF) filter the converter's current-sense pin, as the LM5155 datasheet suggests. The values are
+  calculated. Check them on the bench too.
 - The controller must trim both line amplifiers from its own readings: 10 mV of input error moves the line by half a volt.
