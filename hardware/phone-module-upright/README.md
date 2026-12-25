@@ -65,6 +65,38 @@ Fabrication Toolkit can write the parts list and position file.
 - Keep one footprint for each part number. JLCPCB skips a part number that is on two lines of the parts list.
 - Prices and stock change. Check both before ordering.
 
+### Panel of three
+
+`panel/` holds the same board three times in an 80 x 93 mm frame, for a larger order. It has its own rails, tooling holes and
+alignment marks, and each board is held by two break-off tabs on each short edge.
+
+JLCPCB's quotes on 2026-12-25, boards, parts and assembly, before shipping, tax and coupons:
+
+| Assembled modules | Single boards | Panels of three |
+|---|---|---|
+| 2 | $200.73 | |
+| 5 | $246.56 | |
+| 6 | | $284.50 (2 panels) |
+| 15 | $413.93 | $408.52 (5 panels) |
+
+The panel saves very little, because about $149 of each quote (setup, stencil and part loading) is charged once per order
+however the boards are arranged. Up to five modules, order single boards. Their price of $8 for five bare boards does not
+apply to a panel, which costs $29.60 for five.
+
+To order the panel:
+
+- Upload the three files in `panel/jlcpcb/`, not the ones in `jlcpcb/`.
+- Delivery Format: "Panel by Customer", 1 column, 3 rows. Assembly: Standard, both sides. Edge Rails/Fiducials: "Added by
+  Customer".
+- File provided as: "Complete File". JLCPCB sets this back to "Single Piece" whenever the board settings change, and then
+  counts every part three times. For five panels, the first line (22u10V) should show 83 pieces.
+- Break the boards apart before soldering J101 and J601. Their pins reach over the next board.
+- The tabs are on the short edges because parts sit about 0.6 mm from the long ones. Do not change them to V-cuts: snapping
+  a V-cut that close can crack the ceramic capacitors.
+
+After any change to the board, make the files in `jlcpcb/` again first, then run `panel/make_panel.py` with KiCad's Python (plus the shapely package). It
+rebuilds the panel and its order files, so do not edit the panel by hand.
+
 ## Fit in the PM2414
 
 Measured in Polycase's STEP file with 3D models of the parts, main board top at the height of the case's four board bosses.
