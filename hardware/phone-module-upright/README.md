@@ -36,6 +36,7 @@ that each block ends at its own pins.
 | U401, U502 | TLV9062IDR (SOIC-8) | TLV9062IDGKR (VSSOP-8) | Half the area |
 | Q402, Q403, Q405, Q407, Q432, Q433, Q435, Q437 | KiCad's SOT-23 pads | onsemi's recommended SOT-23 pads | Leaves 1 mm for a track under the part |
 | R603, R604 | 30 k in 0805 | 30 k in 1206 | Tracks pass under them |
+| C602, C603 | KiCad's 1206 footprint | The same pads without the white outline | Leaves room for the TIP and RING names |
 | J101, J601 | Straight headers | Right-angle headers | The board stands up |
 
 Both faces carry surface-mount parts, so assembly costs more than for the flat board.
@@ -117,7 +118,8 @@ Cut the pins to 2 mm or less below the main board. At their full length they hit
 The slic-wart main board does not take this module yet. It needs a new row of holes in place of the Ag1171's, with new
 tracks, and a few small parts on its back moved out of the pin row. In the main board's KiCad coordinates the pin row is
 at y = 82.22, 5V is at x = 154.54, and the others follow to the left every 2.54 mm, ending with TIP at 121.52 and RING at
-118.98.
+118.98. The TIP pad of C602 and the RING pad of C603 are 0.4 mm above the module's bottom edge, so keep the main board's top
+copper clear below them.
 
 ## Status
 
