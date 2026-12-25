@@ -53,7 +53,8 @@ Fabrication Toolkit can write the parts list and position file.
 - C404 and C434 are left empty on purpose, and J101 and J601 are ordinary 2.54 mm headers to solder by hand. All four are
   left out of the parts list and position file.
 - Parts on both faces need JLCPCB's Standard assembly, which charges a loading fee for every part type, basic or not.
-- Standard assembly takes boards or panels of at least 70 x 70 mm, so this board has to be ordered as a panel.
+- Standard assembly needs boards of at least 70 x 70 mm. Leave "Edge Rails/Fiducials" on "Added by JLCPCB": it adds rails
+  that make this board 76 x 71 mm, and they snap off afterwards.
 - L301 is the part most likely to run out: JLCPCB had 92 on 2026-12-25.
 - Fabrication Toolkit turns some parts the wrong way. Its corrections for U201, U301, U401, U501, U502, D601 and K601 are stored on
   the board as "FT Rotation Offset". They need the plugin's automatic translations option left on. Checked in JLCPCB's
