@@ -2371,19 +2371,6 @@
 		)
 	)
 	(rectangle
-		(start 264.16 30.48)
-		(end 401.32 223.52)
-		(stroke
-			(width 0.2)
-			(type dash)
-			(color 90 110 150 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "23667e7a-fbc9-55ab-befa-886281771712")
-	)
-	(rectangle
 		(start 20.32 30.48)
 		(end 254 243.84)
 		(stroke
@@ -2394,31 +2381,42 @@
 		(fill
 			(type none)
 		)
-		(uuid "b4196d1b-39bc-5587-a8f3-9debf5b124e0")
+		(uuid "7590458a-ac02-5332-a169-8d31434cf786")
 	)
-	(text "Module pins\n13 and 14"
+	(rectangle
+		(start 264.16 30.48)
+		(end 401.32 223.52)
+		(stroke
+			(width 0.2)
+			(type dash)
+			(color 90 110 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "83c3e3fe-deaa-5e99-a5b5-29e98c697f6c")
+	)
+	(text "The board keeps TIP, RING and the high-voltage nets at least 0.6 mm from everything else."
 		(exclude_from_sim no)
-		(at 228.6 143.51 0)
+		(at 66.04 231.14 0)
 		(effects
 			(font
 				(size 1.4 1.4)
 			)
 			(justify left top)
 		)
-		(uuid "1678b458-8b96-557f-80f9-0f9b9d820b48")
+		(uuid "06b69e54-dd89-5d6c-a94d-320b43414d48")
 	)
-	(text "Line and supply readings"
+	(text "Hardware lockout: above about 102 V, U601\nopens K601 whatever the firmware does."
 		(exclude_from_sim no)
-		(at 266.065 32.004 0)
+		(at 96.52 157.48 0)
 		(effects
 			(font
-				(size 2 2)
-				(bold yes)
-				(color 90 110 150 1)
+				(size 1.4 1.4)
 			)
 			(justify left top)
 		)
-		(uuid "2f2994f8-f62e-57f2-800e-e1639185f3e0")
+		(uuid "44cc4417-0b67-5411-9879-9ff863201bec")
 	)
 	(text "Each divides by 47.8, so 158 V reads as 3.3 V.\nThe drop across the 300 ohm resistors\ngives the line current."
 		(exclude_from_sim no)
@@ -2429,40 +2427,18 @@
 			)
 			(justify left top)
 		)
-		(uuid "3127e51a-4a86-524a-9db1-09bad15e743c")
+		(uuid "4620290b-bc59-5573-9c8f-a5215528320d")
 	)
-	(text "Shared supply only: K602, Q601, R605, R606.\nOwn supply only: R602."
+	(text "Module pins\n13 and 14"
 		(exclude_from_sim no)
-		(at 106.68 44.45 0)
+		(at 228.6 143.51 0)
 		(effects
 			(font
 				(size 1.4 1.4)
 			)
 			(justify left top)
 		)
-		(uuid "3b17c788-d4e6-569e-96ff-67b2d896a963")
-	)
-	(text "Keep TIP and RING copper at least 0.6 mm from everything else."
-		(exclude_from_sim no)
-		(at 66.04 231.14 0)
-		(effects
-			(font
-				(size 1.4 1.4)
-			)
-			(justify left top)
-		)
-		(uuid "44d1c2c9-79f9-516a-96fb-3eebb26de0c2")
-	)
-	(text "62k in series during a lamp pulse,\nso a short draws under 2 mA"
-		(exclude_from_sim no)
-		(at 129.54 67.31 0)
-		(effects
-			(font
-				(size 1.4 1.4)
-			)
-			(justify left top)
-		)
-		(uuid "4f2aaa32-f94d-5e3b-9252-bc649734e004")
+		(uuid "4a9e7458-3cd0-5c8e-866e-31cc5cf77dae")
 	)
 	(text "Phone line and lamp safety gate"
 		(exclude_from_sim no)
@@ -2475,7 +2451,18 @@
 			)
 			(justify left top)
 		)
-		(uuid "66e2554c-336a-5f37-b551-2ab2d53f642c")
+		(uuid "7f29db7d-86b9-58f4-8131-730ee78a6e24")
+	)
+	(text "60k in series during a lamp pulse,\nso a short draws under 2 mA"
+		(exclude_from_sim no)
+		(at 129.54 67.31 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "e7d87218-67a5-5c8b-995b-8be065557a58")
 	)
 	(text "Surge clamp: holds the line\nbetween about 0 and 130 V"
 		(exclude_from_sim no)
@@ -2486,220 +2473,146 @@
 			)
 			(justify left top)
 		)
-		(uuid "68346773-c235-5def-bb96-767b87aeff58")
+		(uuid "eb63f02d-4987-5f57-82e5-6473406daf31")
 	)
-	(text "Hardware lockout: above about 102 V, U601\nopens K601 whatever the firmware does."
+	(text "Line and supply readings"
 		(exclude_from_sim no)
-		(at 96.52 157.48 0)
+		(at 266.065 32.004 0)
 		(effects
 			(font
-				(size 1.4 1.4)
+				(size 2 2)
+				(bold yes)
+				(color 90 110 150 1)
 			)
 			(justify left top)
 		)
-		(uuid "bdd0f219-730f-5ef2-ac0a-6e99751833bc")
-	)
-	(junction
-		(at 83.82 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "09778ac6-e9c9-5a3d-b43a-474a3801d2a0")
-	)
-	(junction
-		(at 317.5 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "10d74e35-23e6-5ad8-a527-4fb658ad165c")
-	)
-	(junction
-		(at 340.36 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1d094a35-b7bf-5b3d-b625-d4325fcf53e8")
-	)
-	(junction
-		(at 218.44 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "22318cf1-68ad-500a-a5a0-17db2786d0de")
-	)
-	(junction
-		(at 137.16 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "464c1f45-cd62-58b9-9f85-d1150274312d")
-	)
-	(junction
-		(at 317.5 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "46c38f73-fef0-5cf0-ae42-b6e5d4ee812f")
-	)
-	(junction
-		(at 48.26 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5e7e5b34-b3ae-50bc-929a-021622ab3b2a")
-	)
-	(junction
-		(at 340.36 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5fe08c4f-3ced-5a08-ae9a-3e52280d1c5c")
-	)
-	(junction
-		(at 317.5 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7182d2f1-4bbf-5239-b4ba-615fdd36df9a")
-	)
-	(junction
-		(at 317.5 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7b0e1d77-c345-58e5-b129-da0c726511f9")
+		(uuid "f7034f5d-b4fe-578e-b684-4b2522249f7b")
 	)
 	(junction
 		(at 340.36 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7e97c1b2-5df6-5191-90fa-f533df6f4476")
+		(uuid "0a4062ce-64f6-54a2-ad52-9fd3887ecee5")
 	)
 	(junction
-		(at 137.16 223.52)
+		(at 317.5 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9ce671d9-b183-5af5-b35b-06a0a5674ad6")
+		(uuid "1f9ca015-0fa4-5ed4-87b1-53414953e00a")
 	)
 	(junction
-		(at 83.82 127)
+		(at 317.5 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a93d5de0-8f97-5d6c-af9d-c91fff12d291")
-	)
-	(junction
-		(at 317.5 187.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aab6d74b-e8e1-5b76-91ff-1d08ea55d4c8")
-	)
-	(junction
-		(at 83.82 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "af134fb3-b5d9-5b02-9dc1-c781da6e5a9f")
-	)
-	(junction
-		(at 170.18 223.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "be1d1c0d-cae2-5f1d-9516-ea8795fd64a9")
-	)
-	(junction
-		(at 218.44 223.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d4410b16-57f8-5fd9-9b8e-de4167f96ed6")
-	)
-	(junction
-		(at 124.46 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e12c71f6-e5f9-5215-9988-ad919bdd52c3")
+		(uuid "20ced09d-5977-5374-9980-36ac488dd4de")
 	)
 	(junction
 		(at 170.18 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e4d05ef8-585b-520a-84f1-48fbcb35b6c7")
+		(uuid "250db144-5908-5dc4-9d09-29062cf64f9d")
+	)
+	(junction
+		(at 137.16 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4333410c-b331-598f-b4cd-73a1afd05920")
+	)
+	(junction
+		(at 340.36 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "434d6c8c-7e74-5e65-9125-a30c4d74097b")
+	)
+	(junction
+		(at 317.5 187.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44485e40-1e4d-5e80-9afe-901e7514004b")
 	)
 	(junction
 		(at 340.36 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ea00446a-3a52-5e7f-8456-ac21faef81a0")
+		(uuid "74d7077c-9730-56e4-b774-370214fbab36")
 	)
 	(junction
-		(at 93.98 127)
+		(at 317.5 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f29f06fe-0f66-55c5-ae05-2e6ccee8332c")
+		(uuid "856e3886-8cef-577b-b2e9-9314d943636a")
+	)
+	(junction
+		(at 340.36 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0b70771-2e5e-5d6b-b035-e41f5210c856")
+	)
+	(junction
+		(at 83.82 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7259dcd-709f-5bc3-aee0-2436113bd2b8")
+	)
+	(junction
+		(at 137.16 223.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b18905ce-e9b4-5057-820d-141bf2b1a2cd")
 	)
 	(junction
 		(at 340.36 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f4e11cf9-5dcd-50cd-a744-e744fbdc0341")
+		(uuid "b2aa8021-2e73-507e-8885-32c6927b44d9")
 	)
-	(wire
-		(pts
-			(xy 340.36 133.35) (xy 340.36 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04f40ad5-4219-58fe-8682-edca4178417e")
+	(junction
+		(at 218.44 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b784fc16-0dcf-5740-918c-dbe9eaebec54")
 	)
-	(wire
-		(pts
-			(xy 53.34 50.8) (xy 53.34 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05643c40-284c-59f8-bb27-ae2e0f0f16bf")
+	(junction
+		(at 48.26 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2a3ee1a-5e90-58be-80ba-b1ad0f483e95")
 	)
-	(wire
-		(pts
-			(xy 78.74 172.72) (xy 78.74 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0681db50-a4c2-5ee5-9e55-ba5fc0d2e16a")
+	(junction
+		(at 170.18 223.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8139ab1-4125-51e4-993f-aee5ab30d27a")
 	)
-	(wire
-		(pts
-			(xy 78.74 181.61) (xy 78.74 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06eb9bdb-8865-5aaa-ba03-44806d7ba1f1")
+	(junction
+		(at 218.44 223.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df210445-5af2-5bad-8637-293c947e2cd1")
 	)
-	(wire
-		(pts
-			(xy 317.5 199.39) (xy 317.5 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07b63777-ac04-5688-8a7f-97b221f96bb5")
+	(junction
+		(at 124.46 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e84d09bd-9d8c-57fc-8934-a0c88506ed1f")
 	)
-	(wire
-		(pts
-			(xy 53.34 66.04) (xy 53.34 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ae1c81b-eb29-59e1-8051-71db8953f0d1")
+	(junction
+		(at 93.98 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f38c722e-080c-5498-8dc2-f95a2b9ee22e")
 	)
-	(wire
-		(pts
-			(xy 137.16 223.52) (xy 137.16 194.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ba5fcf4-fdc5-5eb8-8242-a546773ef5d1")
+	(junction
+		(at 317.5 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f84bb084-3566-5e36-b33e-96827026597e")
+	)
+	(junction
+		(at 83.82 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f93de14e-7498-5bde-b421-b53ad4aa29a7")
 	)
 	(wire
 		(pts
@@ -2709,7 +2622,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0c950d2b-2f6c-5a99-9d21-83ed0d07a902")
+		(uuid "094f0763-7593-5ff2-872f-3723d7ce2f65")
 	)
 	(wire
 		(pts
@@ -2719,797 +2632,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0e04eb4b-d145-5800-b877-dea76c7bc7b6")
-	)
-	(wire
-		(pts
-			(xy 104.14 96.52) (xy 104.14 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0eebcd97-7e7d-5300-8efa-a17cb454693f")
-	)
-	(wire
-		(pts
-			(xy 53.34 68.58) (xy 38.1 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bda158b-5eaf-5aab-9b26-3cc40eb7bb2c")
-	)
-	(wire
-		(pts
-			(xy 303.53 55.88) (xy 368.3 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c9e04d2-b710-5994-9901-3e4016e5c74d")
-	)
-	(wire
-		(pts
-			(xy 83.82 157.48) (xy 83.82 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d23a530-2e33-5ee6-93fe-07d9f62db1b1")
-	)
-	(wire
-		(pts
-			(xy 317.5 100.33) (xy 317.5 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2318339e-3b95-5605-a211-7babe485a410")
-	)
-	(wire
-		(pts
-			(xy 340.36 121.92) (xy 340.36 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24a6f773-1576-5b2c-aac8-9b75393af9b4")
-	)
-	(wire
-		(pts
-			(xy 53.34 45.72) (xy 45.72 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2bcdf37a-e9eb-5a6e-8483-aa4e3ef76c4d")
-	)
-	(wire
-		(pts
-			(xy 137.16 93.98) (xy 137.16 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e73e955-f4d3-5815-a6b4-29315f1042c8")
-	)
-	(wire
-		(pts
-			(xy 83.82 68.58) (xy 74.93 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e8727a3-a9db-5ee3-b827-71d4d529c6c6")
-	)
-	(wire
-		(pts
-			(xy 66.04 147.32) (xy 66.04 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ea876a1-bfe0-563f-bdfb-23d995e5b2a0")
-	)
-	(wire
-		(pts
-			(xy 109.22 93.98) (xy 195.58 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32d11a61-15ee-5a4c-83a2-494afa22b4ee")
-	)
-	(wire
-		(pts
-			(xy 38.1 223.52) (xy 52.07 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "357decad-b925-5981-a70d-21ebb2b8f28e")
-	)
-	(wire
-		(pts
-			(xy 45.72 127) (xy 67.31 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37030d86-924e-5d16-a3ee-7352c5c32108")
-	)
-	(wire
-		(pts
-			(xy 137.16 186.69) (xy 137.16 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ad3879f-53d4-5ede-aab0-2876238a7b9a")
-	)
-	(wire
-		(pts
-			(xy 284.48 121.92) (xy 295.91 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c0084b5-077a-5004-8718-6a1034d6f926")
-	)
-	(wire
-		(pts
-			(xy 317.5 88.9) (xy 317.5 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c41ab87-2fd2-5472-848a-64cafa3fd6d6")
-	)
-	(wire
-		(pts
-			(xy 317.5 166.37) (xy 317.5 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c67122b-f76a-544f-9459-5dd82e7308c2")
-	)
-	(wire
-		(pts
-			(xy 218.44 223.52) (xy 236.22 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4446ffb7-f1a9-5c25-a60f-7a6411f58116")
-	)
-	(wire
-		(pts
-			(xy 100.33 68.58) (xy 107.95 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "448e70e8-11f5-5b4a-a48b-9c90ba5c6526")
-	)
-	(wire
-		(pts
-			(xy 104.14 111.76) (xy 104.14 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44cf3173-ba85-500a-aeb2-1d08c6753e2d")
-	)
-	(wire
-		(pts
-			(xy 58.42 48.26) (xy 66.04 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4662dd86-a8f0-5836-9b4d-f7b1e2e672fa")
-	)
-	(wire
-		(pts
-			(xy 55.88 160.02) (xy 55.88 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "481cc0e9-d252-5422-9d0f-58071f423c95")
-	)
-	(wire
-		(pts
-			(xy 340.36 187.96) (xy 340.36 191.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48292c4f-a490-5ac3-b95f-9fdebe856660")
-	)
-	(wire
-		(pts
-			(xy 83.82 93.98) (xy 83.82 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51e47af7-63e9-5c91-a43b-729ad5cc6caa")
-	)
-	(wire
-		(pts
-			(xy 58.42 50.8) (xy 58.42 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "558f293e-4eec-5d76-8a53-5e363e0d00da")
-	)
-	(wire
-		(pts
-			(xy 340.36 199.39) (xy 340.36 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55e2e1f3-d2a3-5da9-8fcd-888271e686fe")
-	)
-	(wire
-		(pts
-			(xy 340.36 100.33) (xy 340.36 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56ae7a24-5c63-519a-9f1f-b7fb0fa948ed")
-	)
-	(wire
-		(pts
-			(xy 317.5 154.94) (xy 317.5 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56e1d0ac-ffb1-5084-ac11-6e655c433979")
-	)
-	(wire
-		(pts
-			(xy 317.5 55.88) (xy 317.5 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57219869-9c82-5deb-847c-f3064088f06c")
-	)
-	(wire
-		(pts
-			(xy 195.58 93.98) (xy 218.44 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a6c04e4-fa60-5c24-854a-83f6e29dfdad")
-	)
-	(wire
-		(pts
-			(xy 303.53 121.92) (xy 368.3 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5cdf27c6-48d2-5f4c-972c-84791cd04319")
-	)
-	(wire
-		(pts
-			(xy 93.98 127) (xy 93.98 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f6fff41-5d2f-55e1-a0ce-5bc86a95917c")
-	)
-	(wire
-		(pts
-			(xy 218.44 154.94) (xy 226.06 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "625b7950-0c2a-55ae-995b-b6e21bb54231")
-	)
-	(wire
-		(pts
-			(xy 73.66 48.26) (xy 81.28 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63018dfa-1d2e-5f26-abeb-3b50baf66601")
-	)
-	(wire
-		(pts
-			(xy 76.2 157.48) (xy 83.82 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6be75a22-6d9d-583d-a445-4ae8c6f20de6")
-	)
-	(wire
-		(pts
-			(xy 303.53 88.9) (xy 368.3 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6daa7e32-6701-5cff-a611-6ab8a099fbea")
-	)
-	(wire
-		(pts
-			(xy 87.63 116.84) (xy 78.74 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e532473-c08b-53b0-9d58-383d95f508d1")
-	)
-	(wire
-		(pts
-			(xy 48.26 142.24) (xy 48.26 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6fcb55ed-a80a-50a3-aa60-7a1500cb9cd6")
-	)
-	(wire
-		(pts
-			(xy 218.44 157.48) (xy 226.06 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72831c3f-5a58-5fa8-ad4a-e55046a44983")
-	)
-	(wire
-		(pts
-			(xy 93.98 143.51) (xy 93.98 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73e2053a-6f21-531a-80ee-475daed66c59")
-	)
-	(wire
-		(pts
-			(xy 109.22 111.76) (xy 109.22 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7719c8e6-8629-59cc-ae5f-e8019cb256a5")
-	)
-	(wire
-		(pts
-			(xy 83.82 74.93) (xy 83.82 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77a8c807-81a0-56d0-add6-b54e7eeab155")
-	)
-	(wire
-		(pts
-			(xy 284.48 55.88) (xy 295.91 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "78508d3b-5c7e-5127-8516-52ebcb00d00e")
-	)
-	(wire
-		(pts
-			(xy 59.69 223.52) (xy 195.58 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7983813d-1c8b-5997-b8be-4105e067d5fe")
-	)
-	(wire
-		(pts
-			(xy 59.69 93.98) (xy 104.14 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b4c47b7-6e57-59f5-b960-8cc042a06eae")
-	)
-	(wire
-		(pts
-			(xy 45.72 55.88) (xy 45.72 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d413f2b-5a1d-580a-8609-1651122f31f7")
-	)
-	(wire
-		(pts
-			(xy 58.42 68.58) (xy 67.31 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81718418-6654-525c-96c8-3d9c7edeed3c")
-	)
-	(wire
-		(pts
-			(xy 38.1 93.98) (xy 52.07 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a33035f-e1a4-5da2-a037-9191ca12fdf0")
-	)
-	(wire
-		(pts
-			(xy 58.42 66.04) (xy 58.42 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d31355f-adb6-5a19-bd2b-d0afaaee3721")
-	)
-	(wire
-		(pts
-			(xy 48.26 166.37) (xy 48.26 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "951b3a84-c8ed-5f55-be59-d87f63f4f238")
-	)
-	(wire
-		(pts
-			(xy 109.22 96.52) (xy 109.22 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "955d7b85-983c-5169-8e1d-36308c553479")
-	)
-	(wire
-		(pts
-			(xy 182.88 157.48) (xy 182.88 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95b5df64-aa0a-5118-89b2-161102a2fdad")
-	)
-	(wire
-		(pts
-			(xy 60.96 160.02) (xy 55.88 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96189b16-e2f0-5622-bb9d-dcf5ff4334fe")
-	)
-	(wire
-		(pts
-			(xy 284.48 154.94) (xy 295.91 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9aed911d-21ec-5b4a-a4fd-c67858363c7e")
-	)
-	(wire
-		(pts
-			(xy 218.44 93.98) (xy 218.44 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f7849f3-5a7a-5c5e-991c-00a841deac81")
-	)
-	(wire
-		(pts
-			(xy 340.36 55.88) (xy 340.36 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5749bcb-accd-5de1-8bac-feeb3b0d5e2c")
-	)
-	(wire
-		(pts
-			(xy 317.5 133.35) (xy 317.5 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a63fbac9-04ab-52bf-9814-9d368472f31b")
-	)
-	(wire
-		(pts
-			(xy 218.44 93.98) (xy 236.22 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a700aa0f-92a0-5c00-8296-59d7ff66a8db")
-	)
-	(wire
-		(pts
-			(xy 340.36 67.31) (xy 340.36 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a92f7815-2536-5016-9a45-4c7643583dfd")
-	)
-	(wire
-		(pts
-			(xy 170.18 165.1) (xy 170.18 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab402693-d00e-5a31-9e73-3ec959627520")
-	)
-	(wire
-		(pts
-			(xy 195.58 223.52) (xy 218.44 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba6e03af-6205-599f-a47b-9d68be6c3037")
-	)
-	(wire
-		(pts
-			(xy 104.14 116.84) (xy 95.25 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd916841-bc63-56a9-8372-7e53a42ba9a0")
-	)
-	(wire
-		(pts
-			(xy 160.02 157.48) (xy 160.02 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be3a6989-1626-598d-9b68-e32f72f1f064")
-	)
-	(wire
-		(pts
-			(xy 284.48 88.9) (xy 295.91 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bee97d36-7d69-5ff5-9c0e-84766485e058")
-	)
-	(wire
-		(pts
-			(xy 303.53 154.94) (xy 368.3 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf3a7cf5-46d2-5fe8-abe6-ac42940cf53b")
-	)
-	(wire
-		(pts
-			(xy 317.5 67.31) (xy 317.5 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c00ced8c-f452-56ad-bbb7-ba7ca03f0bee")
-	)
-	(wire
-		(pts
-			(xy 340.36 154.94) (xy 340.36 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c399a5d4-f198-5e39-8e31-e418c4a8f7bf")
-	)
-	(wire
-		(pts
-			(xy 317.5 121.92) (xy 317.5 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c45aa5dd-f031-582c-a2e6-e96afce7dd2d")
-	)
-	(wire
-		(pts
-			(xy 66.04 165.1) (xy 66.04 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce9418ce-a537-52b8-a6c7-1de7bcbf0634")
-	)
-	(wire
-		(pts
-			(xy 48.26 151.13) (xy 48.26 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cebab64e-154e-59b0-b4a3-3e8c5a38f37f")
-	)
-	(wire
-		(pts
-			(xy 284.48 187.96) (xy 295.91 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cff3cbf0-ac65-5e28-889c-c35f0dc590da")
-	)
-	(wire
-		(pts
-			(xy 109.22 132.08) (xy 109.22 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0354394-0350-5c91-8882-ed4d4f518cf1")
-	)
-	(wire
-		(pts
-			(xy 137.16 130.81) (xy 137.16 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3c9550f-f3e9-53ab-a2bd-f60ec3f6930c")
-	)
-	(wire
-		(pts
-			(xy 170.18 149.86) (xy 170.18 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d51b2e98-faea-5ccd-8919-34024f3eb044")
-	)
-	(wire
-		(pts
-			(xy 35.56 50.8) (xy 38.1 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7b96ec6-2afe-5a0f-a45a-69b8e4e33fc6")
-	)
-	(wire
-		(pts
-			(xy 55.88 177.8) (xy 45.72 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da8cde6d-47c3-515f-a198-ad694e9e507e")
-	)
-	(wire
-		(pts
-			(xy 303.53 187.96) (xy 368.3 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da98afd1-fefb-5db6-b5ad-cfc69cc66439")
-	)
-	(wire
-		(pts
-			(xy 48.26 154.94) (xy 60.96 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dce2ded4-d330-5a31-8be7-1e72c30dced9")
-	)
-	(wire
-		(pts
-			(xy 177.8 157.48) (xy 182.88 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de98603b-cc71-590e-aec2-cb7fc42c8dfa")
+		(uuid "1078b72b-bb4d-5ac7-9314-7d6bcbb32820")
 	)
 	(wire
 		(pts
@@ -3519,47 +2642,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e07254b5-66e6-5045-a0b9-913a079a9f79")
-	)
-	(wire
-		(pts
-			(xy 218.44 223.52) (xy 218.44 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6f5a775-1acf-5b4d-8709-603adee6d3f7")
-	)
-	(wire
-		(pts
-			(xy 83.82 68.58) (xy 92.71 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb7ea3a5-4a76-5ec6-b871-717ad0e24f9a")
-	)
-	(wire
-		(pts
-			(xy 340.36 88.9) (xy 340.36 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9dec293-318e-5531-a2c9-5a4872ae91b5")
-	)
-	(wire
-		(pts
-			(xy 124.46 68.58) (xy 124.46 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa6927a4-354c-5720-923d-9295452311da")
+		(uuid "12f0aed1-531d-541b-a405-674fe2351f5a")
 	)
 	(wire
 		(pts
@@ -3569,17 +2652,207 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fa8b54e1-d065-56f3-9385-c7dabec4b956")
+		(uuid "16e4aa4d-6a36-5004-ba08-18ce923dfebe")
 	)
 	(wire
 		(pts
-			(xy 317.5 187.96) (xy 317.5 191.77)
+			(xy 170.18 165.1) (xy 170.18 223.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fe99e663-6b3b-5fda-9e00-33d38a33734a")
+		(uuid "1a1c18c6-3ea0-5a9d-abef-1d03d9ad5d74")
+	)
+	(wire
+		(pts
+			(xy 218.44 93.98) (xy 236.22 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a4303c2-9d5d-5140-b315-37b5173619a1")
+	)
+	(wire
+		(pts
+			(xy 45.72 127) (xy 67.31 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f9e9cf1-e352-5411-8ace-a996d99df0bd")
+	)
+	(wire
+		(pts
+			(xy 340.36 100.33) (xy 340.36 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21e55748-57de-5cbc-97a5-0793161cc587")
+	)
+	(wire
+		(pts
+			(xy 137.16 223.52) (xy 137.16 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "244c361c-c9e1-57ed-ad69-6d3fdf0fd606")
+	)
+	(wire
+		(pts
+			(xy 177.8 157.48) (xy 182.88 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e7bc214-a936-5395-918e-833a9e93fcd1")
+	)
+	(wire
+		(pts
+			(xy 83.82 68.58) (xy 92.71 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32c2dca5-ca3b-5889-aa76-601c0a4d8e02")
+	)
+	(wire
+		(pts
+			(xy 340.36 154.94) (xy 340.36 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3641f2c3-a167-5df5-be8a-aab2c57decb0")
+	)
+	(wire
+		(pts
+			(xy 55.88 177.8) (xy 45.72 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bef2713-a88b-57cf-bddb-f73eaecc1c4e")
+	)
+	(wire
+		(pts
+			(xy 160.02 157.48) (xy 160.02 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dbbd2e4-6881-5fad-824b-1da2e5db7e80")
+	)
+	(wire
+		(pts
+			(xy 48.26 154.94) (xy 60.96 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "409a61b5-fd52-5831-87ec-c2864f58080b")
+	)
+	(wire
+		(pts
+			(xy 55.88 160.02) (xy 55.88 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4130fe18-346f-58a1-a4ab-dbf173ab339c")
+	)
+	(wire
+		(pts
+			(xy 317.5 55.88) (xy 317.5 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41bf72c6-8144-5002-9358-b2471a33cbef")
+	)
+	(wire
+		(pts
+			(xy 104.14 96.52) (xy 104.14 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "424e72dc-395f-590e-9923-4e49bc899f83")
+	)
+	(wire
+		(pts
+			(xy 78.74 181.61) (xy 78.74 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "436a9816-7125-59d6-83cb-ee8317c2124b")
+	)
+	(wire
+		(pts
+			(xy 100.33 68.58) (xy 107.95 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43a12336-ce2b-5101-a61b-ae354e570c5c")
+	)
+	(wire
+		(pts
+			(xy 66.04 165.1) (xy 66.04 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4821d24a-d298-5a37-963b-da1a1130c2d0")
+	)
+	(wire
+		(pts
+			(xy 340.36 67.31) (xy 340.36 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4941c1e9-99c7-538f-9308-6579b35d7479")
+	)
+	(wire
+		(pts
+			(xy 182.88 157.48) (xy 182.88 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d993355-0df6-59de-b505-896d06a52a7b")
+	)
+	(wire
+		(pts
+			(xy 303.53 55.88) (xy 368.3 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f9d45d1-166c-5357-86ea-170a2d16bd2b")
 	)
 	(wire
 		(pts
@@ -3589,27 +2862,587 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ffd6b9f9-02a6-5bf9-ae82-4ab84ffc5126")
+		(uuid "5082fc81-bb3d-590f-b625-184e5434aec2")
 	)
-	(label "AMP_TIP"
-		(at 284.48 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
+	(wire
+		(pts
+			(xy 218.44 223.52) (xy 218.44 157.48)
 		)
-		(uuid "303a7c1a-ad00-5a26-ba89-7060dc59809f")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "520e62b9-540b-50c6-b87b-355b4c37abb8")
 	)
-	(label "TIP"
-		(at 284.48 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
+	(wire
+		(pts
+			(xy 218.44 93.98) (xy 218.44 154.94)
 		)
-		(uuid "45572a23-696f-5904-ba51-4338920166ff")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55c44805-d371-5305-9319-cd7ef4a64bb0")
+	)
+	(wire
+		(pts
+			(xy 137.16 93.98) (xy 137.16 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56fd322c-8661-52c5-9e60-f06b6f126b22")
+	)
+	(wire
+		(pts
+			(xy 76.2 157.48) (xy 83.82 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b3336e6-31ef-5e30-925d-696584b49a88")
+	)
+	(wire
+		(pts
+			(xy 317.5 187.96) (xy 317.5 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c328d25-6b3a-585f-93e1-07f71b50d7fe")
+	)
+	(wire
+		(pts
+			(xy 59.69 223.52) (xy 195.58 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d978613-e9d0-55be-aca3-116d83949b9b")
+	)
+	(wire
+		(pts
+			(xy 317.5 199.39) (xy 317.5 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eee9106-41bf-5287-a288-a8017152bcc0")
+	)
+	(wire
+		(pts
+			(xy 109.22 93.98) (xy 195.58 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65f842af-35e2-5def-9a90-ca5bc3f59baf")
+	)
+	(wire
+		(pts
+			(xy 48.26 142.24) (xy 48.26 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68e6a78a-49b6-5c19-a27e-bcbf754bf6c0")
+	)
+	(wire
+		(pts
+			(xy 109.22 96.52) (xy 109.22 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "733f6155-4085-5bf5-8856-fe9917f07875")
+	)
+	(wire
+		(pts
+			(xy 195.58 93.98) (xy 218.44 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7431e1cc-0562-58ba-9f89-76aabcc8d914")
+	)
+	(wire
+		(pts
+			(xy 48.26 166.37) (xy 48.26 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "754a027d-643a-5641-b311-82f4c61b2450")
+	)
+	(wire
+		(pts
+			(xy 284.48 154.94) (xy 295.91 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7666ef85-b6a7-5374-bf6a-bb7ec4a3a477")
+	)
+	(wire
+		(pts
+			(xy 340.36 133.35) (xy 340.36 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78064f8b-2803-5304-a437-9c4d6f3448ef")
+	)
+	(wire
+		(pts
+			(xy 284.48 88.9) (xy 295.91 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cd0c1c6-baca-560b-bc2f-bf1d63ea2f34")
+	)
+	(wire
+		(pts
+			(xy 218.44 157.48) (xy 226.06 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fe71bd6-3af5-5205-aba6-c615467e2d7a")
+	)
+	(wire
+		(pts
+			(xy 303.53 121.92) (xy 368.3 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87d47729-77ad-5e3e-9283-3450a3e47f99")
+	)
+	(wire
+		(pts
+			(xy 137.16 186.69) (xy 137.16 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "887398a5-7d6e-58fd-ac68-ff686adb7aea")
+	)
+	(wire
+		(pts
+			(xy 78.74 172.72) (xy 78.74 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a8676e6-1810-55f4-b5bb-f4c284cc847f")
+	)
+	(wire
+		(pts
+			(xy 87.63 116.84) (xy 78.74 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e67cbaa-a6e2-5fa9-a3ca-60f1bb1d655f")
+	)
+	(wire
+		(pts
+			(xy 340.36 199.39) (xy 340.36 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94e3903e-aa17-55a1-8357-1f3f6a6a0769")
+	)
+	(wire
+		(pts
+			(xy 124.46 68.58) (xy 124.46 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96f10451-f50b-52ca-ba9a-a779b59e7bb2")
+	)
+	(wire
+		(pts
+			(xy 104.14 116.84) (xy 95.25 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99ca6766-8775-5ee9-aa6f-8482256c54c8")
+	)
+	(wire
+		(pts
+			(xy 93.98 127) (xy 93.98 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a8cdf54-a0df-5141-8d1a-e21a9fae29c6")
+	)
+	(wire
+		(pts
+			(xy 83.82 93.98) (xy 83.82 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cd51e75-90ca-5cd0-a723-1b1d0fa35f81")
+	)
+	(wire
+		(pts
+			(xy 170.18 149.86) (xy 170.18 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2ea1250-900b-567a-923b-854fa30ecc41")
+	)
+	(wire
+		(pts
+			(xy 284.48 121.92) (xy 295.91 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5c76b31-6749-57a2-8394-baa30d80ed0c")
+	)
+	(wire
+		(pts
+			(xy 109.22 132.08) (xy 109.22 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8b97b3d-635d-5adc-a5fb-6d3eb6ac6c31")
+	)
+	(wire
+		(pts
+			(xy 109.22 111.76) (xy 109.22 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a951e4b0-31fc-51c4-808d-42d0cbdd8432")
+	)
+	(wire
+		(pts
+			(xy 317.5 133.35) (xy 317.5 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aaca13d8-e0af-5e6b-afb2-0dab78bad587")
+	)
+	(wire
+		(pts
+			(xy 317.5 121.92) (xy 317.5 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab2783cc-a029-51c5-94d7-817066e09fd9")
+	)
+	(wire
+		(pts
+			(xy 218.44 223.52) (xy 236.22 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab8b2c20-ee62-55da-bbdb-4e1c70bccc1f")
+	)
+	(wire
+		(pts
+			(xy 317.5 67.31) (xy 317.5 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b009b97c-5f05-5aa5-88e8-a416ff698a79")
+	)
+	(wire
+		(pts
+			(xy 340.36 121.92) (xy 340.36 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b169e4ac-2c0b-5486-9cef-0e045591934c")
+	)
+	(wire
+		(pts
+			(xy 137.16 130.81) (xy 137.16 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4fb3ec0-e0bf-5db9-917a-cfcd49604e1f")
+	)
+	(wire
+		(pts
+			(xy 60.96 160.02) (xy 55.88 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b93eb45a-8f32-5479-9693-6f8d4572447b")
+	)
+	(wire
+		(pts
+			(xy 104.14 111.76) (xy 104.14 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc34d510-0154-57b9-ac89-aa8155556cd8")
+	)
+	(wire
+		(pts
+			(xy 218.44 154.94) (xy 226.06 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be75260d-9c60-58ea-a963-57fca535f5d5")
+	)
+	(wire
+		(pts
+			(xy 83.82 157.48) (xy 83.82 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfa29ec5-be7b-5c84-be65-7704dc9576a3")
+	)
+	(wire
+		(pts
+			(xy 317.5 88.9) (xy 317.5 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1758fe6-9ba3-5cce-b0b9-97928383cfe3")
+	)
+	(wire
+		(pts
+			(xy 317.5 100.33) (xy 317.5 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5427bdd-6334-5cf8-b2f1-1b0cbe4aa39e")
+	)
+	(wire
+		(pts
+			(xy 38.1 223.52) (xy 52.07 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c871ff2f-3284-5c4e-9c69-a898002eed96")
+	)
+	(wire
+		(pts
+			(xy 38.1 93.98) (xy 52.07 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccf8b082-45be-56cb-bb6a-d19d03f2936c")
+	)
+	(wire
+		(pts
+			(xy 93.98 143.51) (xy 93.98 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfd0a7f9-87c1-538f-9600-bb099467b495")
+	)
+	(wire
+		(pts
+			(xy 195.58 223.52) (xy 218.44 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d29ada0d-b254-55ae-8724-b0f19ed497cb")
+	)
+	(wire
+		(pts
+			(xy 284.48 187.96) (xy 295.91 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d794bfe0-7ffc-5c0b-aaa2-f44f8c6c9364")
+	)
+	(wire
+		(pts
+			(xy 303.53 154.94) (xy 368.3 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dabc0d0c-ea8f-5abe-805f-0ab526fc2a7b")
+	)
+	(wire
+		(pts
+			(xy 48.26 151.13) (xy 48.26 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de0f0488-aa70-5143-8093-cafe842601a4")
+	)
+	(wire
+		(pts
+			(xy 317.5 166.37) (xy 317.5 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0690b90-679d-5c4d-afa6-6f2c0e25b8e6")
+	)
+	(wire
+		(pts
+			(xy 340.36 88.9) (xy 340.36 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0b68556-13fc-5857-ab93-9158b1d356df")
+	)
+	(wire
+		(pts
+			(xy 303.53 187.96) (xy 368.3 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1c7b876-2add-5566-a3fe-9a487b8c64a1")
+	)
+	(wire
+		(pts
+			(xy 317.5 154.94) (xy 317.5 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4e5cadb-67f9-5bbd-b7d6-e4c1c8d6c9b8")
+	)
+	(wire
+		(pts
+			(xy 66.04 147.32) (xy 66.04 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e65cb530-47d8-5865-9807-ea5f6f48a390")
+	)
+	(wire
+		(pts
+			(xy 59.69 93.98) (xy 104.14 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb0b5cdd-26ca-5564-a11e-b09e0b929d6f")
+	)
+	(wire
+		(pts
+			(xy 340.36 55.88) (xy 340.36 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ece60684-201d-5259-8594-3fb0b0cf5252")
+	)
+	(wire
+		(pts
+			(xy 340.36 187.96) (xy 340.36 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef0afa53-e29b-532d-b92f-88b1d0055102")
+	)
+	(wire
+		(pts
+			(xy 284.48 55.88) (xy 295.91 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2f74dcf-c273-529b-b0ea-1f6e5e8c54b5")
+	)
+	(wire
+		(pts
+			(xy 303.53 88.9) (xy 368.3 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3e2253e-93cb-5703-9323-a3e8576642af")
 	)
 	(label "AMP_RING"
 		(at 284.48 121.92 180)
@@ -3619,17 +3452,17 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "4c86c46b-2534-59e3-b804-bd0df64905c7")
+		(uuid "2d2fa6e9-39ce-5166-9098-32e7f9df4dd3")
 	)
-	(label "S_VHV"
-		(at 45.72 177.8 180)
+	(label "TIP"
+		(at 284.48 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "7904d76c-901b-5fda-bbdb-f272c5079f17")
+		(uuid "3df5fbd1-d3c1-5d52-a36a-e594c188e3e3")
 	)
 	(label "RING"
 		(at 284.48 154.94 180)
@@ -3639,18 +3472,27 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "ec36fa59-e30d-52a6-b1cc-cba107b5a33a")
+		(uuid "66270791-046d-5b73-801a-e31a89c3ec51")
 	)
-	(hierarchical_label "HV118"
-		(shape input)
-		(at 38.1 68.58 180)
+	(label "S_VHV"
+		(at 45.72 177.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify right bottom)
 		)
-		(uuid "06b69e54-dd89-5d6c-a94d-320b43414d48")
+		(uuid "7ea5741c-a3d5-5832-89fe-fc9900bc80a0")
+	)
+	(label "AMP_TIP"
+		(at 284.48 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8e6aad6d-e2d5-5512-9c00-9347dbaab0fd")
 	)
 	(hierarchical_label "S_TIP"
 		(shape output)
@@ -3661,18 +3503,7 @@
 			)
 			(justify left)
 		)
-		(uuid "37dfe4e5-11b4-5ce0-ad39-708606ad5e90")
-	)
-	(hierarchical_label "S_RING"
-		(shape output)
-		(at 368.3 154.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3dafd429-d661-5421-9462-9802d11ee58e")
+		(uuid "182aa666-4da1-57d1-8366-ba489ec2ff0c")
 	)
 	(hierarchical_label "RING"
 		(shape output)
@@ -3683,40 +3514,7 @@
 			)
 			(justify left)
 		)
-		(uuid "4c2a3c2f-ad58-50b6-bf4e-d2b2b7a31292")
-	)
-	(hierarchical_label "AMP_RING"
-		(shape input)
-		(at 38.1 223.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5f8417b1-b9cc-5f0e-afd3-702d9e60ec23")
-	)
-	(hierarchical_label "AMP_TIP"
-		(shape input)
-		(at 38.1 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "70aa67b3-cfbd-5d0e-b645-369aac2dd199")
-	)
-	(hierarchical_label "TALK_EN"
-		(shape input)
-		(at 45.72 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "774cf001-63a6-5368-b77a-7bbf5f2246b4")
+		(uuid "2a186849-e05a-5386-b262-e18671eb4763")
 	)
 	(hierarchical_label "S_AMP_TIP"
 		(shape output)
@@ -3727,18 +3525,7 @@
 			)
 			(justify left)
 		)
-		(uuid "79adc383-f088-5e10-858e-8edc5e3bb275")
-	)
-	(hierarchical_label "TIP"
-		(shape output)
-		(at 236.22 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "869a7ed2-f9aa-5cad-aba4-69e962e02471")
+		(uuid "34625ab8-e695-582a-9388-77c8db08b077")
 	)
 	(hierarchical_label "VHV"
 		(shape input)
@@ -3749,18 +3536,7 @@
 			)
 			(justify right)
 		)
-		(uuid "aee9444d-8145-5c9a-a021-4e6d80ccfc6d")
-	)
-	(hierarchical_label "LAMP_EN"
-		(shape input)
-		(at 35.56 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b7105480-d033-57e1-88f9-16a24f61e54f")
+		(uuid "5f8417b1-b9cc-5f0e-afd3-702d9e60ec23")
 	)
 	(hierarchical_label "S_VHV"
 		(shape output)
@@ -3771,7 +3547,62 @@
 			)
 			(justify left)
 		)
-		(uuid "ce473d01-c008-5660-ae2b-de00b312aee1")
+		(uuid "69506e50-dd6f-5ec1-91e6-cc8391f47f38")
+	)
+	(hierarchical_label "AMP_TIP"
+		(shape input)
+		(at 38.1 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "866d61d4-640f-5253-b856-babc2f5eecb6")
+	)
+	(hierarchical_label "S_RING"
+		(shape output)
+		(at 368.3 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9739f7fa-c264-51c1-8745-4b7f44419d0c")
+	)
+	(hierarchical_label "AMP_RING"
+		(shape input)
+		(at 38.1 223.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a42b0c14-23f9-5fe2-ae3c-265265843053")
+	)
+	(hierarchical_label "TALK_EN"
+		(shape input)
+		(at 45.72 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aca43ba7-6c62-5851-8db1-370db32ed99b")
+	)
+	(hierarchical_label "TIP"
+		(shape output)
+		(at 236.22 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e87beccb-0ff2-5d30-80cb-9ab736a7883d")
 	)
 	(hierarchical_label "S_AMP_RING"
 		(shape output)
@@ -3782,7 +3613,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f5d25d2d-ad98-57e7-a9ed-003021a730a1")
+		(uuid "fc2cb13c-8d59-580a-85a3-058afc41e1d8")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -3848,16 +3679,283 @@
 				)
 			)
 		)
+		(property "Manufacturer" "FOJAN"
+			(at 55.88 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC2512F2800TS"
+			(at 55.88 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C48533766"
+			(at 55.88 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "2e06d614-294e-523e-ac54-f3d25a493b7e")
+			(uuid "95649978-19f6-5490-9732-27c1356636b9")
 		)
 		(pin "2"
-			(uuid "a7f8259c-fb59-5d86-a7df-84e61c9f6a80")
+			(uuid "650e8cce-dc7a-5b9c-b1e3-61f69f7b08ff")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
 					(reference "R601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 340.36 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "03cd0168-de16-5307-9d50-3ac7db840684")
+		(property "Reference" "#PWR124"
+			(at 340.36 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 340.36 204.978 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 340.36 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 340.36 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5141eaa9-4fee-519b-aaf5-d7eda8fc88f9")
+		)
+		(instances
+			(project "phone-module"
+				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
+					(reference "#PWR124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 182.88 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e25584c-4fec-59a0-a5b3-9e2d50461a23")
+		(property "Reference" "#PWR114"
+			(at 182.88 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 182.88 179.578 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 182.88 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6ea29f3b-1b8b-5db4-a2f2-af59b56faf7b")
+		)
+		(instances
+			(project "phone-module"
+				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
+					(reference "#PWR114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 93.98 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "12f87f87-f790-5769-9296-78527da515c5")
+		(property "Reference" "#PWR104"
+			(at 93.98 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 93.98 149.098 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 93.98 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c9afbed8-9ef5-5d96-b4d5-f0a5951e8515")
+		)
+		(instances
+			(project "phone-module"
+				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
+					(reference "#PWR104")
 					(unit 1)
 				)
 			)
@@ -3929,11 +4027,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 340.36 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B103KB5NNNC"
+			(at 340.36 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15195"
+			(at 340.36 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "cc347561-8566-570c-8092-c5a606ca7caa")
+			(uuid "7d9b3d46-691e-5f9d-8ffe-483c3b8e296b")
 		)
 		(pin "2"
-			(uuid "8ffad1ca-53b6-5b7e-b60c-2ab44b7ddcbb")
+			(uuid "8f4b7a04-c55f-584e-a61c-958f2910e3ac")
 		)
 		(instances
 			(project "phone-module"
@@ -3965,7 +4096,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2M 1%"
+		(property "Value" "2.2M"
 			(at 299.72 58.674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4008,11 +4139,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 299.72 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2204T5E"
+			(at 299.72 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26113"
+			(at 299.72 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "02bc7c35-5e75-5f14-b049-f3d69ad5c4ea")
+			(uuid "9ffe0f64-34ec-519e-b8f2-fe22d68faf68")
 		)
 		(pin "2"
-			(uuid "0b6db367-44d9-56c3-85d1-f89d79fbe42e")
+			(uuid "e82a94c5-02e8-5e68-9498-c413866e52f9")
 		)
 		(instances
 			(project "phone-module"
@@ -4123,327 +4287,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "02a1cc6c-2158-52ce-9a51-5548c14a50f1")
+			(uuid "875adeb8-13b1-5a72-ac0d-9dedb3fc0282")
 		)
 		(pin "2"
-			(uuid "09daaca6-2d43-5611-93c7-2eb88fb97b10")
+			(uuid "4244fb1b-b032-50b5-bfe6-58f1a3435e7d")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
 					(reference "D602")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 340.36 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1872a713-5b58-541c-9faf-9dc9a65de968")
-		(property "Reference" "#PWR124"
-			(at 340.36 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 340.36 105.918 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 340.36 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 340.36 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 340.36 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9497ede0-aa7e-5b9c-ae44-3403ebdaf733")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR124")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 317.5 200.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1c16ac9b-9331-57b5-9b50-00f25516e78a")
-		(property "Reference" "#PWR129"
-			(at 317.5 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 317.5 204.978 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 317.5 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 317.5 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "90e27869-03b2-54cb-b557-1f61fb0052aa")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR129")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 109.22 133.35 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1cc22a0f-8897-5c71-90ce-be36c3ed4d31")
-		(property "Reference" "#PWR109"
-			(at 109.22 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 109.22 137.668 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 109.22 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 109.22 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c9b949df-a0e0-5e4f-bfac-d7529e7cd6a5")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR109")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 340.36 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1e7f476b-5a53-5ec5-8877-635657e77bac")
-		(property "Reference" "#PWR122"
-			(at 340.36 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 340.36 72.898 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 340.36 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 340.36 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 340.36 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6cd06bba-1420-5682-ad5e-776167012bf8")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR122")
 					(unit 1)
 				)
 			)
@@ -4549,19 +4401,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "1c01b717-990b-5dd7-a273-811af167dfb6")
+			(uuid "3e3ec4fd-1a4f-5e4b-9444-3b00769ea2f9")
 		)
 		(pin "2"
-			(uuid "03a33a44-2046-5907-b85d-ba16232de32d")
+			(uuid "59e68a99-6555-5bee-89c0-e643f96dc7ae")
 		)
 		(pin "3"
-			(uuid "fc2cb13c-8d59-580a-85a3-058afc41e1d8")
+			(uuid "f62e530e-8923-59c4-99e5-de5197c4392f")
 		)
 		(pin "4"
-			(uuid "b2aabde7-4e6b-5100-9942-623f09688aba")
+			(uuid "5fc5c186-302f-5fbf-b149-11ac0764ab83")
 		)
 		(pin "5"
-			(uuid "b771579c-7136-556d-9c3f-e68b1b3cdb1f")
+			(uuid "5141416f-d9d0-5d92-9109-a347fe97931d")
 		)
 		(instances
 			(project "phone-module"
@@ -4574,7 +4426,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 317.5 68.58 0)
+		(at 137.16 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4582,9 +4434,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "228446c7-c1f3-515f-a798-ce4f0b833611")
-		(property "Reference" "#PWR121"
-			(at 317.5 68.58 0)
+		(uuid "202d5fc3-2237-5dbd-99c4-e91173a4504e")
+		(property "Reference" "#PWR111"
+			(at 137.16 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4595,7 +4447,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 317.5 72.898 0)
+			(at 137.16 136.398 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4606,7 +4458,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 317.5 68.58 0)
+			(at 137.16 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4617,7 +4469,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 317.5 68.58 0)
+			(at 137.16 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4628,7 +4480,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 317.5 68.58 0)
+			(at 137.16 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4639,12 +4491,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "201feea2-d480-5b14-8bad-845e9be8885e")
+			(uuid "2e06d614-294e-523e-ac54-f3d25a493b7e")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR121")
+					(reference "#PWR111")
 					(unit 1)
 				)
 			)
@@ -4714,334 +4566,49 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 71.12 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 71.12 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 71.12 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "7153b52d-2ea0-5371-a9f2-a18091cc9940")
+			(uuid "0def3386-4165-53c4-b735-8e64ac0631ac")
 		)
 		(pin "2"
-			(uuid "21b040bf-9c8f-51a8-8aa6-7b1652d69bda")
+			(uuid "b7a336fd-6bc8-5d3e-bbef-49a32107fff5")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
 					(reference "R608")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 340.36 200.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "28b12e79-38c5-511c-a812-ebe9a136c522")
-		(property "Reference" "#PWR130"
-			(at 340.36 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 340.36 204.978 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 340.36 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 340.36 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 340.36 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "19a71c4a-cde7-5475-afcd-7053f562488f")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR130")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 160.02 161.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "294310ae-f5f4-5bf5-8b13-1957cf0fc566")
-		(property "Reference" "#PWR119"
-			(at 160.02 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 160.02 165.608 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 160.02 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "47146062-1089-57f2-9bb8-547849726e89")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR119")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 137.16 190.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "297d9ef4-9ffb-5aa7-b1db-4f4d30e58e5d")
-		(property "Reference" "C603"
-			(at 140.462 189.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2n 1kV"
-			(at 140.462 191.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 137.16 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 137.16 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 137.16 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a578aca1-55ee-5479-8317-d399f14b89cc")
-		)
-		(pin "2"
-			(uuid "2fb5f478-7efb-599a-9243-8065eb350d6f")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "C603")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 317.5 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2a128a8c-1ec5-57bc-b472-81dd59475289")
-		(property "Reference" "R623"
-			(at 320.04 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47k 1%"
-			(at 320.04 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 317.5 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 317.5 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ee3959e6-7abf-5a2c-bddb-736e0e24e7ff")
-		)
-		(pin "2"
-			(uuid "7692dba2-93d9-5d9a-b789-c1c0f91462ea")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "R623")
 					(unit 1)
 				)
 			)
@@ -5057,8 +4624,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2ea68745-fb64-53da-8c50-a3d426669f20")
-		(property "Reference" "#PWR126"
+		(uuid "27d5d49f-6a2a-552c-962e-24c41ae71cbd")
+		(property "Reference" "#PWR120"
 			(at 340.36 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5114,20 +4681,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "6296b01e-75f7-5341-be99-d4b82b51f1e0")
+			(uuid "fcb137b6-c2f1-5954-966b-434e5299ee4e")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR126")
+					(reference "#PWR120")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 48.26 147.32 0)
+		(lib_id "Device:C")
+		(at 137.16 190.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5135,31 +4702,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3b98b46c-2b49-5791-aa87-0bb1da72ba58")
-		(property "Reference" "R610"
-			(at 45.72 146.05 0)
+		(uuid "297d9ef4-9ffb-5aa7-b1db-4f4d30e58e5d")
+		(property "Reference" "C603"
+			(at 140.462 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "8.2k 1%"
-			(at 45.72 148.59 0)
+		(property "Value" "1n 2kV"
+			(at 140.462 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 48.26 147.32 0)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 137.16 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5170,7 +4737,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 147.32 0)
+			(at 137.16 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5180,8 +4747,41 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 48.26 147.32 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 137.16 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FH"
+			(at 137.16 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206B102K202NT"
+			(at 137.16 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C9196"
+			(at 137.16 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5192,15 +4792,129 @@
 			)
 		)
 		(pin "1"
-			(uuid "fcb137b6-c2f1-5954-966b-434e5299ee4e")
+			(uuid "a7f8259c-fb59-5d86-a7df-84e61c9f6a80")
 		)
 		(pin "2"
-			(uuid "66270791-046d-5b73-801a-e31a89c3ec51")
+			(uuid "5b2569e4-f356-5bcb-975b-745c1c3627a1")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "R610")
+					(reference "C603")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 317.5 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2a128a8c-1ec5-57bc-b472-81dd59475289")
+		(property "Reference" "R623"
+			(at 320.04 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47k"
+			(at 320.04 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 317.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 317.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 317.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4702TCE"
+			(at 317.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25792"
+			(at 317.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c9b949df-a0e0-5e4f-bfac-d7529e7cd6a5")
+		)
+		(pin "2"
+			(uuid "774cf001-63a6-5368-b77a-7bbf5f2246b4")
+		)
+		(instances
+			(project "phone-module"
+				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
+					(reference "R623")
 					(unit 1)
 				)
 			)
@@ -5216,8 +4930,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3f96701a-20ed-56fa-b42f-669f8080f32d")
-		(property "Reference" "#PWR112"
+		(uuid "33c0706b-c4c7-5f4d-9961-e5f1e9d0c5c8")
+		(property "Reference" "#PWR106"
 			(at 66.04 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -5273,12 +4987,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7d9b3d46-691e-5f9d-8ffe-483c3b8e296b")
+			(uuid "a8f1fd2d-071c-56ee-b021-a1bbfe7676dd")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR112")
+					(reference "#PWR106")
 					(unit 1)
 				)
 			)
@@ -5294,8 +5008,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "48cfd7f6-5dda-5a85-acfc-a2623cac2ff0")
-		(property "Reference" "#PWR111"
+		(uuid "39e6a1f2-e590-5cba-8301-0cda3e171493")
+		(property "Reference" "#PWR105"
 			(at 66.04 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -5350,12 +5064,203 @@
 			)
 		)
 		(pin "1"
-			(uuid "9df8d7e8-2dbd-5980-add3-e98af7948435")
+			(uuid "b4d33905-179a-5d56-9592-98043aa36d2a")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR111")
+					(reference "#PWR105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 48.26 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3b98b46c-2b49-5791-aa87-0bb1da72ba58")
+		(property "Reference" "R610"
+			(at 45.72 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "8.2k"
+			(at 45.72 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 48.26 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 48.26 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 48.26 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF8201TCE"
+			(at 48.26 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25924"
+			(at 48.26 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4bcfab0c-fed3-5881-ae18-fff43172f3c6")
+		)
+		(pin "2"
+			(uuid "06b76a4f-1079-53f1-b570-77f5face9a8d")
+		)
+		(instances
+			(project "phone-module"
+				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
+					(reference "R610")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 78.74 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "464cd487-25b3-5f82-b706-1b71a6f55bc9")
+		(property "Reference" "#PWR109"
+			(at 78.74 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 78.74 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 78.74 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "17774517-760d-5e76-b221-17b7592745cc")
+		)
+		(instances
+			(project "phone-module"
+				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
+					(reference "#PWR109")
 					(unit 1)
 				)
 			)
@@ -5427,11 +5332,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 340.36 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B103KB5NNNC"
+			(at 340.36 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15195"
+			(at 340.36 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "56305427-d9a7-5464-9981-2201b707c1c7")
+			(uuid "4f2aaa32-f94d-5e3b-9252-bc649734e004")
 		)
 		(pin "2"
-			(uuid "7a4929d5-99db-5320-8806-57d4fcfa0c36")
+			(uuid "8ad5ea50-0e67-5513-a1bd-40813e555f8c")
 		)
 		(instances
 			(project "phone-module"
@@ -5508,7 +5446,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng"
 			(at 106.68 127 0)
 			(hide yes)
 			(show_name no)
@@ -5519,7 +5457,7 @@
 				)
 			)
 		)
-		(property "MPN" "BSS138LT1G"
+		(property "MPN" "BSS138"
 			(at 106.68 127 0)
 			(hide yes)
 			(show_name no)
@@ -5530,7 +5468,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C82045"
+		(property "LCSC" "C7420339"
 			(at 106.68 127 0)
 			(hide yes)
 			(show_name no)
@@ -5542,13 +5480,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "e074aeb1-bb61-5ffb-9c17-c426a842dc45")
+			(uuid "aa33f09d-9689-5ca4-8296-b43485c82ef0")
 		)
 		(pin "2"
-			(uuid "55fb1d9a-5e0e-5835-bdfe-e7bb12fa7e93")
+			(uuid "15b4976b-d30b-585a-a733-63521020cb1c")
 		)
 		(pin "3"
-			(uuid "182aa666-4da1-57d1-8366-ba489ec2ff0c")
+			(uuid "8cb61644-39d8-5d83-9712-5156dbe0c5a3")
 		)
 		(instances
 			(project "phone-module"
@@ -5658,22 +5596,110 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 106.68 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "5b2569e4-f356-5bcb-975b-745c1c3627a1")
+			(uuid "98622380-94aa-54a3-a88c-bb5c63f16cc9")
 		)
 		(pin "3"
-			(uuid "368638fc-bff0-5324-9c86-06b8fb29a657")
+			(uuid "3bc0a9d8-3df0-5e41-910c-294d2845b898")
 		)
 		(pin "4"
-			(uuid "e24f39da-9075-5e8b-9f3f-3051ffefd99c")
+			(uuid "c7be5a4b-0c2a-5596-bb67-bb5b66108793")
 		)
 		(pin "6"
-			(uuid "08dcb6b0-5efa-587a-992e-6faf46d0d3e3")
+			(uuid "d5716a34-f611-5b86-be9c-f3bc96af60fe")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
 					(reference "K601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 78.74 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4d66812a-d5bd-510b-8724-d5a556f2ddba")
+		(property "Reference" "#PWR102"
+			(at 78.74 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 78.74 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 78.74 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "159a8c9f-8ab7-50ae-89b5-25c617441ed5")
+		)
+		(instances
+			(project "phone-module"
+				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
+					(reference "#PWR102")
 					(unit 1)
 				)
 			)
@@ -5701,7 +5727,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47k 1%"
+		(property "Value" "47k"
 			(at 320.04 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5745,93 +5771,49 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 317.5 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4702TCE"
+			(at 317.5 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25792"
+			(at 317.5 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "71fec9a6-078e-56ad-a7d0-09ebaa1f8eaf")
+			(uuid "3e0dccd5-306c-585b-b51c-c6edb2dd9b5e")
 		)
 		(pin "2"
-			(uuid "a52e3d81-c968-5139-b185-b03bfedf903d")
+			(uuid "b7105480-d033-57e1-88f9-16a24f61e54f")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
 					(reference "R621")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+2V5")
-		(at 48.26 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5437f1a0-fe65-51d9-9ceb-962e0f78a84f")
-		(property "Reference" "#PWR113"
-			(at 48.26 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+2V5"
-			(at 48.26 138.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 48.26 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 48.26 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+2V5\""
-			(at 48.26 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8f4b7a04-c55f-584e-a61c-958f2910e3ac")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR113")
 					(unit 1)
 				)
 			)
@@ -5903,94 +5885,49 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 78.74 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 78.74 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 78.74 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "01c7d39f-041d-554f-9878-941c94ddb544")
+			(uuid "14baf301-c1e0-5ff3-a2cb-728e54b99d05")
 		)
 		(pin "2"
-			(uuid "5d6196b5-7c29-5bd8-9cf1-a7068bccb4ba")
+			(uuid "f55fb4a1-8bda-59da-8992-bebc8e79daa8")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
 					(reference "C601")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 78.74 182.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5e614dce-3319-5caa-b352-190f56dbdc4b")
-		(property "Reference" "#PWR116"
-			(at 78.74 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 78.74 187.198 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 78.74 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e477744e-34d1-573c-b8df-d7bf577b8b66")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR116")
 					(unit 1)
 				)
 			)
@@ -6018,7 +5955,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47k 1%"
+		(property "Value" "47k"
 			(at 320.04 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6062,11 +5999,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 317.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4702TCE"
+			(at 317.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25792"
+			(at 317.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "4da43b73-3fab-56a0-8c40-a29ffb5b9136")
+			(uuid "b2aabde7-4e6b-5100-9942-623f09688aba")
 		)
 		(pin "2"
-			(uuid "37d43797-26c5-5f57-8fad-064d6865f71a")
+			(uuid "b771579c-7136-556d-9c3f-e68b1b3cdb1f")
 		)
 		(instances
 			(project "phone-module"
@@ -6078,40 +6048,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:BSS138")
-		(at 43.18 50.8 0)
+		(lib_id "power:GND")
+		(at 340.36 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "66a89fcb-adf5-53a7-adff-23f44eb4cc67")
-		(property "Reference" "Q601"
-			(at 29.21 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BSS138"
-			(at 29.21 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 43.18 50.8 0)
+		(uuid "77729029-3618-5a2b-870b-5e88b2cb084e")
+		(property "Reference" "#PWR118"
+			(at 340.36 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6121,8 +6069,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-			(at 43.18 50.8 0)
+		(property "Value" "GND"
+			(at 340.36 105.918 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6132,107 +6080,8 @@
 				)
 			)
 		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
-			(at 43.18 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "onsemi"
-			(at 43.18 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "BSS138LT1G"
-			(at 43.18 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C82045"
-			(at 43.18 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9ffe0f64-34ec-519e-b8f2-fe22d68faf68")
-		)
-		(pin "2"
-			(uuid "e82a94c5-02e8-5e68-9498-c413866e52f9")
-		)
-		(pin "3"
-			(uuid "34625ab8-e695-582a-9388-77c8db08b077")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "Q601")
-					(unit 1)
-					(variant
-						(name "Own supply")
-						(dnp yes)
-					)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 83.82 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6e30bfea-bcab-5356-8b70-e798ead03a95")
-		(property "Reference" "R602"
-			(at 86.36 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0"
-			(at 86.36 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 83.82 78.74 0)
+		(property "Footprint" ""
+			(at 340.36 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6243,7 +6092,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 78.74 0)
+			(at 340.36 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6253,19 +6102,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 83.82 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "Own supply: fit. Shared supply: leave off"
-			(at 83.82 78.74 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 340.36 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6276,20 +6114,314 @@
 			)
 		)
 		(pin "1"
-			(uuid "3e5d86bb-e1b9-5a76-a553-e868a89c0840")
-		)
-		(pin "2"
-			(uuid "128a910c-c533-5ca9-bf90-37098c766010")
+			(uuid "a8f88857-f253-591e-9760-6dba8a1652e6")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "R602")
+					(reference "#PWR118")
 					(unit 1)
-					(variant
-						(name "Shared supply")
-						(dnp yes)
-					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 299.72 88.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e3f177d-383b-5bdd-88d4-96a372cfe098")
+		(property "Reference" "R622"
+			(at 299.72 86.106 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2M"
+			(at 299.72 91.694 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 299.72 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 299.72 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 299.72 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2204T5E"
+			(at 299.72 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26113"
+			(at 299.72 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e074aeb1-bb61-5ffb-9c17-c426a842dc45")
+		)
+		(pin "2"
+			(uuid "55fb1d9a-5e0e-5835-bdfe-e7bb12fa7e93")
+		)
+		(instances
+			(project "phone-module"
+				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
+					(reference "R622")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 111.76 68.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7ec4ac7c-4cc0-5e05-a16b-cf2033344a94")
+		(property "Reference" "R604"
+			(at 111.76 65.786 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "30k"
+			(at 111.76 71.374 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 111.76 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 111.76 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 111.76 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F3002T5E"
+			(at 111.76 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17621"
+			(at 111.76 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af3c3085-7c0e-55b2-a981-ecc8a1ee3c79")
+		)
+		(pin "2"
+			(uuid "4c474127-2bc5-550e-8951-f41c3d5f5388")
+		)
+		(instances
+			(project "phone-module"
+				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
+					(reference "R604")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+2V5")
+		(at 48.26 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7fef7f30-d1dd-5947-b296-b97163ee654f")
+		(property "Reference" "#PWR107"
+			(at 48.26 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+2V5"
+			(at 48.26 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+2V5\""
+			(at 48.26 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10895576-a8e1-5e6a-81c9-5b698989e18d")
+		)
+		(instances
+			(project "phone-module"
+				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
+					(reference "#PWR107")
+					(unit 1)
 				)
 			)
 		)
@@ -6304,8 +6436,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "764d0cd2-a61a-5af3-9b3d-282def3541e7")
-		(property "Reference" "#PWR114"
+		(uuid "823177d9-b159-5298-b46a-5d96097024ef")
+		(property "Reference" "#PWR108"
 			(at 48.26 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6361,170 +6493,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9739f7fa-c264-51c1-8745-4b7f44419d0c")
+			(uuid "f7f18324-6e8f-54aa-a1ee-222d192af0fa")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR114")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 299.72 88.9 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7e3f177d-383b-5bdd-88d4-96a372cfe098")
-		(property "Reference" "R622"
-			(at 299.72 86.106 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.2M 1%"
-			(at 299.72 91.694 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 299.72 88.9 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 299.72 88.9 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 299.72 88.9 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ac17ec76-c5a8-5bb0-8590-9b25e80ad972")
-		)
-		(pin "2"
-			(uuid "ae0335a6-1de7-5419-86d4-54e5805a2943")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "R622")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 111.76 68.58 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7ec4ac7c-4cc0-5e05-a16b-cf2033344a94")
-		(property "Reference" "R604"
-			(at 111.76 65.786 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "30.9k 1%"
-			(at 111.76 71.374 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 111.76 68.58 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 68.58 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 111.76 68.58 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4244fb1b-b032-50b5-bfe6-58f1a3435e7d")
-		)
-		(pin "2"
-			(uuid "6ea29f3b-1b8b-5db4-a2f2-af59b56faf7b")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "R604")
+					(reference "#PWR108")
 					(unit 1)
 				)
 			)
@@ -6594,11 +6568,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "FOJAN"
+			(at 55.88 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC2512F3010TS"
+			(at 55.88 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C55174713"
+			(at 55.88 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "d61c9f43-1bc4-5047-9f1e-6e72e6946d13")
+			(uuid "5d4f6f02-e692-5778-b6f1-10d515d44c54")
 		)
 		(pin "2"
-			(uuid "e2b82973-9b11-5025-b393-701d98202b77")
+			(uuid "b4196d1b-39bc-5587-a8f3-9debf5b124e0")
 		)
 		(instances
 			(project "phone-module"
@@ -6631,7 +6638,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47.5k 1%"
+		(property "Value" "47k"
 			(at 45.72 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6675,11 +6682,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 48.26 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4702TCE"
+			(at 48.26 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25792"
+			(at 48.26 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "a88b348d-44ca-5b7b-a534-467121ebfc4c")
+			(uuid "6e715cb9-eef7-571d-a1b0-fbb519aeb15b")
 		)
 		(pin "2"
-			(uuid "e19d485d-6547-5699-a1a7-353c45ff3a3e")
+			(uuid "11963584-cb53-5cdf-b6ff-c01fd1552ea6")
 		)
 		(instances
 			(project "phone-module"
@@ -6700,8 +6740,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8ef1b7c4-aec2-5e74-b52d-21bc9273383a")
-		(property "Reference" "#PWR127"
+		(uuid "94b5e06e-bae6-53a5-93d0-11b89c6c7e90")
+		(property "Reference" "#PWR121"
 			(at 317.5 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6757,12 +6797,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e960f050-8b0c-5f18-bf4c-947ac0c2c98b")
+			(uuid "01c7d39f-041d-554f-9878-941c94ddb544")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR127")
+					(reference "#PWR121")
 					(unit 1)
 				)
 			)
@@ -6770,7 +6810,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 137.16 132.08 0)
+		(at 137.16 184.15 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6778,9 +6818,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "91555ada-4f8b-5ea8-8670-1e6fec955a75")
-		(property "Reference" "#PWR117"
-			(at 137.16 132.08 0)
+		(uuid "a24fdf32-dac5-5cd0-b855-1cc614cec98e")
+		(property "Reference" "#PWR112"
+			(at 137.16 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6791,7 +6831,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 136.398 0)
+			(at 137.16 179.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6802,7 +6842,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 132.08 0)
+			(at 137.16 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6813,7 +6853,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 132.08 0)
+			(at 137.16 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6824,7 +6864,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 137.16 132.08 0)
+			(at 137.16 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6835,12 +6875,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "cec68131-9477-5cbd-b742-554f28680eae")
+			(uuid "368638fc-bff0-5324-9c86-06b8fb29a657")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR117")
+					(reference "#PWR112")
 					(unit 1)
 				)
 			)
@@ -6848,7 +6888,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 182.88 175.26 0)
+		(at 78.74 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6856,9 +6896,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "98d72b0d-6554-5731-bdc3-d01495cf0f48")
-		(property "Reference" "#PWR120"
-			(at 182.88 175.26 0)
+		(uuid "a2f91d12-ab78-5309-b110-611012ebb254")
+		(property "Reference" "#PWR110"
+			(at 78.74 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6869,7 +6909,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 182.88 179.578 0)
+			(at 78.74 187.198 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6880,7 +6920,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 182.88 175.26 0)
+			(at 78.74 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6891,7 +6931,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 175.26 0)
+			(at 78.74 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6902,7 +6942,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 175.26 0)
+			(at 78.74 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6913,243 +6953,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3124f907-3289-5a8e-b96a-f85d87fb15c1")
+			(uuid "a6446b8b-7547-53ba-9a87-346cf778eee7")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR120")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 78.74 172.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9a4749a0-087b-57ed-9841-c51977900d66")
-		(property "Reference" "#PWR115"
-			(at 78.74 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 78.74 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 78.74 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e8f0951c-fb42-5647-8eba-036f91c20e3c")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR115")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 81.28 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9cace4f1-a9c3-54ca-9d21-fd94e8e5e53c")
-		(property "Reference" "#PWR106"
-			(at 81.28 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 81.28 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 81.28 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 81.28 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 81.28 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8e6aad6d-e2d5-5512-9c00-9347dbaab0fd")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR106")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 78.74 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a3591e3b-ec62-5ece-9ee7-fc5c9a20b5a4")
-		(property "Reference" "#PWR108"
-			(at 78.74 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 78.74 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 78.74 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3df5fbd1-d3c1-5d52-a36a-e594c188e3e3")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR108")
+					(reference "#PWR110")
 					(unit 1)
 				)
 			)
@@ -7161,9 +6970,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "a3ab4c7f-0b37-5242-a69f-96982bfc02a4")
 		(property "Reference" "J601"
@@ -7222,15 +7031,93 @@
 			)
 		)
 		(pin "1"
-			(uuid "deafd75c-e97c-59fb-9bab-e6746810f806")
+			(uuid "4ab48eb3-8bf6-572c-b517-b09319cfb588")
 		)
 		(pin "2"
-			(uuid "ba2eed32-352b-5266-b076-e162773179b9")
+			(uuid "e0f981ac-3b17-5c70-a625-1b2e2e13d666")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
 					(reference "J601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 317.5 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a631212c-41ce-57aa-aba7-789b2b1d892a")
+		(property "Reference" "#PWR117"
+			(at 317.5 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 317.5 105.918 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 317.5 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 317.5 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7153b52d-2ea0-5371-a9f2-a18091cc9940")
+		)
+		(instances
+			(project "phone-module"
+				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
+					(reference "#PWR117")
 					(unit 1)
 				)
 			)
@@ -7258,7 +7145,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47k 1%"
+		(property "Value" "47k"
 			(at 320.04 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7302,11 +7189,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 317.5 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4702TCE"
+			(at 317.5 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25792"
+			(at 317.5 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "2f5cbf9b-fc5a-5e33-9904-bdcce945e4a1")
+			(uuid "9dd887f2-ba04-55aa-b2ab-15d56f72586a")
 		)
 		(pin "2"
-			(uuid "fd5fa28a-3a06-5937-b79a-3f71eeb40653")
+			(uuid "cec68131-9477-5cbd-b742-554f28680eae")
 		)
 		(instances
 			(project "phone-module"
@@ -7338,7 +7258,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2M 1%"
+		(property "Value" "2.2M"
 			(at 299.72 157.734 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7381,11 +7301,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 299.72 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2204T5E"
+			(at 299.72 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26113"
+			(at 299.72 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "89c6c45a-b8fa-53a7-badd-c21e12c12c83")
+			(uuid "a88b348d-44ca-5b7b-a534-467121ebfc4c")
 		)
 		(pin "2"
-			(uuid "fccf3a68-b5d8-5a1f-a99c-7023adbb1056")
+			(uuid "e19d485d-6547-5699-a1a7-353c45ff3a3e")
 		)
 		(instances
 			(project "phone-module"
@@ -7417,7 +7370,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2M 1%"
+		(property "Value" "2.2M"
 			(at 299.72 124.714 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7460,11 +7413,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 299.72 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2204T5E"
+			(at 299.72 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26113"
+			(at 299.72 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "cc1fe98e-bd62-5fff-a6b6-7516a7030176")
+			(uuid "1c01b717-990b-5dd7-a273-811af167dfb6")
 		)
 		(pin "2"
-			(uuid "653626a2-ee4a-548c-9274-0dd5e789213a")
+			(uuid "03a33a44-2046-5907-b85d-ba16232de32d")
 		)
 		(instances
 			(project "phone-module"
@@ -7497,7 +7483,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MB4S"
+		(property "Value" "MB10S"
 			(at 175.26 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7519,7 +7505,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.vishay.com/docs/88661/mb2s.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2488.pdf"
 			(at 170.18 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -7530,7 +7516,7 @@
 				)
 			)
 		)
-		(property "Description" "Miniature Glass Passivated Single-Phase Surface Mount Bridge Rectifiers, 280V Vrms, 0.5A If, TO-269AA"
+		(property "Description" "Bridge rectifier, 1 A, 1000 V, MBS"
 			(at 170.18 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -7541,7 +7527,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay"
+		(property "Manufacturer" "MDD"
 			(at 170.18 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -7552,7 +7538,7 @@
 				)
 			)
 		)
-		(property "MPN" "MB4S-E3/80"
+		(property "MPN" "MB10S-50MIL"
 			(at 170.18 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -7563,7 +7549,18 @@
 				)
 			)
 		)
-		(property "LCSC" "C145443"
+		(property "LCSC" "C2488"
+			(at 170.18 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
 			(at 170.18 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -7575,16 +7572,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "5141eaa9-4fee-519b-aaf5-d7eda8fc88f9")
+			(uuid "e24f39da-9075-5e8b-9f3f-3051ffefd99c")
 		)
 		(pin "2"
-			(uuid "4620290b-bc59-5573-9c8f-a5215528320d")
+			(uuid "08dcb6b0-5efa-587a-992e-6faf46d0d3e3")
 		)
 		(pin "3"
-			(uuid "ce0dc8c7-b3c1-5335-ad78-04191ef4bb55")
+			(uuid "3e5d86bb-e1b9-5a76-a553-e868a89c0840")
 		)
 		(pin "4"
-			(uuid "5b543e74-237e-555f-8e5c-ad2f2eddb56d")
+			(uuid "128a910c-c533-5ca9-bf90-37098c766010")
 		)
 		(instances
 			(project "phone-module"
@@ -7597,7 +7594,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 340.36 167.64 0)
+		(at 317.5 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7605,9 +7602,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "bb7e2ac0-a5dc-50f0-b033-9f7e445cd5c6")
-		(property "Reference" "#PWR128"
-			(at 340.36 167.64 0)
+		(uuid "c2660882-46f7-50d0-b81a-6daf468b52ef")
+		(property "Reference" "#PWR119"
+			(at 317.5 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7618,7 +7615,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 340.36 171.958 0)
+			(at 317.5 138.938 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7629,7 +7626,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 340.36 167.64 0)
+			(at 317.5 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7640,7 +7637,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 340.36 167.64 0)
+			(at 317.5 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7651,7 +7648,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 340.36 167.64 0)
+			(at 317.5 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7662,90 +7659,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a1da852c-7906-5368-a2c6-637030d1b545")
+			(uuid "9df8d7e8-2dbd-5980-add3-e98af7948435")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR128")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 93.98 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c55ba7b8-4896-516e-b575-39b7ad0d8f25")
-		(property "Reference" "#PWR110"
-			(at 93.98 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 93.98 149.098 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 93.98 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 93.98 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2d2fa6e9-39ce-5166-9098-32e7f9df4dd3")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR110")
+					(reference "#PWR119")
 					(unit 1)
 				)
 			)
@@ -7817,16 +7736,127 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 93.98 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1003TCE"
+			(at 93.98 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 93.98 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "06c111b6-d557-58b4-a86c-e7a4490c269c")
+			(uuid "a9bd2593-c816-50fd-991d-3434c9df1cc3")
 		)
 		(pin "2"
-			(uuid "a8f88857-f253-591e-9760-6dba8a1652e6")
+			(uuid "5c319b18-e106-5161-acb6-042cf3f45cda")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
 					(reference "R609")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 317.5 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cbb10007-89ee-5c8e-be9b-1179d33d0785")
+		(property "Reference" "#PWR115"
+			(at 317.5 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 317.5 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 317.5 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 317.5 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b17c788-d4e6-569e-96ff-67b2d896a963")
+		)
+		(instances
+			(project "phone-module"
+				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
+					(reference "#PWR115")
 					(unit 1)
 				)
 			)
@@ -7853,7 +7883,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2M 1%"
+		(property "Value" "2.2M"
 			(at 299.72 190.754 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7896,11 +7926,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 299.72 187.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2204T5E"
+			(at 299.72 187.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26113"
+			(at 299.72 187.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "3de01ee6-c276-5342-b328-9ee186be184c")
+			(uuid "d61c9f43-1bc4-5047-9f1e-6e72e6946d13")
 		)
 		(pin "2"
-			(uuid "bd82ffa4-b0b1-5ca3-a2d7-7c11d38dd40f")
+			(uuid "e2b82973-9b11-5025-b393-701d98202b77")
 		)
 		(instances
 			(project "phone-module"
@@ -7913,7 +7976,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 137.16 184.15 180)
+		(at 160.02 161.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7921,9 +7984,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d19ebc6c-8fc5-58f8-a34d-e9e46e93ea42")
-		(property "Reference" "#PWR118"
-			(at 137.16 184.15 0)
+		(uuid "d3b5b527-c783-598a-b146-4d039d90a8cf")
+		(property "Reference" "#PWR113"
+			(at 160.02 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7934,7 +7997,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 179.832 0)
+			(at 160.02 165.608 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7945,7 +8008,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 184.15 0)
+			(at 160.02 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7956,7 +8019,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 184.15 0)
+			(at 160.02 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7967,7 +8030,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 137.16 184.15 0)
+			(at 160.02 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7978,12 +8041,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "29d5893f-6561-5a69-bfc7-dd8430e9827d")
+			(uuid "a294101e-abec-5719-97ab-89d1b67ef1a6")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR118")
+					(reference "#PWR113")
 					(unit 1)
 				)
 			)
@@ -8011,7 +8074,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47k 1%"
+		(property "Value" "47k"
 			(at 320.04 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8055,11 +8118,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 317.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4702TCE"
+			(at 317.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25792"
+			(at 317.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "ea9fbd51-52ae-5155-b0f8-695f7154ac50")
+			(uuid "7904d76c-901b-5fda-bbdb-f272c5079f17")
 		)
 		(pin "2"
-			(uuid "ca303deb-5d2d-5b18-a301-f4770f79bf25")
+			(uuid "e8f0951c-fb42-5647-8eba-036f91c20e3c")
 		)
 		(instances
 			(project "phone-module"
@@ -8072,7 +8168,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 317.5 101.6 0)
+		(at 340.36 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8080,9 +8176,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d80e8485-59a3-5315-88e2-0b292bb81309")
-		(property "Reference" "#PWR123"
-			(at 317.5 101.6 0)
+		(uuid "d7fa6848-23e5-5adc-80d9-eec4916769f6")
+		(property "Reference" "#PWR122"
+			(at 340.36 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8093,7 +8189,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 317.5 105.918 0)
+			(at 340.36 171.958 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8104,7 +8200,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 317.5 101.6 0)
+			(at 340.36 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8115,7 +8211,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 317.5 101.6 0)
+			(at 340.36 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8126,7 +8222,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 317.5 101.6 0)
+			(at 340.36 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8137,173 +8233,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "dfb1c54d-d8a7-59f0-9df8-840e27a2ac04")
+			(uuid "bdd0f219-730f-5ef2-ac0a-6e99751833bc")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR123")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 69.85 48.26 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d975838a-399b-5077-81e5-aa96f56f2418")
-		(property "Reference" "R606"
-			(at 69.85 45.466 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "680"
-			(at 69.85 51.054 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 69.85 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 69.85 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "83c3e3fe-deaa-5e99-a5b5-29e98c697f6c")
-		)
-		(pin "2"
-			(uuid "f7034f5d-b4fe-578e-b684-4b2522249f7b")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "R606")
-					(unit 1)
-					(variant
-						(name "Own supply")
-						(dnp yes)
-					)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 317.5 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dbb49e7e-a9f8-58a7-b40d-7ebd1d473e56")
-		(property "Reference" "#PWR125"
-			(at 317.5 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 317.5 138.938 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 317.5 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 317.5 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "49d2ebe2-b2dd-55ae-91fb-3d1451f4cb81")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR125")
+					(reference "#PWR122")
 					(unit 1)
 				)
 			)
@@ -8375,11 +8310,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 340.36 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B103KB5NNNC"
+			(at 340.36 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15195"
+			(at 340.36 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "1eee8c86-19fd-59c9-ac16-f55feb3212b8")
+			(uuid "5d6196b5-7c29-5bd8-9cf1-a7068bccb4ba")
 		)
 		(pin "2"
-			(uuid "71fc8342-54b0-5d03-8927-ed4a56fe857b")
+			(uuid "e477744e-34d1-573c-b8df-d7bf577b8b66")
 		)
 		(instances
 			(project "phone-module"
@@ -8391,102 +8359,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 71.12 68.58 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e7aa2c0f-8874-5eac-84c8-8876c8abbc26")
-		(property "Reference" "R605"
-			(at 71.12 65.786 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 71.12 71.374 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 71.12 68.58 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 68.58 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 71.12 68.58 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "Shared supply: fit. Own supply: leave off"
-			(at 71.12 68.58 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eb63f02d-4987-5f57-82e5-6473406daf31")
-		)
-		(pin "2"
-			(uuid "4a9e7458-3cd0-5c8e-866e-31cc5cf77dae")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "R605")
-					(unit 1)
-					(variant
-						(name "Own supply")
-						(dnp yes)
-					)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 45.72 57.15 0)
+		(at 317.5 200.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8494,9 +8368,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e9d2d512-0f77-58b7-a81d-7e46ec552df2")
-		(property "Reference" "#PWR107"
-			(at 45.72 57.15 0)
+		(uuid "e80100e3-55b7-54ab-b272-0b82f0d1ab91")
+		(property "Reference" "#PWR123"
+			(at 317.5 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8507,7 +8381,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.72 61.468 0)
+			(at 317.5 204.978 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8518,7 +8392,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 57.15 0)
+			(at 317.5 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8529,7 +8403,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 57.15 0)
+			(at 317.5 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8540,7 +8414,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 45.72 57.15 0)
+			(at 317.5 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8551,137 +8425,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "3e0dccd5-306c-585b-b51c-c6edb2dd9b5e")
+			(uuid "a578aca1-55ee-5479-8317-d399f14b89cc")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "#PWR107")
+					(reference "#PWR123")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "phone-module:TLP172GM")
-		(at 55.88 58.42 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ee4f6521-3415-526a-a777-57a049e4e471")
-		(property "Reference" "K602"
-			(at 63.5 57.15 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TLP172GM"
-			(at 63.5 59.69 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:Toshiba_SOIC-4-6_4.4x3.6mm_P1.27mm"
-			(at 55.88 58.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/us/semiconductor/product/isolators-solid-state-relays/photorelay-mosfet-output/detail.TLP172GM.html"
-			(at 55.88 58.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "MOSFET output photorelay, 350 V, 110 mA, 4-pin SO6"
-			(at 55.88 58.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Toshiba"
-			(at 55.88 58.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TLP172GM(TPL,E"
-			(at 55.88 58.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C261926"
-			(at 55.88 58.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4ab48eb3-8bf6-572c-b517-b09319cfb588")
-		)
-		(pin "3"
-			(uuid "e0f981ac-3b17-5c70-a625-1b2e2e13d666")
-		)
-		(pin "4"
-			(uuid "e87beccb-0ff2-5d30-80cb-9ab736a7883d")
-		)
-		(pin "6"
-			(uuid "2a186849-e05a-5386-b262-e18671eb4763")
-		)
-		(instances
-			(project "phone-module"
-				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
-					(reference "K602")
-					(unit 1)
-					(variant
-						(name "Own supply")
-						(dnp yes)
-					)
 				)
 			)
 		)
@@ -8752,11 +8502,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 340.36 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B103KB5NNNC"
+			(at 340.36 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15195"
+			(at 340.36 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "9d163545-1da2-56d0-bb8d-fcc28a5e7d47")
+			(uuid "21b040bf-9c8f-51a8-8aa6-7b1652d69bda")
 		)
 		(pin "2"
-			(uuid "f3b69256-6f92-5061-b9d4-cfd7f7d73deb")
+			(uuid "06c111b6-d557-58b4-a86c-e7a4490c269c")
 		)
 		(instances
 			(project "phone-module"
@@ -8788,7 +8571,7 @@
 				)
 			)
 		)
-		(property "Value" "30.9k 1%"
+		(property "Value" "30k"
 			(at 96.52 71.374 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8798,7 +8581,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 96.52 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -8831,11 +8614,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 96.52 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F3002T5E"
+			(at 96.52 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17621"
+			(at 96.52 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "a294101e-abec-5719-97ab-89d1b67ef1a6")
+			(uuid "c9f0f8d6-294d-5a02-9f2d-20c8ff92ee7f")
 		)
 		(pin "2"
-			(uuid "875adeb8-13b1-5a72-ac0d-9dedb3fc0282")
+			(uuid "32d5e2c2-da95-5410-9845-df33a615adc8")
 		)
 		(instances
 			(project "phone-module"
@@ -8867,7 +8683,7 @@
 				)
 			)
 		)
-		(property "Value" "680"
+		(property "Value" "470"
 			(at 91.44 119.634 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8910,16 +8726,127 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 91.44 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 91.44 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25117"
+			(at 91.44 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "8ad5ea50-0e67-5513-a1bd-40813e555f8c")
+			(uuid "94214868-9105-561c-97bb-cb461091421e")
 		)
 		(pin "2"
-			(uuid "c6b0c6ed-9d52-5b8b-99a7-beab35f66166")
+			(uuid "c9183be6-a396-52b1-9db8-b1a0f9b38914")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
 					(reference "R607")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 109.22 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f73b419c-08c9-5bbc-9fdf-5b956bb601f0")
+		(property "Reference" "#PWR103"
+			(at 109.22 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 137.668 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 109.22 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfcbb2c5-2bea-5a87-a3d9-415d9a2757d6")
+		)
+		(instances
+			(project "phone-module"
+				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
+					(reference "#PWR103")
 					(unit 1)
 				)
 			)
@@ -8991,11 +8918,44 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 340.36 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B103KB5NNNC"
+			(at 340.36 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15195"
+			(at 340.36 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "550f1595-97ba-5468-85e9-81a30522cb8e")
+			(uuid "2fb5f478-7efb-599a-9243-8065eb350d6f")
 		)
 		(pin "2"
-			(uuid "6f0aaaed-a93e-5a51-bf31-fed8709af078")
+			(uuid "29d5893f-6561-5a69-bfc7-dd8430e9827d")
 		)
 		(instances
 			(project "phone-module"
@@ -9028,7 +8988,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2n 1kV"
+		(property "Value" "1n 2kV"
 			(at 140.462 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9072,16 +9032,127 @@
 				)
 			)
 		)
+		(property "Manufacturer" "FH"
+			(at 137.16 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206B102K202NT"
+			(at 137.16 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C9196"
+			(at 137.16 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "69506e50-dd6f-5ec1-91e6-cc8391f47f38")
+			(uuid "66e2554c-336a-5f37-b551-2ab2d53f642c")
 		)
 		(pin "2"
-			(uuid "9dd887f2-ba04-55aa-b2ab-15d56f72586a")
+			(uuid "70aa67b3-cfbd-5d0e-b645-369aac2dd199")
 		)
 		(instances
 			(project "phone-module"
 				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
 					(reference "C602")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 340.36 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fedb07d7-b70f-56dc-b3a0-32b4a89c4001")
+		(property "Reference" "#PWR116"
+			(at 340.36 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 340.36 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 340.36 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 340.36 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c6b0c6ed-9d52-5b8b-99a7-beab35f66166")
+		)
+		(instances
+			(project "phone-module"
+				(path "/71837727-5d36-5897-bab7-5702c9694916/29727c73-aa6e-57a9-a729-d4fd7feacfd4"
+					(reference "#PWR116")
 					(unit 1)
 				)
 			)
