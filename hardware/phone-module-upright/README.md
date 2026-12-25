@@ -34,7 +34,7 @@ that each block ends at its own pins.
 | L301 | 10 uH, 4.5 mm tall | Coilcraft LPS6235-103MRC, 3.5 mm tall | It has to clear the case wall |
 | D101, D401 to D404, D431 to D434, D501 to D504 | 1N4148W (SOD-123) | 1N4148WS (SOD-323) | Half the area |
 | U401, U502 | TLV9062IDR (SOIC-8) | TLV9062IDGKR (VSSOP-8) | Half the area |
-| Q405, Q407, Q435, Q437 | KiCad's SOT-23 pads | onsemi's recommended SOT-23 pads | Leaves 1 mm for a track under the part |
+| Q402, Q403, Q405, Q407, Q432, Q433, Q435, Q437 | KiCad's SOT-23 pads | onsemi's recommended SOT-23 pads | Leaves 1 mm for a track under the part |
 | R603, R604 | 30 k in 0805 | 30 k in 1206 | Tracks pass under them |
 | J101, J601 | Straight headers | Right-angle headers | The board stands up |
 
@@ -47,14 +47,15 @@ machine-placed has its LCSC number, maker and maker's part number in the schemat
 Fabrication Toolkit can write the parts list and position file.
 
 - 52 different parts to place: 22 basic, 9 preferred extended, 21 extended. Of the 182 pieces, 151 are basic or preferred.
-- C404 and C434 are left empty on purpose (marked "do not populate"). Leave them out of the order.
-- J101 and J601 are ordinary 2.54 mm headers without an LCSC number. Solder them by hand.
+- C404 and C434 are left empty on purpose, and J101 and J601 are ordinary 2.54 mm headers to solder by hand. All four are
+  left out of the parts list and position file.
 - Parts on both faces need JLCPCB's Standard assembly, which charges a loading fee for every part type, basic or not.
 - Standard assembly takes boards or panels of at least 70 x 70 mm, so this board has to be ordered as a panel.
 - L301 is the part most likely to run out: JLCPCB had 92 on 2026-12-25.
 - Fabrication Toolkit turns some parts the wrong way. Its corrections for U201, U301, U401, U501, U502, D601 and K601 are stored on
   the board as "FT Rotation Offset". They need the plugin's automatic translations option left on. Still check pin 1 in
   JLCPCB's placement preview.
+- Keep one footprint for each part number. JLCPCB skips a part number that is on two lines of the parts list.
 - Prices and stock change. Check both before ordering.
 
 ## Fit in the PM2414

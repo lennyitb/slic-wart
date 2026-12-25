@@ -4675,9 +4675,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "0b8aa51a-a317-5c91-93cd-9239ad5cbe55")
 		(property "Reference" "C404"
@@ -10823,9 +10823,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "cdd5c3d8-e236-5847-95b0-454ea723a9ca")
 		(property "Reference" "C434"

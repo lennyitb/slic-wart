@@ -44,8 +44,8 @@ machine-placed has its LCSC number, maker and maker's part number in the schemat
 Fabrication Toolkit can write the parts list and position file.
 
 - 52 different parts to place: 23 basic, 9 preferred extended, 20 extended. Of the 182 pieces, 153 are basic or preferred.
-- C404 and C434 are left empty on purpose (marked "do not populate"). Leave them out of the order.
-- J101 and J601 are ordinary 2.54 mm headers without an LCSC number. Solder them by hand.
+- C404 and C434 are left empty on purpose, and J101 and J601 are ordinary 2.54 mm headers to solder by hand. All four are
+  left out of the parts list and position file.
 - All machine-placed parts are on the top, so JLCPCB's cheaper Economic assembly should fit. It charges a loading fee only for
   the extended parts.
 - Fabrication Toolkit turns some parts the wrong way. Its corrections for U201, U301, U501, D601 and K601 are stored on

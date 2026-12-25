@@ -3116,7 +3116,7 @@
 		)
 		(path "/29727c73-aa6e-57a9-a729-d4fd7feacfd4/a3ab4c7f-0b37-5242-a69f-96982bfc02a4")
 		(sheetname "/6. Phone line/")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -25906,7 +25906,7 @@
 		)
 		(path "/e4e0fdde-fc50-5980-a26c-48657950f762/6137f509-48c9-5b35-a727-a8c91ef4957d")
 		(sheetname "/1. Connections and power/")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -33627,7 +33627,7 @@
 		)
 		(path "/d03efdc7-37f9-5786-a336-ee2ea13d4435/0b8aa51a-a317-5c91-93cd-9239ad5cbe55")
 		(sheetname "/4. Line amplifiers/")
-		(attr smd exclude_from_pos_files dnp)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.14058 -0.51)
@@ -33789,7 +33789,7 @@
 		)
 		(path "/d03efdc7-37f9-5786-a336-ee2ea13d4435/cdd5c3d8-e236-5847-95b0-454ea723a9ca")
 		(sheetname "/4. Line amplifiers/")
-		(attr smd exclude_from_pos_files dnp)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.14058 -0.51)

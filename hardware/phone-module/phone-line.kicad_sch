@@ -6970,9 +6970,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "a3ab4c7f-0b37-5242-a69f-96982bfc02a4")
 		(property "Reference" "J601"
