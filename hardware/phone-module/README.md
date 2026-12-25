@@ -52,8 +52,9 @@ Fabrication Toolkit can write the parts list and position file.
 - All machine-placed parts are on the top, so JLCPCB's cheaper Economic assembly should fit. It charges a loading fee only for
   the extended parts.
 - Fabrication Toolkit turns some parts the wrong way. Its corrections for U201, U301, U501, D601 and K601 are stored on
-  the board as "FT Rotation Offset". They need the plugin's automatic translations option left on. Still check pin 1 in
-  JLCPCB's placement preview.
+  the board as "FT Rotation Offset". They need the plugin's automatic translations option left on. Checked in JLCPCB's
+  placement preview on 2026-12-25 with the files in `jlcpcb/`: all 52 part types matched, and every part with a direction faces
+  the right way. Look again after any change.
 - Prices and stock change. Check both before ordering.
 
 ## Status
