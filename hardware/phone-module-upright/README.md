@@ -52,6 +52,9 @@ Fabrication Toolkit can write the parts list and position file.
 - Parts on both faces need JLCPCB's Standard assembly, which charges a loading fee for every part type, basic or not.
 - Standard assembly takes boards or panels of at least 70 x 70 mm, so this board has to be ordered as a panel.
 - L301 is the part most likely to run out: JLCPCB had 92 on 2026-12-25.
+- Fabrication Toolkit turns some parts the wrong way. Its corrections for U201, U301, U401, U501, U502, D601 and K601 are stored on
+  the board as "FT Rotation Offset". They need the plugin's automatic translations option left on. Still check pin 1 in
+  JLCPCB's placement preview.
 - Prices and stock change. Check both before ordering.
 
 ## Fit in the PM2414

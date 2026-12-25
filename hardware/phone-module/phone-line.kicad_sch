@@ -5596,6 +5596,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 106.68 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "98622380-94aa-54a3-a88c-bb5c63f16cc9")
 		)
@@ -7539,6 +7550,17 @@
 			)
 		)
 		(property "LCSC" "C2488"
+			(at 170.18 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
 			(at 170.18 157.48 0)
 			(hide yes)
 			(show_name no)

@@ -48,6 +48,9 @@ Fabrication Toolkit can write the parts list and position file.
 - J101 and J601 are ordinary 2.54 mm headers without an LCSC number. Solder them by hand.
 - All machine-placed parts are on the top, so JLCPCB's cheaper Economic assembly should fit. It charges a loading fee only for
   the extended parts.
+- Fabrication Toolkit turns some parts the wrong way. Its corrections for U201, U301, U501, D601 and K601 are stored on
+  the board as "FT Rotation Offset". They need the plugin's automatic translations option left on. Still check pin 1 in
+  JLCPCB's placement preview.
 - Prices and stock change. Check both before ordering.
 
 ## Status

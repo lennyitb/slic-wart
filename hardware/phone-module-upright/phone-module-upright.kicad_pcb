@@ -15658,6 +15658,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d49ded24-0be3-40b2-a529-07d91007503f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/29727c73-aa6e-57a9-a729-d4fd7feacfd4/49799fc2-15a5-5bc8-a8e0-985f1b6d92a6")
 		(sheetname "/6. Phone line/")
 		(attr smd)
@@ -18738,6 +18749,17 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "7d7c99c6-491b-4b51-b14c-03605f28cc67")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "270"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "abff0971-cf8d-481b-a674-84967e988243")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24660,6 +24682,17 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fe716f97-8085-49db-932b-f7a9f4483386")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/1771c02c-8583-58a3-aa2b-000725a525ec/1cde1199-b5c6-5492-b819-672e73a7d558")
@@ -30621,7 +30654,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "+2V5")
-			(pinfunction "K_1")
+			(pinfunction "REF_1")
 			(pintype "passive")
 			(uuid "fc8ed2a8-14c0-48fa-8b36-51177a56cb62")
 		)
@@ -30631,7 +30664,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "+2V5")
-			(pinfunction "A_2")
+			(pinfunction "K_2")
 			(pintype "passive")
 			(uuid "d3c53e8d-8fb8-42c2-80aa-bd737f04ee3c")
 		)
@@ -30641,7 +30674,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "NC_3")
+			(pinfunction "A_3")
 			(pintype "no_connect")
 			(uuid "3715cac9-a9b3-4102-9aad-ce21a1cd651b")
 		)
@@ -30760,6 +30793,17 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "FT Rotation Offset" "90"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e8e8724a-b3a8-4c33-80d3-425283c0e564")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/d03efdc7-37f9-5786-a336-ee2ea13d4435/cd9a1a1a-9a18-58c1-9150-d4c730ed77cc")
@@ -37108,6 +37152,17 @@
 				(justify mirror)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cc5a7b1d-03db-4917-b2e3-064f19ab3c87")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/29727c73-aa6e-57a9-a729-d4fd7feacfd4/baf9e98c-e4b7-50a7-9d29-1806ba88f56e")
 		(sheetname "/6. Phone line/")
 		(attr smd)
@@ -37841,6 +37896,17 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "082ec1c6-96c6-472e-8175-e4c260ccb443")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/19953dbe-0009-5d71-b95b-6a9d1678b126/84dad4a6-921c-5d52-bd1a-7c51ce092609")
@@ -42715,6 +42781,17 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "FT Rotation Offset" "90"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "137ecd3f-6a9f-42c0-b839-811ec38540ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/1771c02c-8583-58a3-aa2b-000725a525ec/d5c1b245-6a63-5303-ba7a-7fa1ca1f2d88")

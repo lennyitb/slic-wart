@@ -7204,6 +7204,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c546fae6-a1ba-484a-8d59-9d42eae26a1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/29727c73-aa6e-57a9-a729-d4fd7feacfd4/49799fc2-15a5-5bc8-a8e0-985f1b6d92a6")
 		(sheetname "/6. Phone line/")
 		(attr smd)
@@ -13268,7 +13279,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+2V5")
-			(pinfunction "K_1")
+			(pinfunction "REF_1")
 			(pintype "passive")
 			(uuid "45e12142-5847-477f-a9b4-92ca752094ed")
 		)
@@ -13278,7 +13289,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+2V5")
-			(pinfunction "A_2")
+			(pinfunction "K_2")
 			(pintype "passive")
 			(uuid "d8b310db-6b0f-40e6-8ae4-0ecf4947527c")
 		)
@@ -13288,7 +13299,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "NC_3")
+			(pinfunction "A_3")
 			(pintype "no_connect")
 			(uuid "ce5602e7-61dd-4335-af2c-191e75930181")
 		)
@@ -14624,6 +14635,17 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "994e51f8-b530-42b0-8ec6-40d48572cd92")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2856da64-fe0f-484b-9665-e0413168dda8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21923,6 +21945,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "270"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e56be5aa-20bd-4161-aea4-27a92154ea34")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/e4c1f719-941d-5298-9d1a-7f3211172153/26a60bc1-a45d-51f0-bd51-767e0e46bfce")
 		(sheetname "/3. High-voltage supply/")
 		(attr smd)
@@ -25041,6 +25074,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78516f8a-3327-49ec-b789-ff03ccff3f95")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/1771c02c-8583-58a3-aa2b-000725a525ec/1cde1199-b5c6-5492-b819-672e73a7d558")
 		(sheetname "/5. Audio/")
 		(attr smd)
@@ -27070,6 +27114,17 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ea96ff00-47da-4cc2-b846-c840eafe1bfd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1baa18b-ef0e-4823-bf7e-f2ca1aa3e6c9")
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -5779,6 +5779,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 91.44 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "922031bf-aade-53c0-9efe-47622f21bb57")
 		)
@@ -7700,6 +7711,17 @@
 			)
 		)
 		(property "LCSC" "C398356"
+			(at 287.02 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "90"
 			(at 287.02 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10774,6 +10796,17 @@
 			)
 		)
 		(property "LCSC" "C398356"
+			(at 53.34 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "90"
 			(at 53.34 208.28 0)
 			(hide yes)
 			(show_name no)
