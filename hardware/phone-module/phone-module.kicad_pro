@@ -37,5 +37,425 @@
       "6. Phone line, lamp safety and sensing"
     ]
   ],
-  "text_variables": {}
+  "text_variables": {},
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "via_diameter": 0.5,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "name": "HV",
+        "clearance": 0.2,
+        "track_width": 0.4,
+        "via_diameter": 0.5,
+        "via_drill": 0.3,
+        "priority": 0,
+        "pcb_color": "rgba(200, 40, 40, 1.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "Power",
+        "clearance": 0.15,
+        "track_width": 0.3,
+        "via_diameter": 0.5,
+        "via_drill": 0.3,
+        "priority": 1,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "HV_AMP_T",
+        "priority": 5,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "HV_AMP_R",
+        "priority": 6,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "HV_VHV",
+        "priority": 7,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "HV_N3",
+        "priority": 8,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "HV_N2",
+        "priority": 9,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "HV_N1",
+        "priority": 10,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "HV_SW",
+        "priority": 11,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "HV_TIP",
+        "priority": 12,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "HV_RING",
+        "priority": 13,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "HV_CLAMP",
+        "priority": 14,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "HV_TA",
+        "priority": 15,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      }
+    ],
+    "meta": {
+      "version": 5
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D401-A)"
+      },
+      {
+        "netclass": "HV_AMP_T",
+        "pattern": "Net-(D401-A)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(Q404-E)"
+      },
+      {
+        "netclass": "HV_AMP_T",
+        "pattern": "Net-(Q404-E)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D402-K)"
+      },
+      {
+        "netclass": "HV_AMP_T",
+        "pattern": "Net-(D402-K)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(Q406-E)"
+      },
+      {
+        "netclass": "HV_AMP_T",
+        "pattern": "Net-(Q406-E)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D401-K)"
+      },
+      {
+        "netclass": "HV_AMP_T",
+        "pattern": "Net-(D401-K)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "/6. Phone line/AMP_TIP"
+      },
+      {
+        "netclass": "HV_AMP_T",
+        "pattern": "/6. Phone line/AMP_TIP"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D431-A)"
+      },
+      {
+        "netclass": "HV_AMP_R",
+        "pattern": "Net-(D431-A)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(Q434-E)"
+      },
+      {
+        "netclass": "HV_AMP_R",
+        "pattern": "Net-(Q434-E)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D432-K)"
+      },
+      {
+        "netclass": "HV_AMP_R",
+        "pattern": "Net-(D432-K)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(Q436-E)"
+      },
+      {
+        "netclass": "HV_AMP_R",
+        "pattern": "Net-(Q436-E)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D431-K)"
+      },
+      {
+        "netclass": "HV_AMP_R",
+        "pattern": "Net-(D431-K)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "/6. Phone line/AMP_RING"
+      },
+      {
+        "netclass": "HV_AMP_R",
+        "pattern": "/6. Phone line/AMP_RING"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "/3. High-voltage supply/VHV"
+      },
+      {
+        "netclass": "HV_VHV",
+        "pattern": "/3. High-voltage supply/VHV"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(Q403-E)"
+      },
+      {
+        "netclass": "HV_VHV",
+        "pattern": "Net-(Q403-E)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(Q433-E)"
+      },
+      {
+        "netclass": "HV_VHV",
+        "pattern": "Net-(Q433-E)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D404-K)"
+      },
+      {
+        "netclass": "HV_VHV",
+        "pattern": "Net-(D404-K)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D434-K)"
+      },
+      {
+        "netclass": "HV_VHV",
+        "pattern": "Net-(D434-K)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D403-K)"
+      },
+      {
+        "netclass": "HV_VHV",
+        "pattern": "Net-(D403-K)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D433-K)"
+      },
+      {
+        "netclass": "HV_VHV",
+        "pattern": "Net-(D433-K)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D303-K)"
+      },
+      {
+        "netclass": "HV_N3",
+        "pattern": "Net-(D303-K)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D302-K)"
+      },
+      {
+        "netclass": "HV_N2",
+        "pattern": "Net-(D302-K)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D301-K)"
+      },
+      {
+        "netclass": "HV_N1",
+        "pattern": "Net-(D301-K)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D301-A)"
+      },
+      {
+        "netclass": "HV_SW",
+        "pattern": "Net-(D301-A)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(C307-Pad1)"
+      },
+      {
+        "netclass": "HV_SW",
+        "pattern": "Net-(C307-Pad1)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "/6. Phone line/TIP"
+      },
+      {
+        "netclass": "HV_TIP",
+        "pattern": "/6. Phone line/TIP"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(C510-Pad2)"
+      },
+      {
+        "netclass": "HV_TIP",
+        "pattern": "Net-(C510-Pad2)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "/6. Phone line/RING"
+      },
+      {
+        "netclass": "HV_RING",
+        "pattern": "/6. Phone line/RING"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(C511-Pad2)"
+      },
+      {
+        "netclass": "HV_RING",
+        "pattern": "Net-(C511-Pad2)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D601-+)"
+      },
+      {
+        "netclass": "HV_CLAMP",
+        "pattern": "Net-(D601-+)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(K601-Pad6)"
+      },
+      {
+        "netclass": "HV_TA",
+        "pattern": "Net-(K601-Pad6)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(R603-Pad2)"
+      },
+      {
+        "netclass": "HV_TA",
+        "pattern": "Net-(R603-Pad2)"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5VA"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3.3VA"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GND"
+      }
+    ]
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.1,
+        "min_track_width": 0.15,
+        "min_via_diameter": 0.45,
+        "min_through_hole_diameter": 0.2,
+        "min_via_annular_width": 0.1,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25,
+        "min_connection": 0.0,
+        "solder_mask_to_copper_clearance": 0.0,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.6,
+        "min_text_thickness": 0.1
+      },
+      "track_widths": [
+        0.0,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.8
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.5,
+          "drill": 0.3
+        }
+      ]
+    }
+  }
 }
