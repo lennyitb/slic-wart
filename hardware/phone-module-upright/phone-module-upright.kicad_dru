@@ -1,5 +1,5 @@
 (version 1)
-# Nets in class HV carry up to 122 V. IPC-2221B asks for 0.6 mm on the outer
+# Nets in class HV carry up to 124 V. IPC-2221B asks for 0.6 mm on the outer
 # layers and 0.2 mm on the inner layers for 101 to 150 V.
 # When two rules match, KiCad uses the one that comes last.
 

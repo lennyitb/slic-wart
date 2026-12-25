@@ -9,9 +9,194 @@
 		(date "2026-12-24")
 		(rev "A (draft)")
 		(company "One-line phone module")
-		(comment 1 "One amplifier per phone wire, gain 54")
+		(comment 1 "One amplifier per phone wire, gain 50")
 	)
 	(lib_symbols
+		(symbol "Reference_Voltage:TL432DBZ"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -2.54 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TL432DBZ"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 0 -4.318 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+				(at 0.762 -6.096 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "Shunt Regulator, SOT-23"
+				(at 0 -7.874 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode device shunt regulator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TL432DBZ_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 0 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -0.762) (xy -0.762 0.762) (xy 0.762 0) (xy -0.762 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 -0.762) (xy 0.762 -0.762) (xy 0.762 0.762) (xy 0.762 0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TL432DBZ_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name "REF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.27)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.27)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Amplifier_Operational:TLV9062xD"
 			(pin_names
 				(offset 0.127)
@@ -757,676 +942,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Reference_Voltage:LM4040DBZ-2.5"
-			(pin_names
-				(offset 0.0254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "LM4040DBZ-2.5"
-				(at 0 -3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" "2.500V Precision Micropower Shunt Voltage Reference, SOT-23"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode device voltage reference shunt"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LM4040DBZ-2.5_0_1"
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 0 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy 0.635 0) (xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0.635 -1.27) (xy 0.635 1.27) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "LM4040DBZ-2.5_1_1"
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -1.27 0 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Transistor_BJT:MMBT3904"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "MMBT3904"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "NPN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=B 2=E 3=C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "NPN Transistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MMBT3904_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy 0.635 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 1.905) (xy 0.635 -1.905)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 0)
-					(radius 2.8194)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "MMBT3904_1_1"
-				(polyline
-					(pts
-						(xy 0.635 0.635) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -0.635) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Transistor_BJT:MMBT3906"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "MMBT3906"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3906-d.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, SOT-23"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "PNP"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=B 2=E 3=C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "PNP Transistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MMBT3906_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy 0.635 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 1.905) (xy 0.635 -1.905)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 0.635) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -0.635) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 0)
-					(radius 2.8194)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 -1.778) (xy 1.778 -2.286) (xy 1.27 -1.27) (xy 2.286 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "MMBT3906_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3298,7 +2813,7 @@
 		)
 		(uuid "0ee541f7-6676-5edc-a84c-e4d1f6d8167e")
 	)
-	(text "Sets the gain: 220k / 4.04k = 54"
+	(text "Sets the gain: 220k / 4.37k = 50"
 		(exclude_from_sim no)
 		(at 307.34 146.05 0)
 		(effects
@@ -3344,7 +2859,7 @@
 		)
 		(uuid "6e41e315-66a5-5038-bcba-54815803ec1f")
 	)
-	(text "Sets the gain: 220k / 4.04k = 54"
+	(text "Sets the gain: 220k / 4.37k = 50"
 		(exclude_from_sim no)
 		(at 111.76 146.05 0)
 		(effects
@@ -3403,7 +2918,7 @@
 		)
 		(uuid "d82f70f5-30df-5bd3-8848-3160ee727866")
 	)
-	(text "Line voltage = 2.5 V + 54.5 x (2.5 V - controller voltage).\nThe two amplifiers move in opposite directions, so the phone sees twice the swing of one.\nIn quiet mode the 47 uF capacitor filters noise from the controller above about 7 Hz.\nIt is switched out for ringing, which it would also filter.\nSound joins at the same point as the line voltage, through the 91k resistor.\nParts on the high-voltage side need the voltage ratings shown.\n\nAn error of 10 mV at the input moves the line by half a volt, so the\ncontroller must trim both outputs using its own readings (sheet 6)."
+	(text "Line voltage = 2.5 V + 50.3 x (2.5 V - controller voltage).\nThe two amplifiers move in opposite directions, so the phone sees twice the swing of one.\nIn quiet mode the 47 uF capacitor filters noise from the controller above about 7 Hz.\nIt is switched out for ringing, which it would also filter.\nSound joins at the same point as the line voltage, through the 100k resistor.\nParts on the high-voltage side need the voltage ratings shown. All resistors are 1%.\n\nAn error of 10 mV at the input moves the line by half a volt, so the\ncontroller must trim both outputs using its own readings (sheet 6)."
 		(exclude_from_sim no)
 		(at 215.9 185.42 0)
 		(effects
@@ -3689,6 +3204,32 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f25c41f7-6205-52ce-9ba3-7327bb9d27f2")
+	)
+	(junction
+		(at 116.84 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7dcb4273-c5cf-50b0-bbf4-d1cf3db3b228")
+	)
+	(wire
+		(pts
+			(xy 114.3 210.82) (xy 114.3 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33e6d61d-3e32-5600-922f-1ea7802cad0f")
+	)
+	(wire
+		(pts
+			(xy 114.3 205.74) (xy 116.84 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "908ac79e-bba7-5ff2-afd4-187f492cf828")
 	)
 	(wire
 		(pts
@@ -4262,7 +3803,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 200.66) (xy 116.84 207.01)
+			(xy 116.84 200.66) (xy 116.84 208.28)
 		)
 		(stroke
 			(width 0)
@@ -4372,7 +3913,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 214.63) (xy 116.84 218.44)
+			(xy 116.84 213.36) (xy 116.84 218.44)
 		)
 		(stroke
 			(width 0)
@@ -5137,7 +4678,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "0b8aa51a-a317-5c91-93cd-9239ad5cbe55")
 		(property "Reference" "C404"
 			(at 99.06 148.59 90)
@@ -5182,6 +4723,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 99.06 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Leave empty. Fit 1 pF only if the amplifier rings on the bench"
 			(at 99.06 152.4 90)
 			(hide yes)
 			(show_name no)
@@ -5545,6 +5097,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 284.48 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 284.48 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 284.48 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2a92bdf2-89d0-5dfd-a4c1-f30805ed9aa1")
 		)
@@ -5581,7 +5166,7 @@
 				)
 			)
 		)
-		(property "Value" "3.57k 1%"
+		(property "Value" "3.9k"
 			(at 254 114.554 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5614,6 +5199,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 254 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 254 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF3901TCE"
+			(at 254 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C51721"
 			(at 254 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -5727,7 +5345,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2099"
+		(property "LCSC" "C81598"
 			(at 127 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -5925,6 +5543,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 106.68 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 106.68 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 106.68 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 106.68 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -6249,7 +5900,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2099"
+		(property "LCSC" "C81598"
 			(at 104.14 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -6331,6 +5982,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 116.84 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 116.84 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 116.84 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 116.84 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -6423,7 +6107,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng"
 			(at 124.46 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -6434,7 +6118,7 @@
 				)
 			)
 		)
-		(property "MPN" "MMBTA92LT1G"
+		(property "MPN" "MMBTA92"
 			(at 124.46 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -6445,7 +6129,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C82049"
+		(property "LCSC" "C20069146"
 			(at 124.46 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -6475,7 +6159,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:MMBT3904")
+		(lib_id "Transistor_BJT:MMBTA42")
 		(at 349.25 86.36 0)
 		(mirror y)
 		(unit 1)
@@ -6497,7 +6181,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MMBT3904"
+		(property "Value" "MMBTA42"
 			(at 344.932 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6519,7 +6203,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
+		(property "Datasheet" "~"
 			(at 349.25 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6530,7 +6214,7 @@
 				)
 			)
 		)
-		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
+		(property "Description" "NPN, 300 V, SOT-23"
 			(at 349.25 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6541,7 +6225,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng"
 			(at 349.25 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6552,7 +6236,7 @@
 				)
 			)
 		)
-		(property "MPN" "MMBT3904LT1G"
+		(property "MPN" "MMBTA42"
 			(at 349.25 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6563,7 +6247,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C81464"
+		(property "LCSC" "C20069138"
 			(at 349.25 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6613,7 +6297,7 @@
 				)
 			)
 		)
-		(property "Value" "220k 1%"
+		(property "Value" "220k"
 			(at 99.06 145.034 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6646,6 +6330,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 99.06 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 99.06 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2203T5E"
+			(at 99.06 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17556"
 			(at 99.06 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -6770,7 +6487,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "220 1%"
+		(property "Value" "470"
 			(at 320.04 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6804,6 +6521,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 322.58 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 322.58 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 322.58 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25117"
 			(at 322.58 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6973,7 +6723,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng"
 			(at 124.46 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6984,7 +6734,7 @@
 				)
 			)
 		)
-		(property "MPN" "MMBTA42LT1G"
+		(property "MPN" "MMBTA42"
 			(at 124.46 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6995,7 +6745,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C94389"
+		(property "LCSC" "C20069138"
 			(at 124.46 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7045,7 +6795,7 @@
 				)
 			)
 		)
-		(property "Value" "220k 1%"
+		(property "Value" "220k"
 			(at 294.64 145.034 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7078,6 +6828,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 294.64 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 294.64 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2203T5E"
+			(at 294.64 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17556"
 			(at 294.64 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -7202,7 +6985,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470 1%"
+		(property "Value" "470"
 			(at 325.12 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7236,6 +7019,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 322.58 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 322.58 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 322.58 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25117"
 			(at 322.58 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -7327,7 +7143,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng"
 			(at 320.04 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7338,7 +7154,7 @@
 				)
 			)
 		)
-		(property "MPN" "MMBTA42LT1G"
+		(property "MPN" "MMBTA42"
 			(at 320.04 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7349,7 +7165,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C94389"
+		(property "LCSC" "C20069138"
 			(at 320.04 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7444,6 +7260,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 162.56 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F150JT5E"
+			(at 162.56 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17480"
+			(at 162.56 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1496130a-f263-50a1-94bc-eacf3580ae08")
 		)
@@ -7480,7 +7329,7 @@
 				)
 			)
 		)
-		(property "Value" "3.57k 1%"
+		(property "Value" "3.9k"
 			(at 58.42 114.554 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7513,6 +7362,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 58.42 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 58.42 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF3901TCE"
+			(at 58.42 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C51721"
 			(at 58.42 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -7670,6 +7552,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 302.26 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 302.26 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 302.26 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 302.26 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -7895,7 +7810,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng"
 			(at 320.04 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -7906,7 +7821,7 @@
 				)
 			)
 		)
-		(property "MPN" "MMBTA92LT1G"
+		(property "MPN" "MMBTA92"
 			(at 320.04 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -7917,7 +7832,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C82049"
+		(property "LCSC" "C20069146"
 			(at 320.04 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -7967,7 +7882,7 @@
 				)
 			)
 		)
-		(property "Value" "91k 1%"
+		(property "Value" "100k"
 			(at 254 104.394 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8000,6 +7915,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 254 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 254 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1003TCE"
+			(at 254 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
 			(at 254 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -8113,7 +8061,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2099"
+		(property "LCSC" "C81598"
 			(at 322.58 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -8193,6 +8141,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 43.18 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 43.18 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 43.18 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25117"
 			(at 43.18 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -8361,6 +8342,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 358.14 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F150JT5E"
+			(at 358.14 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17480"
+			(at 358.14 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d7adc362-4c6a-5028-8eda-d47e6d1c57da")
 		)
@@ -8432,6 +8446,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 246.38 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 246.38 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A476MPHNNNE"
+			(at 246.38 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C96123"
 			(at 246.38 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8622,7 +8669,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2099"
+		(property "LCSC" "C81598"
 			(at 127 92.71 90)
 			(hide yes)
 			(show_name no)
@@ -8714,6 +8761,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 299.72 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2203T5E"
+			(at 299.72 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17556"
+			(at 299.72 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a0905780-54d1-5ec7-9b7f-637ff022e431")
 		)
@@ -8751,7 +8831,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "220 1%"
+		(property "Value" "470"
 			(at 124.46 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8785,6 +8865,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 127 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 127 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 127 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25117"
 			(at 127 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8954,6 +9067,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 50.8 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A476MPHNNNE"
+			(at 50.8 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C96123"
+			(at 50.8 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4724ca4e-95c8-5727-acaf-1e9c79145e78")
 		)
@@ -9035,6 +9181,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 267.97 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 267.97 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 267.97 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6a7c3a40-a2c3-5b8b-ba22-4dd9c1fde7d8")
 		)
@@ -9071,7 +9250,7 @@
 				)
 			)
 		)
-		(property "Value" "91k 1%"
+		(property "Value" "100k"
 			(at 58.42 104.394 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9104,6 +9283,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 58.42 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 58.42 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1003TCE"
+			(at 58.42 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
 			(at 58.42 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -9566,7 +9778,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2099"
+		(property "LCSC" "C81598"
 			(at 299.72 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -9593,7 +9805,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:MMBT3904")
+		(lib_id "Transistor_BJT:MMBTA42")
 		(at 153.67 86.36 0)
 		(mirror y)
 		(unit 1)
@@ -9615,7 +9827,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MMBT3904"
+		(property "Value" "MMBTA42"
 			(at 149.352 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9637,7 +9849,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
+		(property "Datasheet" "~"
 			(at 153.67 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9648,7 +9860,7 @@
 				)
 			)
 		)
-		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
+		(property "Description" "NPN, 300 V, SOT-23"
 			(at 153.67 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9659,7 +9871,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng"
 			(at 153.67 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9670,7 +9882,7 @@
 				)
 			)
 		)
-		(property "MPN" "MMBT3904LT1G"
+		(property "MPN" "MMBTA42"
 			(at 153.67 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9681,7 +9893,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C81464"
+		(property "LCSC" "C20069138"
 			(at 153.67 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9798,7 +10010,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2099"
+		(property "LCSC" "C81598"
 			(at 299.72 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -9846,7 +10058,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u 10V"
+		(property "Value" "22u 10V"
 			(at 137.922 212.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9880,6 +10092,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 134.62 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 134.62 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 134.62 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
 			(at 134.62 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -9959,6 +10204,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 96.52 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FH"
+			(at 96.52 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402B102K500NT"
+			(at 96.52 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1523"
 			(at 96.52 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -10245,6 +10523,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 162.56 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F150JT5E"
+			(at 162.56 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17480"
+			(at 162.56 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cc2867d5-cf7c-597b-9da0-50d824c37391")
 		)
@@ -10316,6 +10627,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 104.14 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 104.14 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2203T5E"
+			(at 104.14 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17556"
 			(at 104.14 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10482,7 +10826,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "cdd5c3d8-e236-5847-95b0-454ea723a9ca")
 		(property "Reference" "C434"
 			(at 294.64 148.59 90)
@@ -10527,6 +10871,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 294.64 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Leave empty. Fit 1 pF only if the amplifier rings on the bench"
 			(at 294.64 152.4 90)
 			(hide yes)
 			(show_name no)
@@ -10618,7 +10973,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng"
 			(at 243.84 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10629,7 +10984,7 @@
 				)
 			)
 		)
-		(property "MPN" "BSS138LT1G"
+		(property "MPN" "BSS138"
 			(at 243.84 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10640,7 +10995,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C82045"
+		(property "LCSC" "C7420339"
 			(at 243.84 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10811,6 +11166,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 88.9 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 88.9 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 88.9 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "37ad2864-93aa-51c3-9512-a13598119c29")
 		)
@@ -10882,6 +11270,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 76.2 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 76.2 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 76.2 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 76.2 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -10995,7 +11416,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2099"
+		(property "LCSC" "C81598"
 			(at 322.58 92.71 90)
 			(hide yes)
 			(show_name no)
@@ -11042,7 +11463,7 @@
 				)
 			)
 		)
-		(property "Value" "10p 250V"
+		(property "Value" "10p 200V"
 			(at 120.65 97.028 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11075,6 +11496,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 121.92 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 121.92 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603JRNPOABN100"
+			(at 121.92 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C576820"
 			(at 121.92 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -11122,7 +11576,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470 1%"
+		(property "Value" "470"
 			(at 129.54 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11156,6 +11610,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 127 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 127 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 127 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25117"
 			(at 127 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -11237,6 +11724,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 72.39 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 72.39 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 72.39 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 72.39 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -11350,7 +11870,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2099"
+		(property "LCSC" "C81598"
 			(at 104.14 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -11377,7 +11897,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:MMBT3906")
+		(lib_id "Transistor_BJT:MMBTA92")
 		(at 349.25 116.84 180)
 		(unit 1)
 		(body_style 1)
@@ -11398,7 +11918,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MMBT3906"
+		(property "Value" "MMBTA92"
 			(at 344.932 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11420,7 +11940,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3906-d.pdf"
+		(property "Datasheet" "~"
 			(at 349.25 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11431,7 +11951,7 @@
 				)
 			)
 		)
-		(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, SOT-23"
+		(property "Description" "PNP, 300 V, SOT-23"
 			(at 349.25 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11442,7 +11962,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng"
 			(at 349.25 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11453,7 +11973,7 @@
 				)
 			)
 		)
-		(property "MPN" "MMBT3906LT1G"
+		(property "MPN" "MMBTA92"
 			(at 349.25 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11464,7 +11984,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C53444"
+		(property "LCSC" "C20069146"
 			(at 349.25 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11559,6 +12079,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 358.14 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F150JT5E"
+			(at 358.14 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17480"
+			(at 358.14 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0ebaeb90-f57a-536e-8d41-c10dfcce8200")
 		)
@@ -11640,7 +12193,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng"
 			(at 48.26 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -11651,7 +12204,7 @@
 				)
 			)
 		)
-		(property "MPN" "BSS138LT1G"
+		(property "MPN" "BSS138"
 			(at 48.26 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -11662,7 +12215,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C82045"
+		(property "LCSC" "C7420339"
 			(at 48.26 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -11755,6 +12308,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 238.76 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 238.76 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25117"
+			(at 238.76 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2af44aa6-b2ad-5ac7-88c8-1177e43763cd")
 		)
@@ -11834,6 +12420,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "FH"
+			(at 292.1 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402B102K500NT"
+			(at 292.1 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1523"
+			(at 292.1 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ec479a84-aa49-55d9-b471-43ff16594aff")
 		)
@@ -11870,7 +12489,7 @@
 				)
 			)
 		)
-		(property "Value" "10p 250V"
+		(property "Value" "10p 200V"
 			(at 316.23 97.028 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11903,6 +12522,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 317.5 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 317.5 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603JRNPOABN100"
+			(at 317.5 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C576820"
 			(at 317.5 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -12007,7 +12659,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Reference_Voltage:LM4040DBZ-2.5")
+		(lib_id "Reference_Voltage:TL432DBZ")
 		(at 116.84 210.82 90)
 		(unit 1)
 		(body_style 1)
@@ -12018,25 +12670,25 @@
 		(dnp no)
 		(uuid "fa1a9acf-c69f-57c7-b798-dad0c98e7cd6")
 		(property "Reference" "U402"
-			(at 113.03 209.55 90)
+			(at 120.65 209.55 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "LM4040-2.5"
-			(at 113.03 212.09 90)
+		(property "Value" "CJ431"
+			(at 120.65 212.09 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
@@ -12050,7 +12702,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C3113.pdf"
 			(at 116.84 210.82 90)
 			(hide yes)
 			(show_name no)
@@ -12061,7 +12713,7 @@
 				)
 			)
 		)
-		(property "Description" "2.500V Precision Micropower Shunt Voltage Reference, SOT-23"
+		(property "Description" "2.5 V adjustable shunt reference, 0.5 %, SOT-23 (1 REF, 2 K, 3 A)"
 			(at 116.84 210.82 90)
 			(hide yes)
 			(show_name no)
@@ -12072,7 +12724,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Texas Instruments"
+		(property "Manufacturer" "Jiangsu Changjing"
 			(at 116.84 210.82 90)
 			(hide yes)
 			(show_name no)
@@ -12083,7 +12735,18 @@
 				)
 			)
 		)
-		(property "MPN" "LM4040AIM3-2.5"
+		(property "MPN" "CJ431"
+			(at 116.84 210.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3113"
 			(at 116.84 210.82 90)
 			(hide yes)
 			(show_name no)
@@ -12113,7 +12776,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:MMBT3906")
+		(lib_id "Transistor_BJT:MMBTA92")
 		(at 153.67 116.84 180)
 		(unit 1)
 		(body_style 1)
@@ -12134,7 +12797,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MMBT3906"
+		(property "Value" "MMBTA92"
 			(at 149.352 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12156,7 +12819,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3906-d.pdf"
+		(property "Datasheet" "~"
 			(at 153.67 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -12167,7 +12830,7 @@
 				)
 			)
 		)
-		(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, SOT-23"
+		(property "Description" "PNP, 300 V, SOT-23"
 			(at 153.67 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -12178,7 +12841,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng"
 			(at 153.67 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -12189,7 +12852,7 @@
 				)
 			)
 		)
-		(property "MPN" "MMBT3906LT1G"
+		(property "MPN" "MMBTA92"
 			(at 153.67 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -12200,7 +12863,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C53444"
+		(property "LCSC" "C20069146"
 			(at 153.67 116.84 0)
 			(hide yes)
 			(show_name no)

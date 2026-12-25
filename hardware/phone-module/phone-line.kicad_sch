@@ -2453,7 +2453,7 @@
 		)
 		(uuid "7f29db7d-86b9-58f4-8131-730ee78a6e24")
 	)
-	(text "62k in series during a lamp pulse,\nso a short draws under 2 mA"
+	(text "60k in series during a lamp pulse,\nso a short draws under 2 mA"
 		(exclude_from_sim no)
 		(at 129.54 67.31 0)
 		(effects
@@ -3679,6 +3679,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "FOJAN"
+			(at 55.88 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC2512F2800TS"
+			(at 55.88 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C48533766"
+			(at 55.88 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "95649978-19f6-5490-9732-27c1356636b9")
 		)
@@ -3994,6 +4027,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 340.36 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B103KB5NNNC"
+			(at 340.36 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15195"
+			(at 340.36 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7d9b3d46-691e-5f9d-8ffe-483c3b8e296b")
 		)
@@ -4030,7 +4096,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2M 1%"
+		(property "Value" "2.2M"
 			(at 299.72 58.674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4063,6 +4129,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 299.72 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 299.72 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2204T5E"
+			(at 299.72 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26113"
 			(at 299.72 55.88 90)
 			(hide yes)
 			(show_name no)
@@ -4467,6 +4566,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 71.12 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 71.12 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 71.12 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0def3386-4165-53c4-b735-8e64ac0631ac")
 		)
@@ -4582,7 +4714,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2n 1kV"
+		(property "Value" "1n 2kV"
 			(at 140.462 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4616,6 +4748,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 137.16 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FH"
+			(at 137.16 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206B102K202NT"
+			(at 137.16 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C9196"
 			(at 137.16 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -4663,7 +4828,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47k 1%"
+		(property "Value" "47k"
 			(at 320.04 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4697,6 +4862,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 317.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 317.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4702TCE"
+			(at 317.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25792"
 			(at 317.5 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4899,7 +5097,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "8.2k 1%"
+		(property "Value" "8.2k"
 			(at 45.72 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4933,6 +5131,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 48.26 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 48.26 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF8201TCE"
+			(at 48.26 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25924"
 			(at 48.26 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -5101,6 +5332,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 340.36 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B103KB5NNNC"
+			(at 340.36 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15195"
+			(at 340.36 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4f2aaa32-f94d-5e3b-9252-bc649734e004")
 		)
@@ -5182,7 +5446,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng"
 			(at 106.68 127 0)
 			(hide yes)
 			(show_name no)
@@ -5193,7 +5457,7 @@
 				)
 			)
 		)
-		(property "MPN" "BSS138LT1G"
+		(property "MPN" "BSS138"
 			(at 106.68 127 0)
 			(hide yes)
 			(show_name no)
@@ -5204,7 +5468,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C82045"
+		(property "LCSC" "C7420339"
 			(at 106.68 127 0)
 			(hide yes)
 			(show_name no)
@@ -5452,7 +5716,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47k 1%"
+		(property "Value" "47k"
 			(at 320.04 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5486,6 +5750,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 317.5 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 317.5 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4702TCE"
+			(at 317.5 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25792"
 			(at 317.5 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5577,6 +5874,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 78.74 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 78.74 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 78.74 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "14baf301-c1e0-5ff3-a2cb-728e54b99d05")
 		)
@@ -5614,7 +5944,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47k 1%"
+		(property "Value" "47k"
 			(at 320.04 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5648,6 +5978,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 317.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 317.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4702TCE"
+			(at 317.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25792"
 			(at 317.5 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5772,7 +6135,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2M 1%"
+		(property "Value" "2.2M"
 			(at 299.72 91.694 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5805,6 +6168,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 299.72 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 299.72 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2204T5E"
+			(at 299.72 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26113"
 			(at 299.72 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -5851,7 +6247,7 @@
 				)
 			)
 		)
-		(property "Value" "30.9k 1%"
+		(property "Value" "30k"
 			(at 111.76 71.374 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5861,7 +6257,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 111.76 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -5884,6 +6280,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 111.76 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 111.76 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F3002T5E"
+			(at 111.76 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17621"
 			(at 111.76 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -6128,6 +6557,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "FOJAN"
+			(at 55.88 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC2512F3010TS"
+			(at 55.88 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C55174713"
+			(at 55.88 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5d4f6f02-e692-5778-b6f1-10d515d44c54")
 		)
@@ -6165,7 +6627,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47.5k 1%"
+		(property "Value" "47k"
 			(at 45.72 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6199,6 +6661,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 48.26 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 48.26 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4702TCE"
+			(at 48.26 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25792"
 			(at 48.26 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -6639,7 +7134,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47k 1%"
+		(property "Value" "47k"
 			(at 320.04 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6673,6 +7168,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 317.5 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 317.5 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4702TCE"
+			(at 317.5 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25792"
 			(at 317.5 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -6719,7 +7247,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2M 1%"
+		(property "Value" "2.2M"
 			(at 299.72 157.734 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6752,6 +7280,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 299.72 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 299.72 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2204T5E"
+			(at 299.72 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26113"
 			(at 299.72 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -6798,7 +7359,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2M 1%"
+		(property "Value" "2.2M"
 			(at 299.72 124.714 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6831,6 +7392,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 299.72 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 299.72 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2204T5E"
+			(at 299.72 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26113"
 			(at 299.72 121.92 90)
 			(hide yes)
 			(show_name no)
@@ -6878,7 +7472,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MB4S"
+		(property "Value" "MB10S"
 			(at 175.26 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6900,7 +7494,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.vishay.com/docs/88661/mb2s.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2488.pdf"
 			(at 170.18 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -6911,7 +7505,7 @@
 				)
 			)
 		)
-		(property "Description" "Miniature Glass Passivated Single-Phase Surface Mount Bridge Rectifiers, 280V Vrms, 0.5A If, TO-269AA"
+		(property "Description" "Bridge rectifier, 1 A, 1000 V, MBS"
 			(at 170.18 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -6922,7 +7516,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay"
+		(property "Manufacturer" "MDD"
 			(at 170.18 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -6933,7 +7527,7 @@
 				)
 			)
 		)
-		(property "MPN" "MB4S-E3/80"
+		(property "MPN" "MB10S-50MIL"
 			(at 170.18 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -6944,7 +7538,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C145443"
+		(property "LCSC" "C2488"
 			(at 170.18 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -7120,6 +7714,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 93.98 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1003TCE"
+			(at 93.98 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 93.98 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a9bd2593-c816-50fd-991d-3434c9df1cc3")
 		)
@@ -7234,7 +7861,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2M 1%"
+		(property "Value" "2.2M"
 			(at 299.72 190.754 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7267,6 +7894,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 299.72 187.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 299.72 187.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2204T5E"
+			(at 299.72 187.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26113"
 			(at 299.72 187.96 90)
 			(hide yes)
 			(show_name no)
@@ -7392,7 +8052,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47k 1%"
+		(property "Value" "47k"
 			(at 320.04 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7426,6 +8086,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 317.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 317.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4702TCE"
+			(at 317.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25792"
 			(at 317.5 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -7595,6 +8288,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 340.36 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B103KB5NNNC"
+			(at 340.36 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15195"
+			(at 340.36 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5d6196b5-7c29-5bd8-9cf1-a7068bccb4ba")
 		)
@@ -7754,6 +8480,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 340.36 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B103KB5NNNC"
+			(at 340.36 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15195"
+			(at 340.36 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "21b040bf-9c8f-51a8-8aa6-7b1652d69bda")
 		)
@@ -7790,7 +8549,7 @@
 				)
 			)
 		)
-		(property "Value" "30.9k 1%"
+		(property "Value" "30k"
 			(at 96.52 71.374 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7800,7 +8559,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 96.52 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -7823,6 +8582,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 96.52 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 96.52 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F3002T5E"
+			(at 96.52 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17621"
 			(at 96.52 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -7869,7 +8661,7 @@
 				)
 			)
 		)
-		(property "Value" "680"
+		(property "Value" "470"
 			(at 91.44 119.634 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7902,6 +8694,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 91.44 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 91.44 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 91.44 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25117"
 			(at 91.44 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -8071,6 +8896,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 340.36 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B103KB5NNNC"
+			(at 340.36 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15195"
+			(at 340.36 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2fb5f478-7efb-599a-9243-8065eb350d6f")
 		)
@@ -8108,7 +8966,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2n 1kV"
+		(property "Value" "1n 2kV"
 			(at 140.462 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8142,6 +9000,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 137.16 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FH"
+			(at 137.16 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206B102K202NT"
+			(at 137.16 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C9196"
 			(at 137.16 127 0)
 			(hide yes)
 			(show_name no)

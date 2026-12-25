@@ -3577,7 +3577,7 @@
 				)
 			)
 		)
-		(property "Value" "200k 1%"
+		(property "Value" "200k"
 			(at 73.66 170.434 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3610,6 +3610,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 73.66 167.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 73.66 167.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF2003TCE"
+			(at 73.66 167.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25764"
 			(at 73.66 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -3855,6 +3888,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 299.72 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 299.72 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 299.72 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2f0b4d16-947c-5e32-b5e6-124cb127a768")
 		)
@@ -3936,7 +4002,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "Jiangsu Changjing"
 			(at 93.98 187.96 90)
 			(hide yes)
 			(show_name no)
@@ -3947,7 +4013,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148WS-7-F"
+		(property "MPN" "1N4148WS"
 			(at 93.98 187.96 90)
 			(hide yes)
 			(show_name no)
@@ -3958,7 +4024,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C60580"
+		(property "LCSC" "C2128"
 			(at 93.98 187.96 90)
 			(hide yes)
 			(show_name no)
@@ -4005,7 +4071,7 @@
 				)
 			)
 		)
-		(property "Value" "100n 250V"
+		(property "Value" "220n 250V"
 			(at 58.42 186.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4038,6 +4104,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 58.42 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FH"
+			(at 58.42 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206B224K251NT"
+			(at 58.42 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1322383"
 			(at 58.42 182.88 90)
 			(hide yes)
 			(show_name no)
@@ -4586,6 +4685,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 261.62 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 261.62 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 261.62 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "467d5726-8ad6-5cf3-81b6-2732db9e7276")
 		)
@@ -4701,7 +4833,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "200k 1%"
+		(property "Value" "200k"
 			(at 137.16 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4735,6 +4867,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 134.62 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 134.62 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF2003TCE"
+			(at 134.62 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25764"
 			(at 134.62 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -4902,6 +5067,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 193.04 185.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 193.04 185.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 193.04 185.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "14b851cf-0961-5686-9764-a91e2a83071a")
 		)
@@ -4938,7 +5136,7 @@
 				)
 			)
 		)
-		(property "Value" "200k 1%"
+		(property "Value" "200k"
 			(at 160.02 170.434 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4971,6 +5169,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 160.02 167.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 160.02 167.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF2003TCE"
+			(at 160.02 167.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25764"
 			(at 160.02 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -5384,7 +5615,7 @@
 				)
 			)
 		)
-		(property "Value" "100n 250V"
+		(property "Value" "220n 250V"
 			(at 58.42 222.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5417,6 +5648,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 58.42 218.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FH"
+			(at 58.42 218.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206B224K251NT"
+			(at 58.42 218.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1322383"
 			(at 58.42 218.44 90)
 			(hide yes)
 			(show_name no)
@@ -5584,6 +5848,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 208.28 185.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 208.28 185.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 208.28 185.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5b31c451-87dc-584d-a3eb-630359093e41")
 		)
@@ -5655,6 +5952,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 203.2 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 203.2 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 203.2 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
 			(at 203.2 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5856,7 +6186,7 @@
 				)
 			)
 		)
-		(property "Value" "240k 1%"
+		(property "Value" "220k"
 			(at 73.66 185.674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5889,6 +6219,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 73.66 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 73.66 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2203T5E"
+			(at 73.66 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17556"
 			(at 73.66 182.88 90)
 			(hide yes)
 			(show_name no)
@@ -5970,6 +6333,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 187.96 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 187.96 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 187.96 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
 			(at 187.96 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6138,6 +6534,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 172.72 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 172.72 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 172.72 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c238376b-89e8-5208-9fc2-f88e4b69d96c")
 		)
@@ -6174,7 +6603,7 @@
 				)
 			)
 		)
-		(property "Value" "390n"
+		(property "Value" "1u"
 			(at 213.36 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6184,7 +6613,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 213.36 55.88 90)
 			(hide yes)
 			(show_name no)
@@ -6207,6 +6636,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 213.36 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 213.36 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 213.36 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
 			(at 213.36 55.88 90)
 			(hide yes)
 			(show_name no)
@@ -6515,6 +6977,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 292.1 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 292.1 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 292.1 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a1421f2b-3fe1-5d5b-8e2b-76321151064f")
 		)
@@ -6586,6 +7081,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 307.34 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 307.34 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 307.34 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
 			(at 307.34 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6866,7 +7394,7 @@
 				)
 			)
 		)
-		(property "Value" "390n"
+		(property "Value" "1u"
 			(at 213.36 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6876,7 +7404,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 213.36 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -6899,6 +7427,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 213.36 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 213.36 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 213.36 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
 			(at 213.36 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -7145,6 +7706,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 218.44 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 218.44 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 218.44 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5e7078d0-1f13-5a0b-9690-51ce499bc3eb")
 		)
@@ -7358,7 +7952,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "Jiangsu Changjing"
 			(at 93.98 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -7369,7 +7963,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148WS-7-F"
+		(property "MPN" "1N4148WS"
 			(at 93.98 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -7380,7 +7974,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C60580"
+		(property "LCSC" "C2128"
 			(at 93.98 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -7627,7 +8221,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "Jiangsu Changjing"
 			(at 93.98 223.52 90)
 			(hide yes)
 			(show_name no)
@@ -7638,7 +8232,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148WS-7-F"
+		(property "MPN" "1N4148WS"
 			(at 93.98 223.52 90)
 			(hide yes)
 			(show_name no)
@@ -7649,7 +8243,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C60580"
+		(property "LCSC" "C2128"
 			(at 93.98 223.52 90)
 			(hide yes)
 			(show_name no)
@@ -7696,7 +8290,7 @@
 				)
 			)
 		)
-		(property "Value" "240k 1%"
+		(property "Value" "220k"
 			(at 73.66 221.234 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7729,6 +8323,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 73.66 218.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 73.66 218.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2203T5E"
+			(at 73.66 218.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17556"
 			(at 73.66 218.44 90)
 			(hide yes)
 			(show_name no)
@@ -7820,7 +8447,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "Jiangsu Changjing"
 			(at 93.98 213.36 90)
 			(hide yes)
 			(show_name no)
@@ -7831,7 +8458,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148WS-7-F"
+		(property "MPN" "1N4148WS"
 			(at 93.98 213.36 90)
 			(hide yes)
 			(show_name no)
@@ -7842,7 +8469,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C60580"
+		(property "LCSC" "C2128"
 			(at 93.98 213.36 90)
 			(hide yes)
 			(show_name no)
@@ -7889,7 +8516,7 @@
 				)
 			)
 		)
-		(property "Value" "200k 1%"
+		(property "Value" "200k"
 			(at 73.66 244.094 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7922,6 +8549,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 73.66 241.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 73.66 241.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF2003TCE"
+			(at 73.66 241.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25764"
 			(at 73.66 241.3 90)
 			(hide yes)
 			(show_name no)
@@ -8003,6 +8663,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 276.86 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 276.86 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 276.86 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 276.86 83.82 0)
 			(hide yes)
 			(show_name no)

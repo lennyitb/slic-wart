@@ -20,7 +20,7 @@ that each block ends at its own pins.
 - J101 (pins 1 to 12), one empty position, then J601 (TIP and RING), 2.54 mm apart, right-angle. Same order as the flat
   board.
 - Four layers: wall face, ground, power and signals, inside face.
-- `phone-module-upright.kicad_dru` holds the high-voltage rules: nets that can reach 122 V keep 0.6 mm from everything else
+- `phone-module-upright.kicad_dru` holds the high-voltage rules: nets that can reach 124 V keep 0.6 mm from everything else
   on the outer layers and 0.3 mm on the inner layers. Keep this file beside the board, and refill zones only when it is
   there.
 - Tracks are at least 0.15 mm wide and 0.14 mm apart, and vias are 0.5 mm with 0.3 mm holes. U201, U301 and U501 have vias in their center
@@ -32,12 +32,27 @@ that each block ends at its own pins.
 | Part | Flat board | Upright board | Why |
 |---|---|---|---|
 | L301 | 10 uH, 4.5 mm tall | Coilcraft LPS6235-103MRC, 3.5 mm tall | It has to clear the case wall |
-| D401 to D404, D431 to D434, D501 to D504 | 1N4148W (SOD-123) | 1N4148WS-7-F (SOD-323) | Half the area |
+| D101, D401 to D404, D431 to D434, D501 to D504 | 1N4148W (SOD-123) | 1N4148WS (SOD-323) | Half the area |
 | U401, U502 | TLV9062IDR (SOIC-8) | TLV9062IDGKR (VSSOP-8) | Half the area |
 | Q405, Q407, Q435, Q437 | KiCad's SOT-23 pads | onsemi's recommended SOT-23 pads | Leaves 1 mm for a track under the part |
+| R603, R604 | 30 k in 0805 | 30 k in 1206 | Tracks pass under them |
 | J101, J601 | Straight headers | Right-angle headers | The board stands up |
 
 Both faces carry surface-mount parts, so assembly costs more than for the flat board.
+
+## Ordering from JLCPCB
+
+The parts were chosen from JLCPCB's basic and "preferred extended" lists wherever one does the job. Every part that is
+machine-placed has its LCSC number, maker and maker's part number in the schematic and on the board, so a plugin such as
+Fabrication Toolkit can write the parts list and position file.
+
+- 52 different parts to place: 22 basic, 9 preferred extended, 21 extended. Of the 182 pieces, 151 are basic or preferred.
+- C404 and C434 are left empty on purpose (marked "do not populate"). Leave them out of the order.
+- J101 and J601 are ordinary 2.54 mm headers without an LCSC number. Solder them by hand.
+- Parts on both faces need JLCPCB's Standard assembly, which charges a loading fee for every part type, basic or not.
+- Standard assembly takes boards or panels of at least 70 x 70 mm, so this board has to be ordered as a panel.
+- L301 is the part most likely to run out: JLCPCB had 92 on 2026-12-25.
+- Prices and stock change. Check both before ordering.
 
 ## Fit in the PM2414
 
@@ -68,4 +83,4 @@ Nothing has been built and there is no firmware.
 - The high-voltage spacing was also measured from the filled copper with a separate script: 0.6 mm outside, 0.3 mm inside.
 - The copper between the 5V pin and the converter is about 3 milliohm, and the ground return is about the same.
 - Heat inside the closed case and electrical noise were not simulated.
-- The bench checks listed in `../phone-module/README.md` (R304, C305, C306, R312, C314, amplifier trim) apply here too.
+- The bench checks listed in `../phone-module/README.md` (R304, C305, C306, R312, C314, C404, C434, amplifier trim) apply here too.
