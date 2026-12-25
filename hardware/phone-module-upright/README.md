@@ -46,6 +46,9 @@ The parts were chosen from JLCPCB's basic and "preferred extended" lists whereve
 machine-placed has its LCSC number, maker and maker's part number in the schematic and on the board, so a plugin such as
 Fabrication Toolkit can write the parts list and position file.
 
+`jlcpcb/` holds a ready set of files made from this version of the board: the zip for the board, `bom.csv` and
+`positions.csv`. Always upload all three together. After any change to the board, make all three again.
+
 - 52 different parts to place: 22 basic, 9 preferred extended, 21 extended. Of the 182 pieces, 151 are basic or preferred.
 - C404 and C434 are left empty on purpose, and J101 and J601 are ordinary 2.54 mm headers to solder by hand. All four are
   left out of the parts list and position file.
