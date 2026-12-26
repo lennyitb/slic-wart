@@ -36,6 +36,7 @@ that each block ends at its own pins.
 | U401, U502 | TLV9062IDR (SOIC-8) | TLV9062IDGKR (VSSOP-8) | Half the area |
 | Q402, Q403, Q405, Q407, Q432, Q433, Q435, Q437 | KiCad's SOT-23 pads | onsemi's recommended SOT-23 pads | Leaves 1 mm for a track under the part |
 | R603, R604 | 30 k in 0805 | 30 k in 1206 | Tracks pass under them |
+| C602, C603 | KiCad's 1206 footprint | The same pads without the white outline | Leaves room for the TIP and RING names |
 | J101, J601 | Straight headers | Right-angle headers | The board stands up |
 
 Both faces carry surface-mount parts, so assembly costs more than for the flat board.
@@ -59,11 +60,44 @@ Fabrication Toolkit can write the parts list and position file.
 - Fabrication Toolkit turns some parts the wrong way. Its corrections for U201, U301, U401, U501, U502, D601 and K601 are stored on
   the board as "FT Rotation Offset". They need the plugin's automatic translations option left on. Checked in JLCPCB's
   placement preview on 2026-12-25: all 52 part types matched, and every part with a direction faced the right way. Later that
-  day a few parts on the inside face moved to make room for the label, without turning. Look again after any change.
+  day a few parts on the inside face moved to make room for the label and the pin names. None of the parts with a direction
+  turned. Look again after any change.
 - JLCPCB has no picture for U401 and U502 (TLV9062IDGKR) and draws a small checkerboard instead. That is not an error. Their
   direction was checked with a stand-in part (OPA2333AIDGKR, same package).
 - Keep one footprint for each part number. JLCPCB skips a part number that is on two lines of the parts list.
 - Prices and stock change. Check both before ordering.
+
+### Panel of three
+
+`panel/` holds the same board three times in an 80 x 93 mm frame, for a larger order. It has its own rails, tooling holes and
+alignment marks, and each board is held by two break-off tabs on each short edge.
+
+JLCPCB's quotes on 2026-12-25, boards, parts and assembly, before shipping, tax and coupons:
+
+| Assembled modules | Single boards | Panels of three |
+|---|---|---|
+| 2 | $200.73 | |
+| 5 | $246.56 | |
+| 6 | | $284.50 (2 panels) |
+| 15 | $413.93 | $408.52 (5 panels) |
+
+The panel saves very little, because about $149 of each quote (setup, stencil and part loading) is charged once per order
+however the boards are arranged. Up to five modules, order single boards. Their price of $8 for five bare boards does not
+apply to a panel, which costs $29.60 for five.
+
+To order the panel:
+
+- Upload the three files in `panel/jlcpcb/`, not the ones in `jlcpcb/`.
+- Delivery Format: "Panel by Customer", 1 column, 3 rows. Assembly: Standard, both sides. Edge Rails/Fiducials: "Added by
+  Customer".
+- File provided as: "Complete File". JLCPCB sets this back to "Single Piece" whenever the board settings change, and then
+  counts every part three times. For five panels, the first line (22u10V) should show 83 pieces.
+- Break the boards apart before soldering J101 and J601. Their pins reach over the next board.
+- The tabs are on the short edges because parts sit about 0.6 mm from the long ones. Do not change them to V-cuts: snapping
+  a V-cut that close can crack the ceramic capacitors.
+
+After any change to the board, make the files in `jlcpcb/` again first, then run `panel/make_panel.py` with KiCad's Python (plus the shapely package). It
+rebuilds the panel and its order files, so do not edit the panel by hand.
 
 ## Fit in the PM2414
 
@@ -84,7 +118,8 @@ Cut the pins to 2 mm or less below the main board. At their full length they hit
 The slic-wart main board does not take this module yet. It needs a new row of holes in place of the Ag1171's, with new
 tracks, and a few small parts on its back moved out of the pin row. In the main board's KiCad coordinates the pin row is
 at y = 82.22, 5V is at x = 154.54, and the others follow to the left every 2.54 mm, ending with TIP at 121.52 and RING at
-118.98.
+118.98. The TIP pad of C602 and the RING pad of C603 are 0.4 mm above the module's bottom edge, so keep the main board's top
+copper clear below them.
 
 ## Status
 

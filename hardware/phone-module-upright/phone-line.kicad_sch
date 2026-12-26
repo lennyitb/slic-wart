@@ -4725,7 +4725,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "phone-module-upright:C_1206_3216Metric_NoOutline"
 			(at 137.16 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -8999,7 +8999,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "phone-module-upright:C_1206_3216Metric_NoOutline"
 			(at 137.16 127 0)
 			(hide yes)
 			(show_name no)
