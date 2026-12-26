@@ -51,6 +51,11 @@ microSD keeps its 4-bit bus and card detect. The 5 V monitor is gone.
   protection resistors.
 - Address pins A0 to A3 are open. Firmware must turn on the internal pull-downs, which makes it module 0.
 
+## Changed from the module
+
+- C513 (the audio chip's quiet input) goes to +2V5 instead of GND. The 2.5 V reference is made on the line card, so any
+  voltage between the two boards' grounds would otherwise be heard as noise. In simulation this cuts it about 100 times.
+
 ## Safety and layout rules
 
 - Mains copper keeps 6 mm from everything else. Nets that can reach 124 V keep 0.6 mm on the outer layers and 0.3 mm on the
@@ -64,6 +69,12 @@ microSD keeps its 4-bit bus and card detect. The 5 V monitor is gone.
 
 - Joining the three schematics at their connectors gives the same circuit as the old boards for every part carried over. The
   one difference is on purpose: the Ethernet receive center tap has its own capacitor on each board (C43, C44).
+- `check_boards.py` does the same from the finished boards: it plugs them together, checks that every connector pin lands on
+  its partner, and compares the joined circuit with the upright module and rev A. KiCad checks one project at a time, so
+  **run this after any change to any of the three boards** (it needs KiCad's Python).
+- The module's audio, ringing, lamp and distortion simulations, repeated on the netlist of the joined boards, give the same
+  results as the module. They use generic transistor and op-amp models, and leave out the controller, the audio chip and the
+  converter.
 - ERC, DRC and schematic parity: no errors and no open connections. The warnings left are silkscreen overlaps, plus two
   symbols that differ from KiCad's own library copies.
 - Mains and high-voltage spacing, measured again from the finished copper with a separate script.
