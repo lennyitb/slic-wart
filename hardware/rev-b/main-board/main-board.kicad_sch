@@ -134,7 +134,7 @@
 		)
 		(uuid "03da7bf5-379a-503a-879b-93b9bca398d4")
 	)
-	(text "- Mains side (J1, J2, F1, RV1, RT1, PS1 input) keeps 6 mm from all low-voltage copper (custom rule).\n- The super-slic circuit is the one in hardware/phone-module-upright. Its converter and line amplifiers are on the line card (J12, J13).\n- The W5500, RM2 and 3.3 V supply are on the network card (J10).\n- The RP2350 can program the super-slic controller through GPIO26 and GPIO27.\n- The super-slic controller runs from the board's 3.3 V, and its address pins are left open: use the internal pull-downs (module 0)."
+	(text "- Mains side (J1, J2, F1, RV1, RT1, PS1 input) keeps 6 mm from all low-voltage copper (custom rule).\n- The super-slic circuit is the one in github.com/lennyitb/super-slic. Its converter and line amplifiers are on the line card (J12, J13).\n- The W5500, RM2 and 3.3 V supply are on the network card (J10).\n- The RP2350 can program the super-slic controller through GPIO26 and GPIO27.\n- The super-slic controller runs from the board's 3.3 V, and its address pins are left open: use the internal pull-downs (module 0)."
 		(exclude_from_sim no)
 		(at 25.4 232 0)
 		(effects
