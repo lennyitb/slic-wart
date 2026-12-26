@@ -1,4 +1,0 @@
-(fp_lib_table
-  (version 7)
-  (lib (name "phone-module-upright")(type "KiCad")(uri "${KIPRJMOD}/phone-module-upright.pretty")(options "")(descr "Footprints for the upright phone module"))
-)
