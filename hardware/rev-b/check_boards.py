@@ -35,6 +35,9 @@ SAME = {('ETH_CT', '+3.3VA')}   # main board name, card name
 EXPECTED = {
     frozenset({'R24.2', 'R25.2'}): 'Ethernet receive center tap has a capacitor on each board (C43, C44)',
     frozenset({'C43.1', 'J3.R5'}): 'Ethernet receive center tap has a capacitor on each board (C43, C44)',
+    frozenset({'U1.17'}): 'rev B keeps 4-bit microSD (DAT1); rev A gave that pin to its audio codec',
+    frozenset({'U1.18'}): 'rev B keeps 4-bit microSD (DAT2); rev A gave that pin to its audio codec',
+    frozenset({'U1.34'}): 'rev B keeps microSD card detect; rev A gave that pin to its audio codec',
     frozenset({'C513.2'}): 'C513 goes to +2V5 instead of GND, so ground differences between boards cancel',
 }
 
