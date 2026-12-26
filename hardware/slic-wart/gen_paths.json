@@ -98,18 +98,6 @@
    "sheetfile": "power.kicad_sch",
    "sheetname": "Power"
   },
-  "R3": {
-   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/df63bec1-c2d4-5c2c-bd84-ece69caceee2",
-   "sheet": "power",
-   "sheetfile": "power.kicad_sch",
-   "sheetname": "Power"
-  },
-  "R4": {
-   "path": "/75da60c9-b823-5b38-82fa-aa0e75beba63/765e4e9c-337f-5fa5-8eb6-069fca71c25d",
-   "sheet": "power",
-   "sheetfile": "power.kicad_sch",
-   "sheetname": "Power"
-  },
   "U4": {
    "path": "/dc1ccedf-f75f-5418-8d8c-f288c3deed48/d5d6ecaa-f6f8-5019-a092-fd3fa2f749f0",
    "sheet": "network",
@@ -320,54 +308,6 @@
    "sheetfile": "phone.kicad_sch",
    "sheetname": "Phone"
   },
-  "R32": {
-   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/35dd09f4-5c87-54ac-b417-835654960529",
-   "sheet": "phone",
-   "sheetfile": "phone.kicad_sch",
-   "sheetname": "Phone"
-  },
-  "R33": {
-   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/2d1c45a5-0297-5b37-9932-8c6df1e4743e",
-   "sheet": "phone",
-   "sheetfile": "phone.kicad_sch",
-   "sheetname": "Phone"
-  },
-  "R34": {
-   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/c7c6591c-e828-5629-b6dc-4d90c1098aef",
-   "sheet": "phone",
-   "sheetfile": "phone.kicad_sch",
-   "sheetname": "Phone"
-  },
-  "C49": {
-   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/779b6b5a-4ff0-5ac7-a6e1-6aa600df3d69",
-   "sheet": "phone",
-   "sheetfile": "phone.kicad_sch",
-   "sheetname": "Phone"
-  },
-  "R35": {
-   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/67232bf5-3840-5506-94ad-4d8d7acc8815",
-   "sheet": "phone",
-   "sheetfile": "phone.kicad_sch",
-   "sheetname": "Phone"
-  },
-  "C50": {
-   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/03b54a1d-b700-5755-9cea-81b0e093cf50",
-   "sheet": "phone",
-   "sheetfile": "phone.kicad_sch",
-   "sheetname": "Phone"
-  },
-  "R36": {
-   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/a492d7da-6435-5dec-84f7-001d122c5c8d",
-   "sheet": "phone",
-   "sheetfile": "phone.kicad_sch",
-   "sheetname": "Phone"
-  },
-  "C51": {
-   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/33a989d5-dc13-5481-b2be-f1ef165de217",
-   "sheet": "phone",
-   "sheetfile": "phone.kicad_sch",
-   "sheetname": "Phone"
-  },
   "C52": {
    "path": "/79e0583b-e046-5b07-97bd-790a75a094db/b68640d1-6896-5d17-b823-d17636dd9758",
    "sheet": "phone",
@@ -535,6 +475,174 @@
    "sheet": "root",
    "sheetfile": "slic-wart.kicad_sch",
    "sheetname": ""
+  },
+  "U11": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/a8b25a9c-82a6-5cba-90c1-fbe3f09b882a",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "U12": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/8026b868-8803-5e73-a2a5-cd33fa22d125",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "U13": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/382ca743-f965-55a5-b4ac-16972bc56683",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R51": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/8564b791-2360-5dd4-85d6-d6360eb8f92a",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R52": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/ea48d87b-e3d1-5d84-824f-a6cd1ff953e5",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R53": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/95c19a27-911a-5ae1-b333-693970b069d5",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R54": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/9ff2412b-5586-5b94-96fb-cfe67fb9994f",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C63": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/71a88f80-8bbd-5768-a7ba-cffc84443d21",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C64": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/16b545bc-7555-5fec-a3a9-c508313494e7",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R55": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/0f226797-d10f-57e8-a0ac-3f6c1a95ae7f",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R56": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/f7f08d0a-132f-58fe-a04d-0410dc26b9e2",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C65": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/945d0518-c5ab-50c7-8e39-51d45d83924d",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C66": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/d3583da9-a4d0-511e-b69a-87590d898ed0",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C73": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/41a83bf7-6c54-58f8-9591-9ef24dcd7fe1",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R57": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/0b78549d-4cd6-533c-91cf-9493f390c8b5",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R58": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/9d365c58-5275-55ce-a1ed-c2ff9951b6c3",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C69": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/774bd624-8951-5c1d-8d62-288532eeca0c",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C60": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/19479efb-9633-5139-a893-e849a2d94027",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C61": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/a2e85949-7141-55d3-b820-d27bba9df594",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C67": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/8e07ddbf-65a3-508e-b868-c209f5f8255e",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C62": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/9cb212c0-cffb-5d69-8d37-00f496ff4b2a",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C68": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/b1344136-3e29-52a7-b867-0a02e7617c0f",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C71": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/20f88971-866c-5da6-99d7-2716f95f9f5b",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C72": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/d169bc7e-5fab-5324-afb9-2c0052dcccaa",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C70": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/07e3b295-0905-51ab-b81f-0e9987f61965",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "C74": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/dae6849e-5f66-500c-b583-bed8f1bfc260",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R59": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/cda5eff8-a450-5ec7-944d-23bed9b75198",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
+  },
+  "R60": {
+   "path": "/79e0583b-e046-5b07-97bd-790a75a094db/0e9daadc-a7d8-5158-8517-bc2a70ebbc5d",
+   "sheet": "phone",
+   "sheetfile": "phone.kicad_sch",
+   "sheetname": "Phone"
   }
  }
 }

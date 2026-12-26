@@ -67,6 +67,15 @@ SMD = {
     ('20k', 'R_0603_1608Metric'): 'C4184',
     ('100k', 'R_0603_1608Metric'): 'C25803',
     ('39k 1%', 'R_1206_3216Metric'): 'C18008',
+    # main board audio
+    ('ES8311', 'QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm'): 'C962342',
+    ('LP5907MFX-3.3', 'SOT-23-5'): 'C80670',           # TI
+    ('TLV9062', 'VSSOP-8_3x3mm_P0.65mm'): 'C398356',   # TI TLV9062IDGKR
+    ('470pF', 'C_0402_1005Metric'): 'C106259',         # Yageo CC0402JRNPO9BN471: C0G, because it sits in the audio path
+    ('1uF', 'C_0402_1005Metric'): 'C52923',
+    ('1uF', 'C_0603_1608Metric'): 'C15849',
+    ('4.7k', 'R_0402_1005Metric'): 'C25900',
+    ('12k', 'R_0402_1005Metric'): 'C25752',
 }
 # Extra degrees for the Fabrication Toolkit's placement file ("FT Rotation Offset" field), checked in JLCPCB's placement preview:
 # its marker dot, or the leads, must match the silkscreen and pads. L1's direction matters to the RP2350 regulator.

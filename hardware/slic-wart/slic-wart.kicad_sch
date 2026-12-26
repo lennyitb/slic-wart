@@ -244,7 +244,7 @@
 			)
 		)
 	)
-	(text "Ag1171 SLIC, RJ11, audio path"
+	(text "Ag1171 SLIC, RJ11, ES8311 audio codec"
 		(exclude_from_sim no)
 		(at 177.8 80.88 0)
 		(effects
@@ -297,7 +297,7 @@
 			)
 		)
 	)
-	(text "microSD (SPI or 4-bit SDIO via PIO)"
+	(text "microSD (SPI). SD_D1, SD_D2 and SD_DET only have pull-ups"
 		(exclude_from_sim no)
 		(at 25.4 131.68 0)
 		(effects
@@ -605,7 +605,7 @@
 			)
 		)
 	)
-	(text "Rev A notes:\n- Board outline, the four PCB-boss mounting holes and the two prong-tab slots are measured from the Polycase PM2414T02XWT STEP and locked in the layout.\n- Mains side (J1, J2, F1, RV1, PS1 input) keeps 6 mm from all low-voltage copper (custom DRC rule).\n- The RP2350, flash, PSRAM and RM2 live on the core card (project slic-wart-core), which stands up on the top side and plugs in at J10.\n- W5500 uses SPI0 on GPIO16-21, as on the WIZnet W5500-EVB-Pico2. microSD uses GPIO10-15 (SPI1, or 4-bit SDIO via PIO)."
+	(text "Rev A notes:\n- Board outline, the four PCB-boss mounting holes and the two prong-tab slots are measured from the Polycase PM2414T02XWT STEP and locked in the layout.\n- Mains side (J1, J2, F1, RV1, PS1 input) keeps 6 mm from all low-voltage copper (custom DRC rule).\n- The RP2350, flash, PSRAM and RM2 live on the core card (project slic-wart-core), which stands up on the top side and plugs in at J10.\n- W5500 uses SPI0 on GPIO16-21, as on the WIZnet W5500-EVB-Pico2. microSD uses SPI1 on GPIO10-12 with chip select on GPIO15.\n- The ES8311 audio codec uses GPIO7, 13, 14 and 22 (I2S via PIO) and GPIO26/27 (I2C1). J10 names on the core card still say SD_D1, SD_D2, SD_DET, AUDIO_PWM, AUDIO_IN, VSENSE_5V."
 		(exclude_from_sim no)
 		(at 25.4 215.9 0)
 		(effects

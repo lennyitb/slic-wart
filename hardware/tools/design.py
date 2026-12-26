@@ -44,8 +44,6 @@ C('C4', '100nF', 'BUCK_BST', 'BUCK_SW', S)
 P('L2', 'Device:L', '4.7uH', 'Inductor_SMD:L_Cenker_CKCS4020', S, {'1': 'BUCK_SW', '2': '+3V3'})
 C('C5', '22uF', '+3V3', 'GND', S, fp=C0805)
 C('C6', '22uF', '+3V3', 'GND', S, fp=C0805)
-R('R3', '10k', '+5V', 'VSENSE_5V', S)
-R('R4', '10k', 'VSENSE_5V', 'GND', S)
 for n in ['+3V3', 'AC_A_F', 'AC_B_L']:
     FLAG(S, n)
 
@@ -152,16 +150,48 @@ C('C47', '100nF', '+5V', 'GND', S)
 R('R30', '10k', 'SLIC_SHK_5V', 'SLIC_SHK', S)
 R('R31', '20k', 'SLIC_SHK', 'GND', S)
 P('D4', 'Diode:BAT54W', 'BAT54W', 'Package_TO_SOT_SMD:SOT-323_SC-70', S, {'1': 'SLIC_PD', '3': 'SLIC_PD_N'})
-C('C48', '100nF', 'SLIC_VOUT', 'AUDIO_AC', S)
-R('R32', '100k', '+3V3', 'AUDIO_AC', S)
-R('R33', '100k', 'AUDIO_AC', 'GND', S)
-R('R34', '1k', 'AUDIO_AC', 'AUDIO_IN', S)
-C('C49', '10nF', 'AUDIO_IN', 'GND', S)
-R('R35', '2.2k', 'AUDIO_PWM', 'AUD_F1', S)
-C('C50', '4.7nF', 'AUD_F1', 'GND', S)
-R('R36', '2.2k', 'AUD_F1', 'AUD_F2', S)
-C('C51', '4.7nF', 'AUD_F2', 'GND', S)
-C('C52', '10nF', 'AUD_F2', 'SLIC_VIN', S)
+# Audio: ES8311 24-bit codec. Its analog side runs from its own quiet 3.3 V (U12, fed from +5V), not from the buck.
+# U13 is the op-amp between codec and SLIC. Half A turns the codec's differential output into SLIC_VIN (gain 1.2, 28 kHz low-pass).
+# Half B inverts and scales SLIC_VOUT for the codec's microphone input (gain 0.83, 34 kHz low-pass). AUD_BIAS is half of +3V3_AUD.
+P('U11', 'slic-wart:ES8311', 'ES8311', 'Package_DFN_QFN:QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm', S,
+  {'1': 'AUD_SCL', '2': 'GND', '3': '+3V3', '4': '+3V3', '5': 'GND', '6': 'AUD_BCLK', '7': 'AUD_ADC', '8': 'AUD_LRCK', '9': 'AUD_DAC',
+   '10': 'GND', '11': '+3V3_AUD', '12': 'AUD_OUTP', '13': 'AUD_OUTN', '14': 'AUD_DVREF', '15': 'AUD_AVREF', '16': 'AUD_VMID',
+   '17': 'AUD_MICN', '18': 'AUD_MICP', '19': 'AUD_SDA', '20': 'GND', '21': 'GND'},
+  desc='I2C address 0x18 (CE low). MCLK is unused: set reg 0x00 bit 7 so the codec clocks itself from BCLK')
+P('U12', 'Regulator_Linear:LP5907MFX-3.3', 'LP5907MFX-3.3', 'Package_TO_SOT_SMD:SOT-23-5', S,
+  {'1': '+5V', '2': 'GND', '3': '+5V', '5': '+3V3_AUD'}, desc='Quiet 3.3 V for the codec analog side and U13')
+P('U13', 'slic-wart:TLV9062_Dual', 'TLV9062', 'Package_SO:VSSOP-8_3x3mm_P0.65mm', S,
+  {'1': 'AUD_OPA', '2': 'AUD_INA_N', '3': 'AUD_INA_P', '4': 'GND', '5': 'AUD_BIAS', '6': 'AUD_INB_N', '7': 'AUD_OPB', '8': '+3V3_AUD'})
+# codec -> SLIC. OUTN drives the + side and OUTP the - side: it flips the audio's polarity, which nobody hears, and saves crossing the tracks.
+R('R51', '10k', 'AUD_OUTN', 'AUD_INA_P', S, fp=R0402)
+R('R52', '10k', 'AUD_OUTP', 'AUD_INA_N', S, fp=R0402)
+R('R53', '12k', 'AUD_INA_N', 'AUD_OPA', S, fp=R0402)
+R('R54', '12k', 'AUD_BIAS', 'AUD_INA_P', S, fp=R0402)
+C('C63', '470pF', 'AUD_INA_N', 'AUD_OPA', S, fp=C0402)
+C('C64', '470pF', 'AUD_BIAS', 'AUD_INA_P', S, fp=C0402)
+C('C52', '100nF', 'SLIC_VIN', 'AUD_OPA', S)
+# SLIC -> codec
+C('C48', '1uF', 'AUD_TX', 'SLIC_VOUT', S)
+R('R55', '12k', 'AUD_TX', 'AUD_INB_N', S, fp=R0402)
+R('R56', '10k', 'AUD_OPB', 'AUD_INB_N', S, fp=R0402)
+C('C65', '470pF', 'AUD_OPB', 'AUD_INB_N', S, fp=C0402)
+C('C66', '1uF', 'AUD_OPB', 'AUD_MICP', S, fp=C0402)
+C('C73', '1uF', 'GND', 'AUD_MICN', S, fp=C0402)
+# bias, references and supplies
+R('R57', '10k', '+3V3_AUD', 'AUD_BIAS', S, fp=R0402)
+R('R58', '10k', 'GND', 'AUD_BIAS', S, fp=R0402)
+C('C69', '1uF', 'GND', 'AUD_BIAS', S, fp=C0402)
+C('C60', '1uF', 'AUD_AVREF', 'GND', S, fp=C0402)
+C('C61', '1uF', 'AUD_DVREF', 'GND', S, fp=C0402)
+C('C67', '1uF', 'AUD_VMID', 'GND', S, fp=C0402)
+C('C62', '1uF', '+3V3_AUD', 'GND', S, fp=C0402)
+C('C68', '100nF', 'GND', '+3V3_AUD', S, fp=C0402)
+C('C71', '1uF', '+5V', 'GND', S, fp=C0402)
+C('C72', '1uF', 'GND', '+3V3_AUD', S, fp=C0402)
+C('C70', '100nF', 'GND', '+3V3', S, fp=C0402)
+C('C74', '1uF', 'GND', '+3V3', S, fp=C0402)
+R('R59', '4.7k', '+3V3', 'AUD_SDA', S, fp=R0402)
+R('R60', '4.7k', 'AUD_SCL', '+3V3', S, fp=R0402)
 C('C53', '10nF 250V', 'LINE_TIP', 'GND', S, fp=C0805)
 C('C54', '10nF 250V', 'LINE_RING', 'GND', S, fp=C0805)
 # Line protection from the Ag1171 datasheet (section 4.2, figure 4): a bridge steers either wire into one 82 V clamp.
@@ -183,7 +213,8 @@ for ref, n in [('R40', 'SD_CMD'), ('R41', 'SD_D0'), ('R42', 'SD_D1'), ('R43', 'S
 C('C57', '10uF', '+3V3', 'GND', S)
 C('C58', '100nF', '+3V3', 'GND', S)
 
-# ---------------- Core card connector (same pinout on both boards) ----------------
+# ---------------- Core card connector (same pins on both boards) ----------------
+# These are the core card's net names. The main board uses six of the pins for the audio codec, see J10_MAIN.
 J10_PINS = {'1': '+3V3', '2': '+3V3', '3': 'GND', '4': 'GND', '5': 'ETH_SCK', '6': 'ETH_MOSI', '7': 'ETH_MISO', '8': 'ETH_CS',
             '9': 'GND', '10': 'ETH_INT', '11': 'ETH_RST', '12': 'SD_CLK', '13': 'SD_CMD', '14': 'SD_D0', '15': 'SD_D1', '16': 'GND',
             '17': 'SD_D2', '18': 'SD_D3', '19': 'SD_DET', '20': 'SLIC_FR', '21': 'SLIC_RM', '22': 'SLIC_SHK', '23': 'SLIC_PD_N',
@@ -196,9 +227,12 @@ C('C59', '22uF 6.3V', '+3V3', 'GND', S, fp=C0805)   # card bulk, next to the RM2
 FLAG(S, '+3V3')
 FLAG(S, 'GND')
 
+# The codec took over two microSD data lines, card detect, the old PWM and ADC audio lines and the 5 V monitor. The card is wired
+# straight from J10 to the RP2350 on all six, so only the names differ: GPIO13, 14, 22, 7, 26 and 27.
+J10_MAIN = {**J10_PINS, '15': 'AUD_BCLK', '17': 'AUD_LRCK', '19': 'AUD_ADC', '25': 'AUD_DAC', '26': 'AUD_SDA', '27': 'AUD_SCL'}
 S = 'ui'
 P('J10', 'Connector_Generic:Conn_02x16_Odd_Even', 'Core card', 'Connector_PinHeader_1.27mm:PinHeader_2x16_P1.27mm_Vertical',
-  S, J10_PINS, desc='Hole pattern for the core card header tails')
+  S, J10_MAIN, desc='Hole pattern for the core card header tails')
 P('SW3', 'Switch:SW_Push', 'USER', 'Button_Switch_SMD:SW_SPST_B3U-1000P', S, {'1': 'BTN_USER', '2': 'GND'})
 R('R46', '10k', 'BTN_USER', '+3V3', S, fp=R0402)
 P('J6', 'Connector:Conn_ARM_SWD_TagConnect_TC2030-NL', 'SWD (TC2030-NL)', 'Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical', S,
@@ -216,8 +250,8 @@ for i in range(1, 5):
 ALL_SHEETS = {
     'main': [('power', 'Power', 'AC input, isolated 5 V module, 3.3 V buck, bench 5 V pads'),
              ('network', 'Network', 'W5500 Ethernet with MagJack'),
-             ('phone', 'Phone', 'Ag1171 SLIC, RJ11, audio path'),
-             ('storage', 'Storage', 'microSD (SPI or 4-bit SDIO via PIO)'),
+             ('phone', 'Phone', 'Ag1171 SLIC, RJ11, ES8311 audio codec'),
+             ('storage', 'Storage', 'microSD (SPI). SD_D1, SD_D2 and SD_DET only have pull-ups'),
              ('ui', 'Core card and UI', 'Core card connector, SWD, user button, message light')],
     'core': [('mcu', 'MCU', 'RP2350A, QSPI flash, optional PSRAM, clocks, debug'),
              ('wifi', 'WiFi', 'Raspberry Pi RM2'),

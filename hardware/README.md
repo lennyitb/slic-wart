@@ -1,8 +1,9 @@
 # slic-wart hardware, rev A
 
-Two KiCad 9 projects:
+Two KiCad projects (the boards are in KiCad 10 format):
 
-- `slic-wart/`: the main board. It holds the mains input, HLK-10M05, 3.3 V buck, W5500 + RJ45, Ag1171 + RJ11 and microSD.
+- `slic-wart/`: the main board. It holds the mains input, HLK-10M05, 3.3 V buck, W5500 + RJ45, Ag1171 + RJ11, the ES8311
+  audio codec and microSD.
 - `slic-wart-core/`: the core card, a 4-layer board with the RP2350A, flash, PSRAM and RM2. It stands on edge on the main
   board's top side, along the long wall, and plugs into the main board at J10.
 
@@ -24,8 +25,12 @@ Core card: the outline, J10 and the RM2 are locked. The RP2350 power section is 
 RP2350A minimal design (R4, MIT license) and grouped, not locked, so it moves as one piece (group "RP2350
 power"). See "RP2350 power" below. In1 is solid GND and In2 is a solid 3V3 plane.
 
-Placed but not routed: everything else, on both boards. DRC shows only unrouted connections, silkscreen overlaps, and a
-few pads that get one thermal spoke instead of two.
+Both boards are fully routed. DRC shows no open connections and no clearance errors, only silkscreen overlaps and a few pads
+that get one thermal spoke instead of two.
+
+**The files in `slic-wart/production/` predate the audio codec.** Run the Fabrication Toolkit on the main board again, then
+`tools/partnumbers.py bom`, before ordering it. In JLCPCB's placement preview, check pin 1 of U11, U12 and U13: their
+rotations have not been checked there yet.
 
 Assembly: every SMD part on both boards is on one side (the main board's back, the core card's B side), so each board
 needs only single-sided SMD assembly. The through-hole parts (HLK-10M05, Ag1171, jacks, fuse clips, MOV, bulk cap and
@@ -33,17 +38,20 @@ the J10 header) go in by hand or by wave.
 
 ## Main board
 
-- 96.0 x 48.6 mm, 1.6 mm, 2 layers, for the Polycase PM2414T02XWT (2-prong) wall-plug case. All dimensions come from
+- 96.0 x 48.6 mm, 1.6 mm, 4 layers (F, In1 3V3, In2 GND, B), for the Polycase PM2414T02XWT (2-prong) wall-plug case. All dimensions come from
   Polycase's STEP model.
 - "Bottom" is the short edge away from the blades. The RJ45 and RJ11 face out of that edge.
 - The top (F) side faces the case front and has about 25 mm of headroom: HLK-10M05, Ag1171, both jacks, fuse clips,
   MOV, bulk cap and the core card. The back (B) side faces the plug face and has about 5.6 mm (about 1 mm over the prong
-  weld disc). The W5500, buck, SLIC level shifters, audio filter, microSD, user button
+  weld disc). The W5500, buck, SLIC level shifters, audio codec, microSD, user button
   (SW3) and the TC2030 SWD pads (J6) go there, along with every other SMD part.
 - microSD (J7, Hirose DM3AT-SF-PEJM5, push-push) is on the back side at the long edge on the core-card side, centered at
   x = -11.5 mm. The card goes in through a slot you cut in the side wall. The wall is about 3.4 mm thick there. Measured
   against the outer face, the card's end sits about 2.9 mm inside when locked, 3.7 mm inside when pushed to release, and
   1.1 mm outside when ejected. So the slot also needs a fingertip-sized scoop in the wall.
+- microSD runs in SPI mode: SCK, MOSI and MISO on GPIO10 to 12, chip select on GPIO15. The card's DAT1 and DAT2 and its
+  card-detect switch only have pull-ups (R42, R43, R45); their J10 pins went to the audio codec. Firmware finds out whether a
+  card is there by trying to talk to it.
 - RJ11 line protection is the circuit from the Ag1171 datasheet (section 4.2, figure 4): D1 (MB10S bridge) steers either
   wire into D2 (P6SMB82A, an 82 V clamp). R37 (39k across tip and ring) lets the SLIC send audio while on hook, which
   caller ID needs. It adds about 18 mA of idle current.
@@ -63,6 +71,22 @@ the J10 header) go in by hand or by wave.
   Do not swap J3 for the J0011D21BNL: its side springs would hit the case post.
 - Bring-up: bench 5 V on TP3 and TP4. SWD is the TC2030 footprint J6 on the main board's back side, wired to the
   RP2350 through J10. UART0 is on test pads TP1/TP2 on the core card.
+
+## Audio
+
+- U11 (ES8311) is a 24-bit audio codec on the main board's back, about 13 mm from the Ag1171's audio pins. It replaces the
+  PWM output and the RP2350's own ADC input. Only digital signals cross J10.
+- U13 (TLV9062, a dual op-amp) sits between the two. Half A turns the codec's differential output into one signal for the
+  Ag1171's VIN (gain 1.2). Half B scales the Ag1171's VOUT for the codec's microphone input (gain 0.83). Both roll off
+  around 30 kHz. Both also flip the audio's polarity, which can't be heard.
+- U12 (LP5907-3.3) makes a quiet 3.3 V (`+3V3_AUD`) from +5V for U13 and the codec's analog side. Don't join it to +3V3, which
+  carries the buck's switching noise, or to +3.3VA, which is the W5500's.
+- Digital audio is I2S on GPIO13 (bit clock), GPIO14 (word clock), GPIO7 (to the codec) and GPIO22 (from the codec), driven by
+  PIO. Control is I2C1 on GPIO26/27, address 0x18, with pull-ups R59 and R60.
+- The codec has no master clock wired (MCLK is grounded). Set bit 7 of register 0x00 so that it uses the bit clock instead.
+- Silvertel specifies the Ag1171 only from 300 to 3400 Hz, so how it does above that, and how much of the HLK's and the
+  buck's noise reaches the codec, has to be measured on the first board.
+- There is no 5 V monitor any more (R3 and R4 are gone).
 
 ## Core card
 
@@ -108,7 +132,11 @@ the J10 header) go in by hand or by wave.
   pins) from the card face. **Check these against the drawing of the header you buy**, or move the main-board J10
   rows to match.
 
-### J10 pinout (same on both boards)
+### J10 pinout
+
+The pins and GPIOs are the same on both boards. On the pins marked *, the core card's schematic still uses the old signal names:
+SD_D1, SD_D2, SD_DET, AUDIO_PWM, AUDIO_IN and VSENSE_5V, in pin order. The card connects them straight to the RP2350, so it did
+not have to change.
 
 | Pin | Signal | Pin | Signal |
 |---|---|---|---|
@@ -119,13 +147,13 @@ the J10 header) go in by hand or by wave.
 | 9 | GND | 10 | ETH_INT (GPIO21) |
 | 11 | ETH_RST (GPIO20) | 12 | SD_CLK (GPIO10) |
 | 13 | SD_CMD (GPIO11) | 14 | SD_D0 (GPIO12) |
-| 15 | SD_D1 (GPIO13) | 16 | GND |
-| 17 | SD_D2 (GPIO14) | 18 | SD_D3 (GPIO15) |
-| 19 | SD_DET (GPIO22) | 20 | SLIC_FR (GPIO1) |
+| 15 | AUD_BCLK* (GPIO13) | 16 | GND |
+| 17 | AUD_LRCK* (GPIO14) | 18 | SD_D3 (GPIO15) |
+| 19 | AUD_ADC* (GPIO22) | 20 | SLIC_FR (GPIO1) |
 | 21 | SLIC_RM (GPIO2) | 22 | SLIC_SHK (GPIO3) |
 | 23 | SLIC_PD_N (GPIO6) | 24 | GND |
-| 25 | AUDIO_PWM (GPIO7) | 26 | AUDIO_IN (GPIO26, ADC0) |
-| 27 | VSENSE_5V (GPIO27, ADC1) | 28 | LED_DATA (GPIO8) |
+| 25 | AUD_DAC* (GPIO7) | 26 | AUD_SDA* (GPIO26) |
+| 27 | AUD_SCL* (GPIO27) | 28 | LED_DATA (GPIO8) |
 | 29 | BTN_USER (GPIO9) | 30 | SWCLK |
 | 31 | SWDIO | 32 | RUN |
 
@@ -167,14 +195,16 @@ footprint if you want to swap.
 | 3 | SLIC SHK | 19 | ETH MOSI |
 | 4 | UART0 TX (TP2) | 20 | ETH RST |
 | 5 | UART0 RX (TP1) | 21 | ETH INT |
-| 6 | SLIC PD (through a diode, never drives it high) | 22 | SD card detect |
-| 7 | Audio out (PWM, two-pole RC filter) | 23 | RM2 WL_ON |
+| 6 | SLIC PD (through a diode, never drives it high) | 22 | Audio data from the codec (I2S, PIO) |
+| 7 | Audio data to the codec (I2S, PIO) | 23 | RM2 WL_ON |
 | 8 | Message-waiting LED (high = on) | 24 | RM2 data/IRQ |
 | 9 | User button | 25 | RM2 CS |
-| 10 | SD CLK (SPI1 / PIO SDIO) | 26 | Audio in (ADC0) |
-| 11 | SD CMD | 27 | 5 V sense (ADC1, 10k/10k) |
-| 12-15 | SD D0-D3 | 28 | Spare (not connected) |
-| | | 29 | RM2 CLK |
+| 10 | SD SCK (SPI1) | 26 | Codec SDA (I2C1) |
+| 11 | SD MOSI (SPI1) | 27 | Codec SCL (I2C1) |
+| 12 | SD MISO (SPI1) | 28 | Spare (not connected) |
+| 13 | Codec bit clock (I2S, PIO) | 29 | RM2 CLK |
+| 14 | Codec word clock (I2S, PIO) | | |
+| 15 | SD chip select | | |
 
 ## Things to check before ordering
 
@@ -202,5 +232,8 @@ for b in main core; do
 done
 ```
 
-**`pcbgen.py` overwrites the whole board.** Once you start routing by hand, edit the boards in KiCad and stop using
-the generator.
+**`pcbgen.py` overwrites the whole board.** Both boards are now routed by hand, so don't run it, `project.py` or `fill.py` on them.
+Edit them in KiCad. `pcbgen.py` also doesn't know where the audio codec's parts go.
+
+`schgen.py` still works for the schematic and keeps the symbols already used in the sheets. Run `partnumbers.py sch` after it. It
+moves RT1 on the Power sheet and resets a few datasheet links, so look at the diff before you keep a sheet.
