@@ -63,6 +63,8 @@ microSD keeps its 4-bit bus and card detect. The 5 V monitor is gone.
 - The line card carries up to 124 V while a phone rings or a neon lamp is lit. Do not touch it with the case open.
 - On the main board, the planes on all four layers end 6.1 mm from the nearest mains copper on any layer, drawn as arcs in the
   zone outlines. If a mains part or track moves, redraw them.
+- PS1 sits 1.5 mm closer to the prongs than in rev A, which widens the 5 V run beside the mains gap. The microSD socket stops
+  it from going further: PS1's GND pin is 0.8 mm from it.
 - On the main board, 5 V runs around the outside on the 3.3 V plane layer (In1), as the zone `+5V run`: from PS1 down the left,
   along the bottom edge past J10 and C1, and up beside the mains gap to J12. Keep other nets' vias out of it, because each one
   narrows it.
@@ -90,6 +92,6 @@ microSD keeps its 4-bit bus and card detect. The 5 V monitor is gone.
 ## Not checked, or still to do
 
 - Heat, audio noise and Ethernet signal quality. The audio parts now share a board with the RP2350.
-- Trim the J10, J12 and J13 pins to about 2 mm below the main board, or they touch the case.
+- Trim the PS1, J10, J12 and J13 pins to about 2 mm below the main board, or they touch the case.
 - No order files yet. After review, run Fabrication Toolkit on each board, then check part directions in JLCPCB's preview.
   C404 and C434 stay empty on purpose, and R12 is not fitted.
