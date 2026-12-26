@@ -1,7 +1,7 @@
 # slic-wart rev B (draft)
 
-Rev A with the Ag1171 replaced by the full super-slic circuit from `../phone-module-upright`, and the RP2350 and W5500
-trading places. The aim is to try the super-slic cheaply. **Nothing here has been built, and there is no firmware.** Rev A
+Rev A with the Ag1171 replaced by the full circuit of the [super-slic](https://github.com/lennyitb/super-slic) (its
+double-sided board), and the RP2350 and W5500 trading places. The aim is to try the super-slic cheaply. **Nothing here has been built, and there is no firmware.** Rev A
 (`../slic-wart`, `../slic-wart-core`) is unchanged.
 
 | Board | Size | What is on it | Machine-placed parts |
@@ -70,7 +70,7 @@ microSD keeps its 4-bit bus and card detect. The 5 V monitor is gone.
 - Joining the three schematics at their connectors gives the same circuit as the old boards for every part carried over. The
   one difference is on purpose: the Ethernet receive center tap has its own capacitor on each board (C43, C44).
 - `check_boards.py` does the same from the finished boards: it plugs them together, checks that every connector pin lands on
-  its partner, and compares the joined circuit with the upright module and rev A. KiCad checks one project at a time, so
+  its partner, and compares the joined circuit with the super-slic (saved in `super-slic-nets.json`) and rev A. KiCad checks one project at a time, so
   **run this after any change to any of the three boards** (it needs KiCad's Python).
 - The module's audio, ringing, lamp and distortion simulations, repeated on the netlist of the joined boards, give the same
   results as the module. They use generic transistor and op-amp models, and leave out the controller, the audio chip and the
