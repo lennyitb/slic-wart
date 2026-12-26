@@ -61,6 +61,9 @@ microSD keeps its 4-bit bus and card detect. The 5 V monitor is gone.
 - Mains copper keeps 6 mm from everything else. Nets that can reach 124 V keep 0.6 mm on the outer layers and 0.3 mm on the
   inner ones. The rules are in each board's `.kicad_dru`: keep it beside the board when refilling zones.
 - The line card carries up to 124 V while a phone rings or a neon lamp is lit. Do not touch it with the case open.
+- On the main board, 5 V runs around the outside on the 3.3 V plane layer (In1), as the zone `+5V run`: from PS1 down the left,
+  along the bottom past J10 and C1, and up beside the mains gap to J12. Keep other nets' vias out of it, because each one
+  narrows it.
 - For bench work, feed 5 V into TP3 (+) and TP4 (GND) with the mains side disconnected.
 - The group "RP2350 power" is the Raspberry Pi reference layout, copied from the core card. Move it as one piece.
 - Tracks are at least 0.15 mm wide. U1, U201, U501 and U301 have vias in their center pads: ask the maker to plug or tent them.
