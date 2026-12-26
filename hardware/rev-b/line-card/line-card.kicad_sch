@@ -1,0 +1,199 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "73af9a90-1d2d-5679-af59-f8bca9a98a8f")
+	(paper "A3")
+	(title_block
+		(title "slic-wart rev B: line card")
+		(date "2026-12-26")
+		(rev "B (draft)")
+		(company "slic-wart")
+		(comment 1 "The high-voltage half of the super-slic")
+	)
+	(lib_symbols)
+	(text "- 4-layer card that stands on edge where the Ag1171 was. All machine-placed parts are on the face toward the case wall.\n- Up to 124 V while a phone rings or a neon lamp is lit. Do not touch it with the case open.\n- The controller, audio parts, lamp safety gate and surge clamp are on the main board."
+		(exclude_from_sim no)
+		(at 25.4 232 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2fc72c24-784e-55c1-bd9b-eae522a2eb93")
+	)
+	(text "5 V to 28 to 118 V"
+		(exclude_from_sim no)
+		(at 26.9 41.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4fd8346c-2e55-5dcc-9ab4-641c73e7eaea")
+	)
+	(text "J12, J13"
+		(exclude_from_sim no)
+		(at 179.3 41.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "8a566394-b2fa-5d37-aa59-c46cb8c185ab")
+	)
+	(text "TIP and RING"
+		(exclude_from_sim no)
+		(at 103.1 41.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c91e3ef7-e971-5597-916f-5c36b0c65cfa")
+	)
+	(sheet
+		(at 177.8 38.1)
+		(size 63.5 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "593a36c7-6e76-512b-95d7-dd0d0008767d")
+		(property "Sheetname" "Connector and readings"
+			(at 177.8 37.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "connector.kicad_sch"
+			(at 177.8 64.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "line-card"
+				(path "/73af9a90-1d2d-5679-af59-f8bca9a98a8f"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 38.1)
+		(size 63.5 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6a2ae39a-1d9d-5abe-b9b9-83ca91b4e7b5")
+		(property "Sheetname" "Line amplifiers"
+			(at 101.6 37.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "line-amplifiers.kicad_sch"
+			(at 101.6 64.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "line-card"
+				(path "/73af9a90-1d2d-5679-af59-f8bca9a98a8f"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 38.1)
+		(size 63.5 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fa9a9457-7196-532f-b28f-821ef8a656f1")
+		(property "Sheetname" "High-voltage supply"
+			(at 25.4 37.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "high-voltage.kicad_sch"
+			(at 25.4 64.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "line-card"
+				(path "/73af9a90-1d2d-5679-af59-f8bca9a98a8f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

@@ -1,0 +1,255 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "446cb7ea-4bb4-5dd4-93ac-e0631a258b66")
+	(paper "A3")
+	(title_block
+		(title "slic-wart rev B: network card")
+		(date "2026-12-26")
+		(rev "B (draft)")
+		(company "slic-wart")
+		(comment 1 "W5500, RM2 and the 3.3 V supply")
+	)
+	(lib_symbols)
+	(text "5 V to 3.3 V, 2 A"
+		(exclude_from_sim no)
+		(at 179.3 41.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4f227afe-120e-5c62-bc39-30fbc0e73058")
+	)
+	(text "W5500"
+		(exclude_from_sim no)
+		(at 26.9 41.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "bae6253e-7268-5044-a407-287567210228")
+	)
+	(text "J10"
+		(exclude_from_sim no)
+		(at 255.5 41.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c6877f9d-f48f-55f9-8a3d-ac66861d6af0")
+	)
+	(text "Raspberry Pi RM2"
+		(exclude_from_sim no)
+		(at 103.1 41.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d70ba862-7f71-586b-86b0-3bb88ed29482")
+	)
+	(text "- 4-layer card that stands on edge on the main board's top side and plugs in at J10.\n- It makes the 3.3 V for the main board too, so the RP2350 only runs with this card fitted.\n- J10 pin numbers match the main board. The Ethernet pairs and fast clocks have a ground pin beside them."
+		(exclude_from_sim no)
+		(at 25.4 232 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "fab18925-b0b1-54fa-bc88-25d11b331f7b")
+	)
+	(sheet
+		(at 177.8 38.1)
+		(size 63.5 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "58844ca8-12dd-516a-b101-c10ccb4cc407")
+		(property "Sheetname" "3.3 V supply"
+			(at 177.8 37.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "buck.kicad_sch"
+			(at 177.8 64.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "network-card"
+				(path "/446cb7ea-4bb4-5dd4-93ac-e0631a258b66"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 254 38.1)
+		(size 63.5 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6e3698a0-6cf1-5d85-8c2a-d21fb6791af3")
+		(property "Sheetname" "Main board connector"
+			(at 254 37.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "connector.kicad_sch"
+			(at 254 64.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "network-card"
+				(path "/446cb7ea-4bb4-5dd4-93ac-e0631a258b66"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 38.1)
+		(size 63.5 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7e1b21ea-8fa1-51f8-8242-9fdd55b1ed79")
+		(property "Sheetname" "Ethernet"
+			(at 25.4 37.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ethernet.kicad_sch"
+			(at 25.4 64.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "network-card"
+				(path "/446cb7ea-4bb4-5dd4-93ac-e0631a258b66"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 38.1)
+		(size 63.5 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d40ecea2-d700-5026-b239-6380670a2fed")
+		(property "Sheetname" "WiFi"
+			(at 101.6 37.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "wifi.kicad_sch"
+			(at 101.6 64.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "network-card"
+				(path "/446cb7ea-4bb4-5dd4-93ac-e0631a258b66"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
