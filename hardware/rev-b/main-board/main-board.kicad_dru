@@ -1,0 +1,28 @@
+(version 1)
+# Nets in class HV carry up to 124 V. IPC-2221B asks for 0.6 mm on the outer
+# layers and 0.2 mm on the inner layers for 101 to 150 V.
+# When two rules match, KiCad uses the one that comes last.
+
+(rule "High voltage, outer layers"
+  (layer outer)
+  (condition "A.hasNetclass('HV')")
+  (constraint clearance (min 0.6mm)))
+
+(rule "High voltage, inner layers"
+  (layer inner)
+  (condition "A.hasNetclass('HV')")
+  (constraint clearance (min 0.3mm)))
+
+# These nets follow each other within a few volts.
+(rule "Inside one high-voltage group"
+  (condition "(A.hasNetclass('HV_AMP_T') && B.hasNetclass('HV_AMP_T')) || (A.hasNetclass('HV_AMP_R') && B.hasNetclass('HV_AMP_R')) || (A.hasNetclass('HV_VHV') && B.hasNetclass('HV_VHV')) || (A.hasNetclass('HV_N3') && B.hasNetclass('HV_N3')) || (A.hasNetclass('HV_N2') && B.hasNetclass('HV_N2')) || (A.hasNetclass('HV_N1') && B.hasNetclass('HV_N1')) || (A.hasNetclass('HV_SW') && B.hasNetclass('HV_SW')) || (A.hasNetclass('HV_TIP') && B.hasNetclass('HV_TIP')) || (A.hasNetclass('HV_RING') && B.hasNetclass('HV_RING')) || (A.hasNetclass('HV_CLAMP') && B.hasNetclass('HV_CLAMP')) || (A.hasNetclass('HV_TA') && B.hasNetclass('HV_TA'))")
+  (constraint clearance (min 0.2mm)))
+
+# Mains (AC_* nets) need creepage to everything low-voltage. 6 mm is the plan-doc figure for reinforced isolation at 120/240 VAC.
+# These match net names, not the Mains net class, so they keep working if the project's net classes are ever lost.
+(rule "Mains to low voltage"
+  (condition "A.NetName == 'AC_*' && B.NetName != 'AC_*' && B.Type != 'Hole'")
+  (constraint clearance (min 6mm)))
+(rule "Mains to mains"
+  (condition "A.NetName == 'AC_*' && B.NetName == 'AC_*'")
+  (constraint clearance (min 2.5mm)))

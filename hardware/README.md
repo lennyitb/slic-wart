@@ -12,6 +12,8 @@ Also here:
   built). Not part of rev A. It has its own README.
 - `phone-module-upright/`: the same module on a 66 x 25 mm board that stands inside the PM2414 in the Ag1171's place (not
   built; the main board does not have its holes yet). It has its own README.
+- `rev-b/`: a draft of the next version, with the phone module's circuit in place of the Ag1171. Three boards: main board,
+  network card and line card (not built). It has its own README.
 - `docs/`: schematic PDFs for both boards and pictures of both sides of each board.
 - `tools/`: the Python that generated both projects (see "Regenerating" below).
 

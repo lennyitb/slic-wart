@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "slic-wart")(type "KiCad")(uri "${KIPRJMOD}/../libraries/slic-wart.kicad_sym")(options "")(descr ""))
+  (lib (name "phone-module")(type "KiCad")(uri "${KIPRJMOD}/../libraries/phone-module.kicad_sym")(options "")(descr ""))
+)
